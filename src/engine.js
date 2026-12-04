@@ -114,22 +114,27 @@
   // With {interpolate:true}, linearly interpolate the 0.5-crossing between the bracketing points —
   // important for COARSE registry curves, whose step median otherwise snaps up to the next posted
   // timepoint (validated: external same-endpoint median error 40% -> 6% with interpolation).
-  // Without interpolation the rule is survival::survfit's: on an EXACT S = 0.5 plateau (to sqrt(machine eps)) the
-  // median is the midpoint between the plateau start and the next time the curve drops (the plateau start when it
-  // never drops again).
-  const PLATEAU_TOL = 1.4901161193847656e-8;   // sqrt(.Machine$double.eps), survfit's quantile tolerance
+  // Without interpolation the rule is survfit's printed median (summary(fit)$table["median"], survmean's minmin):
+  // the first time with S < 0.5 + sqrt(eps); when that S is within sqrt(eps) of 0.5, the midpoint between it and the
+  // next time the curve drops at all (the time itself when it never drops again).
+  const PLATEAU_TOL = 1.4901161193847656e-8;   // sqrt(.Machine$double.eps), survfit's median tolerance
   function medianFromKM(steps, opts) {
     let pt = 0, ps = 1;
     for (let i = 0; i < steps.length; i++) {
       const s = steps[i];
-      // survfit's rule reaches 0.5 within sqrt(eps) on EITHER side (S = 0.5 + 1.4e-8 is 0.5 to survfit: median 7,
-      // not the next drop 12); interpolation keeps its own near-exact threshold.
-      if (s.S <= 0.5 + ((opts && opts.interpolate) ? 1e-12 : PLATEAU_TOL)) {
-        if (opts && opts.interpolate && ps > 0.5 && ps - s.S > 1e-12)
-          return pt + (ps - 0.5) / (ps - s.S) * (s.t - pt);
-        if (!(opts && opts.interpolate) && Math.abs(s.S - 0.5) < PLATEAU_TOL) {
-          for (let j = i + 1; j < steps.length; j++) if (steps[j].S < s.S - PLATEAU_TOL) return (s.t + steps[j].t) / 2;
+      if (!(opts && opts.interpolate)) {
+        // survfit's printed median, survival 3.8.6 survmean's minmin(), line for line: keep S < 0.5 + sqrt(eps)
+        // (strict); if the first kept S is within sqrt(eps) of 0.5 and any later S is below it (no tolerance),
+        // the median is the midpoint of the two times, else the first kept time.
+        if (s.S < 0.5 + PLATEAU_TOL) {
+          if (Math.abs(s.S - 0.5) < PLATEAU_TOL) {
+            for (let j = i + 1; j < steps.length; j++) if (steps[j].S < s.S) return (s.t + steps[j].t) / 2;
+          }
+          return s.t;
         }
+      } else if (s.S <= 0.5 + 1e-12) {
+        // interpolation keeps its own near-exact threshold (not survfit's rule)
+        if (ps > 0.5 && ps - s.S > 1e-12) return pt + (ps - 0.5) / (ps - s.S) * (s.t - pt);
         return s.t;
       }
       pt = s.t; ps = s.S;
