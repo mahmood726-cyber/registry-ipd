@@ -122,7 +122,9 @@
     let pt = 0, ps = 1;
     for (let i = 0; i < steps.length; i++) {
       const s = steps[i];
-      if (s.S <= 0.5 + 1e-12) {
+      // survfit's rule reaches 0.5 within sqrt(eps) on EITHER side (S = 0.5 + 1.4e-8 is 0.5 to survfit: median 7,
+      // not the next drop 12); interpolation keeps its own near-exact threshold.
+      if (s.S <= 0.5 + ((opts && opts.interpolate) ? 1e-12 : PLATEAU_TOL)) {
         if (opts && opts.interpolate && ps > 0.5 && ps - s.S > 1e-12)
           return pt + (ps - 0.5) / (ps - s.S) * (s.t - pt);
         if (!(opts && opts.interpolate) && Math.abs(s.S - 0.5) < PLATEAU_TOL) {
