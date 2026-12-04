@@ -41,7 +41,8 @@ test('interpolated median is unchanged by the plateau rule', () => {
 
 test('offline web page dist/registry-ipd.html inlines exactly src/engine.js', () => {
   const root = path.join(__dirname, '..');
-  const html = fs.readFileSync(path.join(root, 'dist', 'registry-ipd.html'), 'utf8');
-  const engine = fs.readFileSync(path.join(root, 'src', 'engine.js'), 'utf8').replace(/<\/script>/g, '<\\/script>');
+  // line endings normalised: a Windows checkout with core.autocrlf turns both files into CRLF (the blobs are LF)
+  const html = fs.readFileSync(path.join(root, 'dist', 'registry-ipd.html'), 'utf8').replace(/\r\n/g, '\n');
+  const engine = fs.readFileSync(path.join(root, 'src', 'engine.js'), 'utf8').replace(/\r\n/g, '\n').replace(/<\/script>/g, '<\\/script>');
   assert.ok(html.includes('<script>\n' + engine + '\n</script>'), 'dist/registry-ipd.html is stale: run node build.js');
 });
