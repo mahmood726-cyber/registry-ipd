@@ -1,6 +1,7 @@
 // Three-engine check of the step-median tolerance fix (B5 / P63) on the online page (index.html, which loads
 // src/engine.js) and the offline page (dist/registry-ipd.html, engine inlined by build.js).
 //   node test/engines_b5.js <baseUrl> [playwright-core path]
+// CHROME_PATH overrides the Chrome executable (default: the Windows system install).
 // Needs a static server for the repository root; Firefox and WebKit from PLAYWRIGHT_BROWSERS_PATH.
 'use strict';
 const [base, pwPath] = process.argv.slice(2);
@@ -20,7 +21,7 @@ const PLATEAU = [[[[1, 13, 0], [12, 8, 5]], 6.5], [[[2, 1, 0], [4, 1, 0]], 3], [
   const want = process.env.ENGINES ? process.env.ENGINES.split(',') : KNOWN;
   if (want.some(e => !KNOWN.includes(e))) { console.error('unknown engine in ENGINES: ' + want.join(',') + ' (use ' + KNOWN.join(',') + ')'); process.exit(2); }
   for (const [name, bt, opts] of [
-    ['chrome', chromium, { executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe' }],
+    ['chrome', chromium, (process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : { executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe' })],
     ['firefox', firefox, {}], ['webkit', webkit, {}]]) {
     if (!want.includes(name)) continue;
     ran++;
