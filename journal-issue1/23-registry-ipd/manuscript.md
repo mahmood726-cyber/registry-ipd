@@ -54,6 +54,8 @@ Optional layers are multiple-imputation intervals over the unidentified censorin
 
 ### Evidence used (what is on this machine)
 
+**Table M1.** Evidence used for this article and its status.
+
 | Evidence | Location | Status here |
 |---|---|---|
 | AACT snapshot (2026-06-01, zip) | would be `C:\Users\<user>\AACT\...zip` | **Absent** (the folder holds only a download log); census and harvest cannot be re-run |
@@ -261,6 +263,8 @@ AACT, Aggregate Analysis of ClinicalTrials.gov; HR, hazard ratio; IPD, individua
 ## Appendix 1. Reporting guidance and its fit
 
 No published reporting guideline covers software that reconstructs pseudo-IPD from registry summaries. ADEMP [15] fits the simulation study; TRIPOD and STARD do not apply (no prediction model, no diagnostic accuracy). The table states the elements used.
+
+**Table A1.** Reporting elements used, and where each is reported.
 
 | Element (ADEMP and general) | Reported in | Met? |
 |---|---|---|
