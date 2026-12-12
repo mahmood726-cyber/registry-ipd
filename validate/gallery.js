@@ -12,6 +12,7 @@
 const fs = require('fs');
 const path = require('path');
 const RIPD = require('../src/engine.js');
+const { armPair } = require('./arm_pair.js');
 
 const COHORT = path.join(__dirname, '..', 'cohort');
 const files = fs.existsSync(COHORT) ? fs.readdirSync(COHORT).filter(f => f.endsWith('.json') && f.startsWith('NCT')) : [];
@@ -25,7 +26,7 @@ for (const f of files) {
   let t; try { t = JSON.parse(fs.readFileSync(path.join(COHORT, f), 'utf8')); } catch { continue; }
   let r; try { r = RIPD.reconstruct(t); } catch { continue; }
   if (r.tier !== 'A' || !r.arms || r.arms.length !== 2) continue;
-  const exp = r.arms.find(a => a.role === 'experimental') || r.arms[1], ctl = r.arms.find(a => a.role === 'comparator') || r.arms[0];
+  const { exp, ctl, determinable } = armPair(r.arms);
   const reconHR = coxHR(exp.ipd, ctl.ipd);
   const ev = exp.ipd.filter(x => x.status === 1).length + ctl.ipd.filter(x => x.status === 1).length;
   const anchors = Math.min(...(t.arms || []).map(a => (a.km_points || []).length));
@@ -33,7 +34,7 @@ for (const f of files) {
   const foldVsReg = regHR ? +Math.exp(Math.abs(Math.log(reconHR) - Math.log(regHR))).toFixed(2) : null;
   all.push({ nct: t.nct_id, condition: (t.condition || '').split(';')[0].trim().slice(0, 46), url: t.source_url,
     badge: r.audit && r.audit.badge, method: r.method, tier: r.tier, anchors,
-    n_exp: exp.ipd.length, n_ctl: ctl.ipd.length, events: ev, recon_HR: +reconHR.toFixed(3), registry_HR: regHR, fold_vs_registry: foldVsReg });
+    n_exp: exp.ipd.length, n_ctl: ctl.ipd.length, events: ev, recon_HR: +reconHR.toFixed(3), registry_HR: regHR, fold_vs_registry: foldVsReg, roles_determinable: determinable });
 }
 
 const withHR = all.filter(a => a.registry_HR != null);

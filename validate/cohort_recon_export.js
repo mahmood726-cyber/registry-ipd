@@ -13,6 +13,7 @@
 const fs = require('fs');
 const path = require('path');
 const RIPD = require('../src/engine.js');
+const { armPair } = require('./arm_pair.js');
 
 const COHORT = path.join(__dirname, '..', 'cohort');
 if (!fs.existsSync(COHORT)) { console.error('cohort/ missing (gitignored; re-harvest)'); process.exit(2); }
@@ -28,8 +29,7 @@ for (const f of files) {
   if ((t.time_unit || 'months') !== 'months') continue;        // medians compared in months
   let r; try { r = RIPD.reconstruct(t); } catch { continue; }
   if (r.tier !== 'A' || !r.arms || r.arms.length !== 2) continue;
-  const exp = r.arms.find(a => a.role === 'experimental') || r.arms[1];
-  const ctl = r.arms.find(a => a.role === 'comparator') || r.arms[0];
+  const { exp, ctl, determinable } = armPair(r.arms);
   const meds = r.arms.map(a => armMedian(a.ipd)).filter(x => Number.isFinite(x) && x > 0);
   const ev = exp.ipd.filter(x => x.status === 1).length + ctl.ipd.filter(x => x.status === 1).length;
   out.push({
@@ -37,7 +37,7 @@ for (const f of files) {
     badge: r.audit && r.audit.badge, anchors: Math.min(...(t.arms || []).map(a => (a.km_points || []).length)),
     recon_HR: +coxHR(exp.ipd, ctl.ipd).toFixed(3),
     recon_medians: meds.length === 2 ? meds.map(x => +x.toFixed(2)) : null,
-    registry_HR: (t.hr && t.hr.value != null) ? t.hr.value : null, events: ev,
+    registry_HR: (t.hr && t.hr.value != null) ? t.hr.value : null, events: ev, roles_determinable: determinable,
   });
 }
 fs.writeFileSync(path.join(__dirname, '..', 'realipd', 'cohort_recon.json'), JSON.stringify(out, null, 1));

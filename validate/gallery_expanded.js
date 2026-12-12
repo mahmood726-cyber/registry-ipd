@@ -20,6 +20,7 @@
 const fs = require('fs');
 const path = require('path');
 const RIPD = require('../src/engine.js');
+const { armPair } = require('./arm_pair.js');
 
 const COHORT = path.join(__dirname, '..', 'cohort');
 const RIPDdir = path.join(__dirname, '..', 'realipd');
@@ -55,8 +56,7 @@ for (const nct of vg) {
     source = b.from_sibling_outcome ? 'sibling' : 'curve';
   }
   if (regHR == null) { nNoHR++; continue; }
-  const exp = r.arms.find(a => a.role === 'experimental') || r.arms[1];
-  const ctl = r.arms.find(a => a.role === 'comparator') || r.arms[0];
+  const { exp, ctl, determinable } = armPair(r.arms);
   const recon = +coxHR(exp.ipd, ctl.ipd).toFixed(3);
   const ev = exp.ipd.filter(x => x.status === 1).length + ctl.ipd.filter(x => x.status === 1).length;
   const hasCI = Number.isFinite(ciLow) && Number.isFinite(ciHigh) && ciLow > 0 && ciHigh > ciLow;
@@ -64,7 +64,7 @@ for (const nct of vg) {
   rows.push({ nct, condition: (t.condition || '').split(';')[0].trim().slice(0, 40),
     badge: r.audit && r.audit.badge, source, registry_HR: regHR,
     registry_CI: hasCI ? [ciLow, ciHigh] : null, recon_HR: recon,
-    fold: fold(recon, regHR), in_registry_CI: inCI, events: ev });
+    fold: fold(recon, regHR), in_registry_CI: inCI, events: ev, roles_determinable: determinable });
 }
 
 const curve = rows.filter(r => r.source === 'curve');

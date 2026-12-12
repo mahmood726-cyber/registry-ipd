@@ -1,5 +1,7 @@
 # Registry-native reconstruction of survival pseudo-IPD from ClinicalTrials.gov, with calibrated uncertainty
 
+> **Note (12 December 2026): the real-registry HR results here predate a scoring fix.** The scripts could compare an arm with itself (HR = 1) when both arms were labelled experimental, for example in 21 of the 57 trials scored against the registry HR. The scripts are fixed (`validate/arm_pair.js`); the committed result files and the numbers quoted from them (including 47/57, 17/20 and the real-trial median folds) have **not** been regenerated. See `journal-issue1/23-registry-ipd/`.
+
 *Working manuscript draft. Companion artifacts: `METHODS.md` (method detail), `VALIDATION.md` (full
 results), live tool + dashboard at https://mahmood726-cyber.github.io/registry-ipd/. Citations below
 should be DOI-resolved programmatically before submission.*

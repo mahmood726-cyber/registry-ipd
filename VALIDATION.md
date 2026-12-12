@@ -1,5 +1,7 @@
 # Validation — is registry-only reconstruction good enough?
 
+> **Note (12 December 2026): the real-registry HR results here predate a scoring fix.** The scripts could compare an arm with itself (HR = 1) when both arms were labelled experimental, for example in 21 of the 57 trials scored against the registry HR. The scripts are fixed (`validate/arm_pair.js`); the committed result files and the numbers quoted from them (including 47/57, 17/20 and the real-trial median folds) have **not** been regenerated. See `journal-issue1/23-registry-ipd/`.
+
 **Method.** For every Tier-A trial that has *both* a KM curve and a hazard ratio reported in
 `outcome_analyses`, reconstruct pseudo-IPD **from the curve alone** and compare the Cox HR of the
 pseudo-IPD against the **registry-reported HR (held-out ground truth)**. within-CI is scored on the

@@ -1,5 +1,7 @@
 # Evidence summary
 
+> **Note (12 December 2026): the real-registry HR results here predate a scoring fix.** The scripts could compare an arm with itself (HR = 1) when both arms were labelled experimental, for example in 21 of the 57 trials scored against the registry HR. The scripts are fixed (`validate/arm_pair.js`); the committed result files and the numbers quoted from them (including 47/57, 17/20 and the real-trial median folds) have **not** been regenerated. See `journal-issue1/23-registry-ipd/`.
+
 *One-line headline for every validation in this repo, auto-generated from the committed result JSONs by
 `node validate/evidence_summary.js`. Full detail and caveats in `VALIDATION.md`. Each row is reproducible
 via the command shown. Engine: `src/engine.js` (Titman-QP default when a total-event count is posted).*
