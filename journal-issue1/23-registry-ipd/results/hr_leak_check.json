@@ -1,0 +1,721 @@
+{
+ "n_compared": 102,
+ "n_differing": 0,
+ "max_abs_diff": 0,
+ "rows": [
+  {
+   "ds": "gbsg",
+   "events_posted": false,
+   "hr_with_true_hr": 0.68591,
+   "hr_with_null": 0.68591,
+   "abs_diff": 0
+  },
+  {
+   "ds": "gbsg",
+   "events_posted": true,
+   "hr_with_true_hr": 0.71185,
+   "hr_with_null": 0.71185,
+   "abs_diff": 0
+  },
+  {
+   "ds": "veteran",
+   "events_posted": false,
+   "hr_with_true_hr": 0.75498,
+   "hr_with_null": 0.75498,
+   "abs_diff": 0
+  },
+  {
+   "ds": "veteran",
+   "events_posted": true,
+   "hr_with_true_hr": 0.91929,
+   "hr_with_null": 0.91929,
+   "abs_diff": 0
+  },
+  {
+   "ds": "rotterdam",
+   "events_posted": false,
+   "hr_with_true_hr": 1.28733,
+   "hr_with_null": 1.28733,
+   "abs_diff": 0
+  },
+  {
+   "ds": "rotterdam",
+   "events_posted": true,
+   "hr_with_true_hr": 1.31453,
+   "hr_with_null": 1.31453,
+   "abs_diff": 0
+  },
+  {
+   "ds": "pbc",
+   "events_posted": false,
+   "hr_with_true_hr": 1.11685,
+   "hr_with_null": 1.11685,
+   "abs_diff": 0
+  },
+  {
+   "ds": "pbc",
+   "events_posted": true,
+   "hr_with_true_hr": 0.90554,
+   "hr_with_null": 0.90554,
+   "abs_diff": 0
+  },
+  {
+   "ds": "diabetic",
+   "events_posted": false,
+   "hr_with_true_hr": 0.41226,
+   "hr_with_null": 0.41226,
+   "abs_diff": 0
+  },
+  {
+   "ds": "diabetic",
+   "events_posted": true,
+   "hr_with_true_hr": 0.44961,
+   "hr_with_null": 0.44961,
+   "abs_diff": 0
+  },
+  {
+   "ds": "nwtco",
+   "events_posted": false,
+   "hr_with_true_hr": 5.18366,
+   "hr_with_null": 5.18366,
+   "abs_diff": 0
+  },
+  {
+   "ds": "nwtco",
+   "events_posted": true,
+   "hr_with_true_hr": 4.92155,
+   "hr_with_null": 4.92155,
+   "abs_diff": 0
+  },
+  {
+   "ds": "myeloid",
+   "events_posted": false,
+   "hr_with_true_hr": 0.63861,
+   "hr_with_null": 0.63861,
+   "abs_diff": 0
+  },
+  {
+   "ds": "myeloid",
+   "events_posted": true,
+   "hr_with_true_hr": 0.72697,
+   "hr_with_null": 0.72697,
+   "abs_diff": 0
+  },
+  {
+   "ds": "kidtran",
+   "events_posted": false,
+   "hr_with_true_hr": 1.04609,
+   "hr_with_null": 1.04609,
+   "abs_diff": 0
+  },
+  {
+   "ds": "kidtran",
+   "events_posted": true,
+   "hr_with_true_hr": 0.86114,
+   "hr_with_null": 0.86114,
+   "abs_diff": 0
+  },
+  {
+   "ds": "udca2",
+   "events_posted": false,
+   "hr_with_true_hr": 0.41457,
+   "hr_with_null": 0.41457,
+   "abs_diff": 0
+  },
+  {
+   "ds": "udca2",
+   "events_posted": true,
+   "hr_with_true_hr": 0.41666,
+   "hr_with_null": 0.41666,
+   "abs_diff": 0
+  },
+  {
+   "ds": "retinopathy",
+   "events_posted": false,
+   "hr_with_true_hr": 0.41226,
+   "hr_with_null": 0.41226,
+   "abs_diff": 0
+  },
+  {
+   "ds": "retinopathy",
+   "events_posted": true,
+   "hr_with_true_hr": 0.44961,
+   "hr_with_null": 0.44961,
+   "abs_diff": 0
+  },
+  {
+   "ds": "mgus2",
+   "events_posted": false,
+   "hr_with_true_hr": 0.97499,
+   "hr_with_null": 0.97499,
+   "abs_diff": 0
+  },
+  {
+   "ds": "mgus2",
+   "events_posted": true,
+   "hr_with_true_hr": 1.20231,
+   "hr_with_null": 1.20231,
+   "abs_diff": 0
+  },
+  {
+   "ds": "flchain",
+   "events_posted": false,
+   "hr_with_true_hr": 0.95547,
+   "hr_with_null": 0.95547,
+   "abs_diff": 0
+  },
+  {
+   "ds": "flchain",
+   "events_posted": true,
+   "hr_with_true_hr": 1.09566,
+   "hr_with_null": 1.09566,
+   "abs_diff": 0
+  },
+  {
+   "ds": "nafld1",
+   "events_posted": false,
+   "hr_with_true_hr": 0.99914,
+   "hr_with_null": 0.99914,
+   "abs_diff": 0
+  },
+  {
+   "ds": "nafld1",
+   "events_posted": true,
+   "hr_with_true_hr": 1.01452,
+   "hr_with_null": 1.01452,
+   "abs_diff": 0
+  },
+  {
+   "ds": "prostateSurvival",
+   "events_posted": false,
+   "hr_with_true_hr": 5.16763,
+   "hr_with_null": 5.16763,
+   "abs_diff": 0
+  },
+  {
+   "ds": "prostateSurvival",
+   "events_posted": true,
+   "hr_with_true_hr": 5.75479,
+   "hr_with_null": 5.75479,
+   "abs_diff": 0
+  },
+  {
+   "ds": "bmt",
+   "events_posted": false,
+   "hr_with_true_hr": 1.00845,
+   "hr_with_null": 1.00845,
+   "abs_diff": 0
+  },
+  {
+   "ds": "bmt",
+   "events_posted": true,
+   "hr_with_true_hr": 1.33116,
+   "hr_with_null": 1.33116,
+   "abs_diff": 0
+  },
+  {
+   "ds": "melanoma",
+   "events_posted": false,
+   "hr_with_true_hr": 3.98633,
+   "hr_with_null": 3.98633,
+   "abs_diff": 0
+  },
+  {
+   "ds": "melanoma",
+   "events_posted": true,
+   "hr_with_true_hr": 4.63882,
+   "hr_with_null": 4.63882,
+   "abs_diff": 0
+  },
+  {
+   "ds": "pharmacoSmoking",
+   "events_posted": false,
+   "hr_with_true_hr": 1.64147,
+   "hr_with_null": 1.64147,
+   "abs_diff": 0
+  },
+  {
+   "ds": "pharmacoSmoking",
+   "events_posted": true,
+   "hr_with_true_hr": 1.74569,
+   "hr_with_null": 1.74569,
+   "abs_diff": 0
+  },
+  {
+   "ds": "gehan",
+   "events_posted": false,
+   "hr_with_true_hr": 0.20115,
+   "hr_with_null": 0.20115,
+   "abs_diff": 0
+  },
+  {
+   "ds": "gehan",
+   "events_posted": true,
+   "hr_with_true_hr": 0.23974,
+   "hr_with_null": 0.23974,
+   "abs_diff": 0
+  },
+  {
+   "ds": "tongue",
+   "events_posted": false,
+   "hr_with_true_hr": 1.92576,
+   "hr_with_null": 1.92576,
+   "abs_diff": 0
+  },
+  {
+   "ds": "tongue",
+   "events_posted": true,
+   "hr_with_true_hr": 1.82731,
+   "hr_with_null": 1.82731,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cancer",
+   "events_posted": false,
+   "hr_with_true_hr": 0.72868,
+   "hr_with_null": 0.72868,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cancer",
+   "events_posted": true,
+   "hr_with_true_hr": 0.57998,
+   "hr_with_null": 0.57998,
+   "abs_diff": 0
+  },
+  {
+   "ds": "ebmt3",
+   "events_posted": false,
+   "hr_with_true_hr": 1.00816,
+   "hr_with_null": 1.00816,
+   "abs_diff": 0
+  },
+  {
+   "ds": "ebmt3",
+   "events_posted": true,
+   "hr_with_true_hr": 1.23568,
+   "hr_with_null": 1.23568,
+   "abs_diff": 0
+  },
+  {
+   "ds": "aidssi",
+   "events_posted": false,
+   "hr_with_true_hr": 0.3116,
+   "hr_with_null": 0.3116,
+   "abs_diff": 0
+  },
+  {
+   "ds": "aidssi",
+   "events_posted": true,
+   "hr_with_true_hr": 0.26779,
+   "hr_with_null": 0.26779,
+   "abs_diff": 0
+  },
+  {
+   "ds": "ebmt1",
+   "events_posted": false,
+   "hr_with_true_hr": 5.02889,
+   "hr_with_null": 5.02889,
+   "abs_diff": 0
+  },
+  {
+   "ds": "ebmt1",
+   "events_posted": true,
+   "hr_with_true_hr": 3.75387,
+   "hr_with_null": 3.75387,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cgd_fe",
+   "events_posted": false,
+   "hr_with_true_hr": 0.24821,
+   "hr_with_null": 0.24821,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cgd_fe",
+   "events_posted": true,
+   "hr_with_true_hr": 0.26278,
+   "hr_with_null": 0.26278,
+   "abs_diff": 0
+  },
+  {
+   "ds": "bladder_fe",
+   "events_posted": false,
+   "hr_with_true_hr": 0.67726,
+   "hr_with_null": 0.67726,
+   "abs_diff": 0
+  },
+  {
+   "ds": "bladder_fe",
+   "events_posted": true,
+   "hr_with_true_hr": 0.68008,
+   "hr_with_null": 0.68008,
+   "abs_diff": 0
+  },
+  {
+   "ds": "alloauto",
+   "events_posted": false,
+   "hr_with_true_hr": 0.67766,
+   "hr_with_null": 0.67766,
+   "abs_diff": 0
+  },
+  {
+   "ds": "alloauto",
+   "events_posted": true,
+   "hr_with_true_hr": 0.81196,
+   "hr_with_null": 0.81196,
+   "abs_diff": 0
+  },
+  {
+   "ds": "larynx",
+   "events_posted": false,
+   "hr_with_true_hr": 1.71122,
+   "hr_with_null": 1.71122,
+   "abs_diff": 0
+  },
+  {
+   "ds": "larynx",
+   "events_posted": true,
+   "hr_with_true_hr": 1.72068,
+   "hr_with_null": 1.72068,
+   "abs_diff": 0
+  },
+  {
+   "ds": "burn",
+   "events_posted": false,
+   "hr_with_true_hr": 0.46629,
+   "hr_with_null": 0.46629,
+   "abs_diff": 0
+  },
+  {
+   "ds": "burn",
+   "events_posted": true,
+   "hr_with_true_hr": 0.57502,
+   "hr_with_null": 0.57502,
+   "abs_diff": 0
+  },
+  {
+   "ds": "pneumon",
+   "events_posted": false,
+   "hr_with_true_hr": 2.29971,
+   "hr_with_null": 2.29971,
+   "abs_diff": 0
+  },
+  {
+   "ds": "pneumon",
+   "events_posted": true,
+   "hr_with_true_hr": 2.23243,
+   "hr_with_null": 2.23243,
+   "abs_diff": 0
+  },
+  {
+   "ds": "bfeed",
+   "events_posted": false,
+   "hr_with_true_hr": 2.17887,
+   "hr_with_null": 2.17887,
+   "abs_diff": 0
+  },
+  {
+   "ds": "bfeed",
+   "events_posted": true,
+   "hr_with_true_hr": 1.5642,
+   "hr_with_null": 1.5642,
+   "abs_diff": 0
+  },
+  {
+   "ds": "hepatoCellular",
+   "events_posted": false,
+   "hr_with_true_hr": 2.0104,
+   "hr_with_null": 2.0104,
+   "abs_diff": 0
+  },
+  {
+   "ds": "hepatoCellular",
+   "events_posted": true,
+   "hr_with_true_hr": 1.97262,
+   "hr_with_null": 1.97262,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_luad",
+   "events_posted": false,
+   "hr_with_true_hr": 2.70209,
+   "hr_with_null": 2.70209,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_luad",
+   "events_posted": true,
+   "hr_with_true_hr": 2.66752,
+   "hr_with_null": 2.66752,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_coadread",
+   "events_posted": false,
+   "hr_with_true_hr": 1.69567,
+   "hr_with_null": 1.69567,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_coadread",
+   "events_posted": true,
+   "hr_with_true_hr": 3.27472,
+   "hr_with_null": 3.27472,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_stad",
+   "events_posted": false,
+   "hr_with_true_hr": 1.64553,
+   "hr_with_null": 1.64553,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_stad",
+   "events_posted": true,
+   "hr_with_true_hr": 2.30769,
+   "hr_with_null": 2.30769,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_kirc",
+   "events_posted": false,
+   "hr_with_true_hr": 2.60014,
+   "hr_with_null": 2.60014,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_kirc",
+   "events_posted": true,
+   "hr_with_true_hr": 4.27859,
+   "hr_with_null": 4.27859,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_hnsc",
+   "events_posted": false,
+   "hr_with_true_hr": 1.10193,
+   "hr_with_null": 1.10193,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_hnsc",
+   "events_posted": true,
+   "hr_with_true_hr": 1.66995,
+   "hr_with_null": 1.66995,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_skcm",
+   "events_posted": false,
+   "hr_with_true_hr": 1.64443,
+   "hr_with_null": 1.64443,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_skcm",
+   "events_posted": true,
+   "hr_with_true_hr": 1.81453,
+   "hr_with_null": 1.81453,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_blca",
+   "events_posted": false,
+   "hr_with_true_hr": 1.36361,
+   "hr_with_null": 1.36361,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_blca",
+   "events_posted": true,
+   "hr_with_true_hr": 2.26782,
+   "hr_with_null": 2.26782,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_lusc",
+   "events_posted": false,
+   "hr_with_true_hr": 1.58006,
+   "hr_with_null": 1.58006,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_lusc",
+   "events_posted": true,
+   "hr_with_true_hr": 1.65911,
+   "hr_with_null": 1.65911,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_esca",
+   "events_posted": false,
+   "hr_with_true_hr": 4.1663,
+   "hr_with_null": 4.1663,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_esca",
+   "events_posted": true,
+   "hr_with_true_hr": 3.0901,
+   "hr_with_null": 3.0901,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_lihc",
+   "events_posted": false,
+   "hr_with_true_hr": 1.87821,
+   "hr_with_null": 1.87821,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_lihc",
+   "events_posted": true,
+   "hr_with_true_hr": 2.45264,
+   "hr_with_null": 2.45264,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_kirp",
+   "events_posted": false,
+   "hr_with_true_hr": 2.54797,
+   "hr_with_null": 2.54797,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_kirp",
+   "events_posted": true,
+   "hr_with_true_hr": 15.5958,
+   "hr_with_null": 15.5958,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_acc",
+   "events_posted": false,
+   "hr_with_true_hr": 4.50969,
+   "hr_with_null": 4.50969,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_acc",
+   "events_posted": true,
+   "hr_with_true_hr": 5.66377,
+   "hr_with_null": 5.66377,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_brca",
+   "events_posted": false,
+   "hr_with_true_hr": 1.65811,
+   "hr_with_null": 1.65811,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_brca",
+   "events_posted": true,
+   "hr_with_true_hr": 2.74156,
+   "hr_with_null": 2.74156,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_meso",
+   "events_posted": false,
+   "hr_with_true_hr": 1.20056,
+   "hr_with_null": 1.20056,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio_meso",
+   "events_posted": true,
+   "hr_with_true_hr": 1.11811,
+   "hr_with_null": 1.11811,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio2_brcaMETABRIC_grade",
+   "events_posted": false,
+   "hr_with_true_hr": 1.07814,
+   "hr_with_null": 1.07814,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio2_brcaMETABRIC_grade",
+   "events_posted": true,
+   "hr_with_true_hr": 1.57656,
+   "hr_with_null": 1.57656,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio2_brcaMETABRIC_er_status",
+   "events_posted": false,
+   "hr_with_true_hr": 1.16909,
+   "hr_with_null": 1.16909,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio2_brcaMETABRIC_er_status",
+   "events_posted": true,
+   "hr_with_true_hr": 1.16377,
+   "hr_with_null": 1.16377,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio2_brcaMETABRIC_tumor_stage",
+   "events_posted": false,
+   "hr_with_true_hr": 1.31728,
+   "hr_with_null": 1.31728,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio2_brcaMETABRIC_tumor_stage",
+   "events_posted": true,
+   "hr_with_true_hr": 1.7753,
+   "hr_with_null": 1.7753,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio2_prad_gleason_score",
+   "events_posted": false,
+   "hr_with_true_hr": 1.28191,
+   "hr_with_null": 1.28191,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio2_prad_gleason_score",
+   "events_posted": true,
+   "hr_with_true_hr": 1.49882,
+   "hr_with_null": 1.49882,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio2_luad_pathologic_stage",
+   "events_posted": false,
+   "hr_with_true_hr": 2.19835,
+   "hr_with_null": 2.19835,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio2_luad_pathologic_stage",
+   "events_posted": true,
+   "hr_with_true_hr": 4.68207,
+   "hr_with_null": 4.68207,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio2_crc_stage_at_diagnosis",
+   "events_posted": false,
+   "hr_with_true_hr": 1.01113,
+   "hr_with_null": 1.01113,
+   "abs_diff": 0
+  },
+  {
+   "ds": "cbio2_crc_stage_at_diagnosis",
+   "events_posted": true,
+   "hr_with_true_hr": 1.02869,
+   "hr_with_null": 1.02869,
+   "abs_diff": 0
+  }
+ ]
+}

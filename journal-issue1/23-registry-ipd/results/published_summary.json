@@ -1,0 +1,12 @@
+{
+ "n": 20,
+ "n_determinable": 12,
+ "n_self_comparison_hr_exactly_1_in_repo": 6,
+ "repo_median_fold_all20": 1.095,
+ "determinable": {
+  "median_fold_recon": 1.091,
+  "median_fold_null": 1.237,
+  "within20_recon": 9,
+  "within20_null": 6
+ }
+}
