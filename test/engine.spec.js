@@ -328,3 +328,14 @@ test('edge: zero-event arm + one-sided CI + ambiguous HR direction handled witho
   // HR value never inverted in any output (we don't emit a swapped HR)
   assert.ok(r.audit.checks.C5_monotonic.pass);
 });
+
+test('Tier B: two arms with the same role label are still reconstructed as two arms', () => {
+  for (const role of ['experimental', 'comparator', 'other']) {
+    const t = fx('fixture_weibull_tierB.json');
+    t.arms.forEach(a => { a.role = role; });
+    t.hr = { value: 0.7, ci_low: 0.55, ci_high: 0.9 };
+    const r = RIPD.reconstruct(t, { bootstrap: 20 });
+    assert.strictEqual(r.arms.length, 2);
+    r.arms.forEach((a, i) => assert.strictEqual(a.ipd.length, t.arms[i].N, `${role}: arm ${i}`));
+  }
+});

@@ -835,10 +835,13 @@
     const B = opts.bootstrap == null ? 1000 : opts.bootstrap;
     const seed = hashStr(trial.nct_id) ^ 0x9e3779b9;
     const arms = trial.arms;
+    // Two DIFFERENT arms: a lone comparator or experimental label settles the pair; otherwise (both arms
+    // carry the same label, or none) use arms[1] against arms[0].
     const ctlIdx = arms.findIndex(a => a.role === 'comparator');
     const expIdx = arms.findIndex(a => a.role === 'experimental');
-    const ci = ctlIdx >= 0 ? ctlIdx : 0;
-    const ei = expIdx >= 0 ? expIdx : 1;
+    let ci = 0, ei = 1;
+    if (ctlIdx >= 0) { ci = ctlIdx; ei = expIdx >= 0 ? expIdx : (ci === 0 ? 1 : 0); }
+    else if (expIdx >= 0 && arms.filter(a => a.role === 'experimental').length === 1) { ei = expIdx; ci = ei === 0 ? 1 : 0; }
     const hr = trial.hr || {};
 
     function buildOnce(rng, medianMul, hrMul) {
