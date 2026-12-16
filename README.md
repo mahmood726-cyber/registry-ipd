@@ -209,3 +209,13 @@ tiered engine, and the self-audit checks are net-new.
 - Remaining (optional next steps): scan the 288 Tier-A trials for a higher-event oncology OS demo;
   run the full AACT-only-vs-digitization head-to-head on real trials that also have a published
   curve; ship Royston–Parmar for Tier B.
+
+<!-- journal-issue1:start -->
+## Journal paper(s) from this project
+
+This project has journal paper work in [journal-issue1/](journal-issue1/README.md). Read it before starting new analysis or writing. Nothing is peer reviewed or accepted. Status on 16 December 2026:
+
+- `23-registry-ipd`: REVISED 16 Dec; AI review: minor revision, two blocking sentences then fixed
+
+Portfolio target: 40 papers at PMC flagship quality.
+<!-- journal-issue1:end -->

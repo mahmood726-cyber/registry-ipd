@@ -1,0 +1,4299 @@
+{
+ "engine_commit": "f91657d",
+ "grid": "per_arm",
+ "variants": [
+  {
+   "id": "base",
+   "K": 8,
+   "dec": 4,
+   "evmult": 1
+  },
+  {
+   "id": "K3",
+   "K": 3,
+   "dec": 4,
+   "evmult": 1
+  },
+  {
+   "id": "K4",
+   "K": 4,
+   "dec": 4,
+   "evmult": 1
+  },
+  {
+   "id": "K5",
+   "K": 5,
+   "dec": 4,
+   "evmult": 1
+  },
+  {
+   "id": "K6",
+   "K": 6,
+   "dec": 4,
+   "evmult": 1
+  },
+  {
+   "id": "K12",
+   "K": 12,
+   "dec": 4,
+   "evmult": 1
+  },
+  {
+   "id": "K5r2",
+   "K": 5,
+   "dec": 2,
+   "evmult": 1
+  },
+  {
+   "id": "ev0.9",
+   "K": 8,
+   "dec": 4,
+   "evmult": 0.9
+  },
+  {
+   "id": "ev1.1",
+   "K": 8,
+   "dec": 4,
+   "evmult": 1.1
+  }
+ ],
+ "rows": [
+  {
+   "ds": "gbsg",
+   "label": "GBSG breast cancer (recurrence-free survival, hormonal Rx)",
+   "n_exp": 246,
+   "n_ctl": 440,
+   "events": 299,
+   "censored_frac": 0.564,
+   "true_HR": 0.695,
+   "variants": {
+    "base": {
+     "curve_only_HR": 0.6859,
+     "informed_HR": 0.7119,
+     "curve_only_logerr": 0.0131,
+     "informed_logerr": 0.02401,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 0.5226,
+     "informed_HR": 0.7085,
+     "curve_only_logerr": 0.28498,
+     "informed_logerr": 0.01924,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 0.5428,
+     "informed_HR": 0.683,
+     "curve_only_logerr": 0.24707,
+     "informed_logerr": 0.01732,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 0.6657,
+     "informed_HR": 0.7147,
+     "curve_only_logerr": 0.04299,
+     "informed_logerr": 0.02805,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 0.691,
+     "informed_HR": 0.7212,
+     "curve_only_logerr": 0.00573,
+     "informed_logerr": 0.03711,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 0.6981,
+     "informed_HR": 0.7013,
+     "curve_only_logerr": 0.00452,
+     "informed_logerr": 0.00905,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 0.6694,
+     "informed_HR": 0.718,
+     "curve_only_logerr": 0.03751,
+     "informed_logerr": 0.0326,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 0.6859,
+     "informed_HR": 0.7044,
+     "curve_only_logerr": 0.0131,
+     "informed_logerr": 0.01353,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 0.6859,
+     "informed_HR": 0.7165,
+     "curve_only_logerr": 0.0131,
+     "informed_logerr": 0.03047,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "veteran",
+   "label": "Veterans lung cancer (overall survival, treatment)",
+   "n_exp": 68,
+   "n_ctl": 69,
+   "events": 128,
+   "censored_frac": 0.066,
+   "true_HR": 1.0165,
+   "variants": {
+    "base": {
+     "curve_only_HR": 0.755,
+     "informed_HR": 0.9193,
+     "curve_only_logerr": 0.29739,
+     "informed_logerr": 0.10048,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": false
+    },
+    "K3": {
+     "curve_only_HR": 0.4389,
+     "informed_HR": 0.5979,
+     "curve_only_logerr": 0.83976,
+     "informed_logerr": 0.53058,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": false
+    },
+    "K4": {
+     "curve_only_HR": 0.6044,
+     "informed_HR": 0.7779,
+     "curve_only_logerr": 0.51992,
+     "informed_logerr": 0.2675,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": false
+    },
+    "K5": {
+     "curve_only_HR": 0.6774,
+     "informed_HR": 0.8261,
+     "curve_only_logerr": 0.40583,
+     "informed_logerr": 0.2074,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": false
+    },
+    "K6": {
+     "curve_only_HR": 0.7341,
+     "informed_HR": 0.9033,
+     "curve_only_logerr": 0.32544,
+     "informed_logerr": 0.11808,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": false
+    },
+    "K12": {
+     "curve_only_HR": 0.7961,
+     "informed_HR": 0.9721,
+     "curve_only_logerr": 0.2444,
+     "informed_logerr": 0.04464,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": false
+    },
+    "K5r2": {
+     "curve_only_HR": 0.6774,
+     "informed_HR": 0.8261,
+     "curve_only_logerr": 0.40583,
+     "informed_logerr": 0.2074,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": false
+    },
+    "ev0.9": {
+     "curve_only_HR": 0.755,
+     "informed_HR": 1.0123,
+     "curve_only_logerr": 0.29739,
+     "informed_logerr": 0.00413,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 0.755,
+     "informed_HR": 0.9413,
+     "curve_only_logerr": 0.29739,
+     "informed_logerr": 0.07679,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": false
+    }
+   }
+  },
+  {
+   "ds": "rotterdam",
+   "label": "Rotterdam breast cancer (overall survival, hormonal Rx)",
+   "n_exp": 339,
+   "n_ctl": 2500,
+   "events": 1218,
+   "censored_frac": 0.571,
+   "true_HR": 1.4955,
+   "variants": {
+    "base": {
+     "curve_only_HR": 1.2873,
+     "informed_HR": 1.3145,
+     "curve_only_logerr": 0.14988,
+     "informed_logerr": 0.12897,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 1.9928,
+     "informed_HR": 1.3955,
+     "curve_only_logerr": 0.2871,
+     "informed_logerr": 0.06921,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 1.721,
+     "informed_HR": 1.4246,
+     "curve_only_logerr": 0.14047,
+     "informed_logerr": 0.04855,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 1.533,
+     "informed_HR": 1.3717,
+     "curve_only_logerr": 0.02478,
+     "informed_logerr": 0.0864,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 1.4851,
+     "informed_HR": 1.3774,
+     "curve_only_logerr": 0.007,
+     "informed_logerr": 0.08228,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 1.3743,
+     "informed_HR": 1.3078,
+     "curve_only_logerr": 0.0845,
+     "informed_logerr": 0.13413,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 1.5219,
+     "informed_HR": 1.3702,
+     "curve_only_logerr": 0.01752,
+     "informed_logerr": 0.08753,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 1.2873,
+     "informed_HR": 1.3737,
+     "curve_only_logerr": 0.14988,
+     "informed_logerr": 0.08493,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 1.2873,
+     "informed_HR": 1.2533,
+     "curve_only_logerr": 0.14988,
+     "informed_logerr": 0.17667,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "pbc",
+   "label": "PBC primary biliary cirrhosis (OS, D-penicillamine vs placebo)",
+   "n_exp": 154,
+   "n_ctl": 158,
+   "events": 125,
+   "censored_frac": 0.599,
+   "true_HR": 0.9445,
+   "variants": {
+    "base": {
+     "curve_only_HR": 1.1168,
+     "informed_HR": 0.9055,
+     "curve_only_logerr": 0.16763,
+     "informed_logerr": 0.0421,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 1.5355,
+     "informed_HR": 0.9147,
+     "curve_only_logerr": 0.48598,
+     "informed_logerr": 0.03199,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 1.3508,
+     "informed_HR": 0.9184,
+     "curve_only_logerr": 0.35784,
+     "informed_logerr": 0.02802,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 1.2855,
+     "informed_HR": 0.928,
+     "curve_only_logerr": 0.30823,
+     "informed_logerr": 0.01765,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 1.1646,
+     "informed_HR": 0.9281,
+     "curve_only_logerr": 0.20953,
+     "informed_logerr": 0.01747,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 1.1155,
+     "informed_HR": 0.9372,
+     "curve_only_logerr": 0.1664,
+     "informed_logerr": 0.00773,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 1.3152,
+     "informed_HR": 0.9719,
+     "curve_only_logerr": 0.33113,
+     "informed_logerr": 0.02858,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 1.1168,
+     "informed_HR": 0.9319,
+     "curve_only_logerr": 0.16763,
+     "informed_logerr": 0.0134,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 1.1168,
+     "informed_HR": 0.914,
+     "curve_only_logerr": 0.16763,
+     "informed_logerr": 0.03285,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "diabetic",
+   "label": "Diabetic retinopathy (time to vision loss, laser vs control)",
+   "n_exp": 197,
+   "n_ctl": 197,
+   "events": 155,
+   "censored_frac": 0.607,
+   "true_HR": 0.4602,
+   "variants": {
+    "base": {
+     "curve_only_HR": 0.4123,
+     "informed_HR": 0.4496,
+     "curve_only_logerr": 0.10992,
+     "informed_logerr": 0.0232,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 0.3749,
+     "informed_HR": 0.4525,
+     "curve_only_logerr": 0.20502,
+     "informed_logerr": 0.01673,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 0.3987,
+     "informed_HR": 0.4723,
+     "curve_only_logerr": 0.14326,
+     "informed_logerr": 0.02605,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 0.4223,
+     "informed_HR": 0.4623,
+     "curve_only_logerr": 0.08577,
+     "informed_logerr": 0.00456,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 0.3977,
+     "informed_HR": 0.4393,
+     "curve_only_logerr": 0.14599,
+     "informed_logerr": 0.0465,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 0.4394,
+     "informed_HR": 0.4435,
+     "curve_only_logerr": 0.04616,
+     "informed_logerr": 0.03681,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 0.4178,
+     "informed_HR": 0.4611,
+     "curve_only_logerr": 0.09658,
+     "informed_logerr": 0.00214,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 0.4123,
+     "informed_HR": 0.4586,
+     "curve_only_logerr": 0.10992,
+     "informed_logerr": 0.0035,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 0.4123,
+     "informed_HR": 0.4525,
+     "curve_only_logerr": 0.10992,
+     "informed_logerr": 0.01673,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "nwtco",
+   "label": "NWTSG Wilms tumour (relapse, histology group)",
+   "n_exp": 459,
+   "n_ctl": 2500,
+   "events": 457,
+   "censored_frac": 0.846,
+   "true_HR": 5.1146,
+   "variants": {
+    "base": {
+     "curve_only_HR": 5.1837,
+     "informed_HR": 4.9215,
+     "curve_only_logerr": 0.01341,
+     "informed_logerr": 0.03847,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 5.4109,
+     "informed_HR": 4.8514,
+     "curve_only_logerr": 0.05633,
+     "informed_logerr": 0.05282,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 5.3101,
+     "informed_HR": 4.9582,
+     "curve_only_logerr": 0.03752,
+     "informed_logerr": 0.03106,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 5.2805,
+     "informed_HR": 4.9459,
+     "curve_only_logerr": 0.03193,
+     "informed_logerr": 0.03354,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 5.2601,
+     "informed_HR": 5.0124,
+     "curve_only_logerr": 0.02805,
+     "informed_logerr": 0.02018,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 5.1039,
+     "informed_HR": 4.9139,
+     "curve_only_logerr": 0.0021,
+     "informed_logerr": 0.04003,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 5.4971,
+     "informed_HR": 4.7173,
+     "curve_only_logerr": 0.07212,
+     "informed_logerr": 0.08085,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 5.1837,
+     "informed_HR": 5.2449,
+     "curve_only_logerr": 0.01341,
+     "informed_logerr": 0.02516,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 5.1837,
+     "informed_HR": 4.7581,
+     "curve_only_logerr": 0.01341,
+     "informed_logerr": 0.07224,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "myeloid",
+   "label": "Myeloid AML RCT (overall survival, trt A vs B)",
+   "n_exp": 329,
+   "n_ctl": 317,
+   "events": 320,
+   "censored_frac": 0.505,
+   "true_HR": 0.7078,
+   "variants": {
+    "base": {
+     "curve_only_HR": 0.6386,
+     "informed_HR": 0.727,
+     "curve_only_logerr": 0.10293,
+     "informed_logerr": 0.02667,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 0.5687,
+     "informed_HR": 0.7191,
+     "curve_only_logerr": 0.21894,
+     "informed_logerr": 0.01573,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 0.595,
+     "informed_HR": 0.7184,
+     "curve_only_logerr": 0.17361,
+     "informed_logerr": 0.01485,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 0.6164,
+     "informed_HR": 0.7428,
+     "curve_only_logerr": 0.13828,
+     "informed_logerr": 0.04817,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 0.6275,
+     "informed_HR": 0.7296,
+     "curve_only_logerr": 0.12047,
+     "informed_logerr": 0.03028,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 0.6571,
+     "informed_HR": 0.7355,
+     "curve_only_logerr": 0.0744,
+     "informed_logerr": 0.03831,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 0.6155,
+     "informed_HR": 0.7361,
+     "curve_only_logerr": 0.13979,
+     "informed_logerr": 0.03917,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 0.6386,
+     "informed_HR": 0.6957,
+     "curve_only_logerr": 0.10293,
+     "informed_logerr": 0.01734,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 0.6386,
+     "informed_HR": 0.7458,
+     "curve_only_logerr": 0.10293,
+     "informed_logerr": 0.05222,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "kidtran",
+   "label": "Kidney transplant (graft survival, by sex)",
+   "n_exp": 339,
+   "n_ctl": 524,
+   "events": 140,
+   "censored_frac": 0.838,
+   "true_HR": 0.9075,
+   "variants": {
+    "base": {
+     "curve_only_HR": 1.0461,
+     "informed_HR": 0.8611,
+     "curve_only_logerr": 0.14216,
+     "informed_logerr": 0.05241,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 1.3975,
+     "informed_HR": 0.8856,
+     "curve_only_logerr": 0.43175,
+     "informed_logerr": 0.02435,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 1.1417,
+     "informed_HR": 0.8101,
+     "curve_only_logerr": 0.22964,
+     "informed_logerr": 0.11349,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 1.0606,
+     "informed_HR": 0.8388,
+     "curve_only_logerr": 0.15596,
+     "informed_logerr": 0.07865,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 1.059,
+     "informed_HR": 0.8894,
+     "curve_only_logerr": 0.15438,
+     "informed_logerr": 0.02016,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 1.0372,
+     "informed_HR": 0.8793,
+     "curve_only_logerr": 0.13365,
+     "informed_logerr": 0.03157,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 1.0702,
+     "informed_HR": 0.8606,
+     "curve_only_logerr": 0.16498,
+     "informed_logerr": 0.05304,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 1.0461,
+     "informed_HR": 0.857,
+     "curve_only_logerr": 0.14216,
+     "informed_logerr": 0.05717,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 1.0461,
+     "informed_HR": 0.8753,
+     "curve_only_logerr": 0.14216,
+     "informed_logerr": 0.03615,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "udca2",
+   "label": "UDCA in PBC RCT (progression, UDCA vs placebo)",
+   "n_exp": 680,
+   "n_ctl": 672,
+   "events": 116,
+   "censored_frac": 0.914,
+   "true_HR": 0.445,
+   "variants": {
+    "base": {
+     "curve_only_HR": 0.4146,
+     "informed_HR": 0.4167,
+     "curve_only_logerr": 0.07075,
+     "informed_logerr": 0.06573,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 0.3032,
+     "informed_HR": 0.419,
+     "curve_only_logerr": 0.38361,
+     "informed_logerr": 0.06001,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 0.318,
+     "informed_HR": 0.4215,
+     "curve_only_logerr": 0.33582,
+     "informed_logerr": 0.05421,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 0.3336,
+     "informed_HR": 0.4079,
+     "curve_only_logerr": 0.28817,
+     "informed_logerr": 0.08701,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 0.3928,
+     "informed_HR": 0.4127,
+     "curve_only_logerr": 0.12459,
+     "informed_logerr": 0.07519,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 0.4155,
+     "informed_HR": 0.4099,
+     "curve_only_logerr": 0.06863,
+     "informed_logerr": 0.08203,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 0.3005,
+     "informed_HR": 0.3975,
+     "curve_only_logerr": 0.39265,
+     "informed_logerr": 0.11284,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 0.4146,
+     "informed_HR": 0.4164,
+     "curve_only_logerr": 0.07075,
+     "informed_logerr": 0.06641,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 0.4146,
+     "informed_HR": 0.4187,
+     "curve_only_logerr": 0.07075,
+     "informed_logerr": 0.06084,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "retinopathy",
+   "label": "Diabetic retinopathy (laser, time to vision loss)",
+   "n_exp": 197,
+   "n_ctl": 197,
+   "events": 155,
+   "censored_frac": 0.607,
+   "true_HR": 0.4602,
+   "variants": {
+    "base": {
+     "curve_only_HR": 0.4123,
+     "informed_HR": 0.4496,
+     "curve_only_logerr": 0.10992,
+     "informed_logerr": 0.0232,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 0.3749,
+     "informed_HR": 0.4525,
+     "curve_only_logerr": 0.20502,
+     "informed_logerr": 0.01673,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 0.3987,
+     "informed_HR": 0.4723,
+     "curve_only_logerr": 0.14326,
+     "informed_logerr": 0.02605,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 0.4223,
+     "informed_HR": 0.4623,
+     "curve_only_logerr": 0.08577,
+     "informed_logerr": 0.00456,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 0.3977,
+     "informed_HR": 0.4393,
+     "curve_only_logerr": 0.14599,
+     "informed_logerr": 0.0465,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 0.4394,
+     "informed_HR": 0.4435,
+     "curve_only_logerr": 0.04616,
+     "informed_logerr": 0.03681,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 0.4178,
+     "informed_HR": 0.4611,
+     "curve_only_logerr": 0.09658,
+     "informed_logerr": 0.00214,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 0.4123,
+     "informed_HR": 0.4586,
+     "curve_only_logerr": 0.10992,
+     "informed_logerr": 0.0035,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 0.4123,
+     "informed_HR": 0.4525,
+     "curve_only_logerr": 0.10992,
+     "informed_logerr": 0.01673,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "mgus2",
+   "label": "MGUS cohort (death, by sex)",
+   "n_exp": 753,
+   "n_ctl": 631,
+   "events": 963,
+   "censored_frac": 0.304,
+   "true_HR": 1.2228,
+   "variants": {
+    "base": {
+     "curve_only_HR": 0.975,
+     "informed_HR": 1.2023,
+     "curve_only_logerr": 0.22643,
+     "informed_logerr": 0.01687,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 0.6862,
+     "informed_HR": 1.1624,
+     "curve_only_logerr": 0.57773,
+     "informed_logerr": 0.05058,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 0.8116,
+     "informed_HR": 1.192,
+     "curve_only_logerr": 0.40981,
+     "informed_logerr": 0.02551,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 0.8718,
+     "informed_HR": 1.1937,
+     "curve_only_logerr": 0.33833,
+     "informed_logerr": 0.02406,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 0.9302,
+     "informed_HR": 1.2125,
+     "curve_only_logerr": 0.27345,
+     "informed_logerr": 0.00842,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 1.0499,
+     "informed_HR": 1.2237,
+     "curve_only_logerr": 0.15243,
+     "informed_logerr": 0.00074,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 0.8708,
+     "informed_HR": 1.1903,
+     "curve_only_logerr": 0.33949,
+     "informed_logerr": 0.0269,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 0.975,
+     "informed_HR": 1.2092,
+     "curve_only_logerr": 0.22643,
+     "informed_logerr": 0.01117,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 0.975,
+     "informed_HR": 1.1856,
+     "curve_only_logerr": 0.22643,
+     "informed_logerr": 0.03085,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "flchain",
+   "label": "Free light chain cohort (death, by sex)",
+   "n_exp": 2500,
+   "n_ctl": 2500,
+   "events": 1378,
+   "censored_frac": 0.724,
+   "true_HR": 1.0998,
+   "variants": {
+    "base": {
+     "curve_only_HR": 0.9555,
+     "informed_HR": 1.0957,
+     "curve_only_logerr": 0.14071,
+     "informed_logerr": 0.0038,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 0.6948,
+     "informed_HR": 1.1031,
+     "curve_only_logerr": 0.45929,
+     "informed_logerr": 0.00297,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 0.7777,
+     "informed_HR": 1.1,
+     "curve_only_logerr": 0.34656,
+     "informed_logerr": 0.00014,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 0.8489,
+     "informed_HR": 1.0973,
+     "curve_only_logerr": 0.25903,
+     "informed_logerr": 0.00228,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 0.9066,
+     "informed_HR": 1.0998,
+     "curve_only_logerr": 0.19318,
+     "informed_logerr": 0.00001,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 0.9991,
+     "informed_HR": 1.1008,
+     "curve_only_logerr": 0.09605,
+     "informed_logerr": 0.00084,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 0.8462,
+     "informed_HR": 1.1081,
+     "curve_only_logerr": 0.26221,
+     "informed_logerr": 0.0075,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 0.9555,
+     "informed_HR": 1.1005,
+     "curve_only_logerr": 0.14071,
+     "informed_logerr": 0.00059,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 0.9555,
+     "informed_HR": 1.0972,
+     "curve_only_logerr": 0.14071,
+     "informed_logerr": 0.0024,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "nafld1",
+   "label": "NAFLD cohort (death, by sex)",
+   "n_exp": 2500,
+   "n_ctl": 2500,
+   "events": 387,
+   "censored_frac": 0.923,
+   "true_HR": 1.0499,
+   "variants": {
+    "base": {
+     "curve_only_HR": 0.9991,
+     "informed_HR": 1.0145,
+     "curve_only_logerr": 0.04959,
+     "informed_logerr": 0.03431,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 1.4716,
+     "informed_HR": 1.0153,
+     "curve_only_logerr": 0.33765,
+     "informed_logerr": 0.03355,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 1.3182,
+     "informed_HR": 1.0552,
+     "curve_only_logerr": 0.22752,
+     "informed_logerr": 0.00499,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 1.1409,
+     "informed_HR": 1.0455,
+     "curve_only_logerr": 0.08309,
+     "informed_logerr": 0.00426,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 1.0995,
+     "informed_HR": 1.0215,
+     "curve_only_logerr": 0.04615,
+     "informed_logerr": 0.02741,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 0.9963,
+     "informed_HR": 1.0451,
+     "curve_only_logerr": 0.05248,
+     "informed_logerr": 0.00466,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 1.1636,
+     "informed_HR": 0.9836,
+     "curve_only_logerr": 0.10276,
+     "informed_logerr": 0.06528,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": false
+    },
+    "ev0.9": {
+     "curve_only_HR": 0.9991,
+     "informed_HR": 1.0448,
+     "curve_only_logerr": 0.04959,
+     "informed_logerr": 0.00489,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 0.9991,
+     "informed_HR": 1.003,
+     "curve_only_logerr": 0.04959,
+     "informed_logerr": 0.04571,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "prostateSurvival",
+   "label": "Prostate cancer (cancer death, grade)",
+   "n_exp": 2500,
+   "n_ctl": 2500,
+   "events": 418,
+   "censored_frac": 0.916,
+   "true_HR": 5.4852,
+   "variants": {
+    "base": {
+     "curve_only_HR": 5.1676,
+     "informed_HR": 5.7548,
+     "curve_only_logerr": 0.05964,
+     "informed_logerr": 0.04798,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 7.8601,
+     "informed_HR": 5.5717,
+     "curve_only_logerr": 0.35975,
+     "informed_logerr": 0.01564,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 7.1231,
+     "informed_HR": 5.9052,
+     "curve_only_logerr": 0.26128,
+     "informed_logerr": 0.07379,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 6.2126,
+     "informed_HR": 5.7407,
+     "curve_only_logerr": 0.12453,
+     "informed_logerr": 0.04553,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 5.4068,
+     "informed_HR": 5.7958,
+     "curve_only_logerr": 0.01439,
+     "informed_logerr": 0.05508,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 5.1868,
+     "informed_HR": 5.8891,
+     "curve_only_logerr": 0.05593,
+     "informed_logerr": 0.07105,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 6.3347,
+     "informed_HR": 5.332,
+     "curve_only_logerr": 0.14399,
+     "informed_logerr": 0.02832,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 5.1676,
+     "informed_HR": 5.7051,
+     "curve_only_logerr": 0.05964,
+     "informed_logerr": 0.03931,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 5.1676,
+     "informed_HR": 5.6772,
+     "curve_only_logerr": 0.05964,
+     "informed_logerr": 0.03441,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "bmt",
+   "label": "Bone marrow transplant (DFS, risk group)",
+   "n_exp": 45,
+   "n_ctl": 38,
+   "events": 58,
+   "censored_frac": 0.301,
+   "true_HR": 1.491,
+   "variants": {
+    "base": {
+     "curve_only_HR": 1.0085,
+     "informed_HR": 1.3312,
+     "curve_only_logerr": 0.39102,
+     "informed_logerr": 0.11339,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 0.6931,
+     "informed_HR": 1.1072,
+     "curve_only_logerr": 0.76606,
+     "informed_logerr": 0.29759,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 0.7712,
+     "informed_HR": 1.2302,
+     "curve_only_logerr": 0.65921,
+     "informed_logerr": 0.19225,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 0.8845,
+     "informed_HR": 1.3416,
+     "curve_only_logerr": 0.52222,
+     "informed_logerr": 0.10559,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 0.9627,
+     "informed_HR": 1.3621,
+     "curve_only_logerr": 0.43745,
+     "informed_logerr": 0.09044,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 1.1656,
+     "informed_HR": 1.4023,
+     "curve_only_logerr": 0.24622,
+     "informed_logerr": 0.06129,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 0.8845,
+     "informed_HR": 1.3535,
+     "curve_only_logerr": 0.52222,
+     "informed_logerr": 0.09672,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 1.0085,
+     "informed_HR": 1.3281,
+     "curve_only_logerr": 0.39102,
+     "informed_logerr": 0.11572,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 1.0085,
+     "informed_HR": 1.3725,
+     "curve_only_logerr": 0.39102,
+     "informed_logerr": 0.08281,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "melanoma",
+   "label": "Melanoma (cancer death, ulceration)",
+   "n_exp": 90,
+   "n_ctl": 115,
+   "events": 57,
+   "censored_frac": 0.722,
+   "true_HR": 4.3567,
+   "variants": {
+    "base": {
+     "curve_only_HR": 3.9863,
+     "informed_HR": 4.6388,
+     "curve_only_logerr": 0.08884,
+     "informed_logerr": 0.06275,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 3.8604,
+     "informed_HR": 4.4678,
+     "curve_only_logerr": 0.12095,
+     "informed_logerr": 0.0252,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 3.9197,
+     "informed_HR": 4.8695,
+     "curve_only_logerr": 0.1057,
+     "informed_logerr": 0.11128,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 3.8341,
+     "informed_HR": 4.2457,
+     "curve_only_logerr": 0.12777,
+     "informed_logerr": 0.02581,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 3.8522,
+     "informed_HR": 4.4471,
+     "curve_only_logerr": 0.12307,
+     "informed_logerr": 0.02053,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 3.9547,
+     "informed_HR": 4.4198,
+     "curve_only_logerr": 0.09681,
+     "informed_logerr": 0.01439,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 3.8341,
+     "informed_HR": 4.0429,
+     "curve_only_logerr": 0.12777,
+     "informed_logerr": 0.07474,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 3.9863,
+     "informed_HR": 4.8026,
+     "curve_only_logerr": 0.08884,
+     "informed_logerr": 0.09744,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 3.9863,
+     "informed_HR": 4.1439,
+     "curve_only_logerr": 0.08884,
+     "informed_logerr": 0.05006,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "pharmacoSmoking",
+   "label": "Smoking-cessation RCT (time to relapse)",
+   "n_exp": 56,
+   "n_ctl": 57,
+   "events": 77,
+   "censored_frac": 0.319,
+   "true_HR": 1.7949,
+   "variants": {
+    "base": {
+     "curve_only_HR": 1.6415,
+     "informed_HR": 1.7457,
+     "curve_only_logerr": 0.08933,
+     "informed_logerr": 0.02778,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 1.5629,
+     "informed_HR": 1.809,
+     "curve_only_logerr": 0.13839,
+     "informed_logerr": 0.00788,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 1.5967,
+     "informed_HR": 1.7786,
+     "curve_only_logerr": 0.11696,
+     "informed_logerr": 0.00909,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 1.6045,
+     "informed_HR": 1.7615,
+     "curve_only_logerr": 0.11209,
+     "informed_logerr": 0.01876,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 1.6618,
+     "informed_HR": 1.8274,
+     "curve_only_logerr": 0.07705,
+     "informed_logerr": 0.01799,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 1.7171,
+     "informed_HR": 1.795,
+     "curve_only_logerr": 0.04427,
+     "informed_logerr": 0.00006,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 1.6045,
+     "informed_HR": 1.7615,
+     "curve_only_logerr": 0.11209,
+     "informed_logerr": 0.01876,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 1.6415,
+     "informed_HR": 1.6689,
+     "curve_only_logerr": 0.08933,
+     "informed_logerr": 0.07276,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 1.6415,
+     "informed_HR": 1.7457,
+     "curve_only_logerr": 0.08933,
+     "informed_logerr": 0.02778,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "gehan",
+   "label": "Gehan leukemia RCT (remission, 6-MP vs control)",
+   "n_exp": 21,
+   "n_ctl": 21,
+   "events": 30,
+   "censored_frac": 0.286,
+   "true_HR": 0.2211,
+   "variants": {
+    "base": {
+     "curve_only_HR": 0.2012,
+     "informed_HR": 0.2397,
+     "curve_only_logerr": 0.0945,
+     "informed_logerr": 0.081,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 0.1821,
+     "informed_HR": 0.262,
+     "curve_only_logerr": 0.19415,
+     "informed_logerr": 0.16961,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 0.2206,
+     "informed_HR": 0.2788,
+     "curve_only_logerr": 0.0022,
+     "informed_logerr": 0.23186,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 0.215,
+     "informed_HR": 0.2455,
+     "curve_only_logerr": 0.02798,
+     "informed_logerr": 0.10458,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 0.212,
+     "informed_HR": 0.2524,
+     "curve_only_logerr": 0.04177,
+     "informed_logerr": 0.13256,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 0.2279,
+     "informed_HR": 0.2585,
+     "curve_only_logerr": 0.03017,
+     "informed_logerr": 0.15618,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 0.215,
+     "informed_HR": 0.2455,
+     "curve_only_logerr": 0.02798,
+     "informed_logerr": 0.10458,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 0.2012,
+     "informed_HR": 0.2579,
+     "curve_only_logerr": 0.0945,
+     "informed_logerr": 0.15408,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 0.2012,
+     "informed_HR": 0.2265,
+     "curve_only_logerr": 0.0945,
+     "informed_logerr": 0.02401,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "tongue",
+   "label": "Tongue cancer (death, ploidy)",
+   "n_exp": 28,
+   "n_ctl": 52,
+   "events": 53,
+   "censored_frac": 0.338,
+   "true_HR": 1.5856,
+   "variants": {
+    "base": {
+     "curve_only_HR": 1.9258,
+     "informed_HR": 1.8273,
+     "curve_only_logerr": 0.19437,
+     "informed_logerr": 0.14189,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 2.7642,
+     "informed_HR": 1.8724,
+     "curve_only_logerr": 0.5558,
+     "informed_logerr": 0.16629,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 1.9833,
+     "informed_HR": 1.5881,
+     "curve_only_logerr": 0.22381,
+     "informed_logerr": 0.00157,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 2.5637,
+     "informed_HR": 1.8996,
+     "curve_only_logerr": 0.48049,
+     "informed_logerr": 0.18068,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 2.204,
+     "informed_HR": 1.863,
+     "curve_only_logerr": 0.32934,
+     "informed_logerr": 0.16122,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 1.8395,
+     "informed_HR": 1.7888,
+     "curve_only_logerr": 0.14856,
+     "informed_logerr": 0.12058,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 2.5637,
+     "informed_HR": 1.8996,
+     "curve_only_logerr": 0.48049,
+     "informed_logerr": 0.18068,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 1.9258,
+     "informed_HR": 1.7928,
+     "curve_only_logerr": 0.19437,
+     "informed_logerr": 0.12285,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 1.9258,
+     "informed_HR": 1.723,
+     "curve_only_logerr": 0.19437,
+     "informed_logerr": 0.08312,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "cancer",
+   "label": "NCCTG lung cancer (OS, by sex)",
+   "n_exp": 90,
+   "n_ctl": 138,
+   "events": 165,
+   "censored_frac": 0.276,
+   "true_HR": 0.5884,
+   "variants": {
+    "base": {
+     "curve_only_HR": 0.7287,
+     "informed_HR": 0.58,
+     "curve_only_logerr": 0.21387,
+     "informed_logerr": 0.01436,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 1.0128,
+     "informed_HR": 0.5252,
+     "curve_only_logerr": 0.54309,
+     "informed_logerr": 0.11362,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 0.9376,
+     "informed_HR": 0.5893,
+     "curve_only_logerr": 0.46592,
+     "informed_logerr": 0.00151,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 0.9074,
+     "informed_HR": 0.5943,
+     "curve_only_logerr": 0.43319,
+     "informed_logerr": 0.01011,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 0.788,
+     "informed_HR": 0.5695,
+     "curve_only_logerr": 0.29215,
+     "informed_logerr": 0.03259,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 0.6773,
+     "informed_HR": 0.5913,
+     "curve_only_logerr": 0.14073,
+     "informed_logerr": 0.00492,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 0.898,
+     "informed_HR": 0.6107,
+     "curve_only_logerr": 0.42286,
+     "informed_logerr": 0.0372,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 0.7287,
+     "informed_HR": 0.5352,
+     "curve_only_logerr": 0.21387,
+     "informed_logerr": 0.09477,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 0.7287,
+     "informed_HR": 0.5871,
+     "curve_only_logerr": 0.21387,
+     "informed_logerr": 0.0021,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "ebmt3",
+   "label": "EBMT transplant (relapse-free survival, T-cell depletion)",
+   "n_exp": 276,
+   "n_ctl": 1928,
+   "events": 841,
+   "censored_frac": 0.618,
+   "true_HR": 1.2849,
+   "variants": {
+    "base": {
+     "curve_only_HR": 1.0082,
+     "informed_HR": 1.2357,
+     "curve_only_logerr": 0.24257,
+     "informed_logerr": 0.03908,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 0.9703,
+     "informed_HR": 1.3963,
+     "curve_only_logerr": 0.28083,
+     "informed_logerr": 0.08317,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 0.9931,
+     "informed_HR": 1.3489,
+     "curve_only_logerr": 0.25764,
+     "informed_logerr": 0.04862,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 1.0001,
+     "informed_HR": 1.3342,
+     "curve_only_logerr": 0.25055,
+     "informed_logerr": 0.03761,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 1.0021,
+     "informed_HR": 1.3093,
+     "curve_only_logerr": 0.24857,
+     "informed_logerr": 0.01876,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 1.0118,
+     "informed_HR": 1.201,
+     "curve_only_logerr": 0.23896,
+     "informed_logerr": 0.06756,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 0.9904,
+     "informed_HR": 1.3074,
+     "curve_only_logerr": 0.26038,
+     "informed_logerr": 0.01734,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 1.0082,
+     "informed_HR": 1.2923,
+     "curve_only_logerr": 0.24257,
+     "informed_logerr": 0.00575,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 1.0082,
+     "informed_HR": 1.1724,
+     "curve_only_logerr": 0.24257,
+     "informed_logerr": 0.09165,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "aidssi",
+   "label": "AIDS cohort (time to AIDS, CCR5 genotype)",
+   "n_exp": 65,
+   "n_ctl": 259,
+   "events": 113,
+   "censored_frac": 0.651,
+   "true_HR": 0.2906,
+   "variants": {
+    "base": {
+     "curve_only_HR": 0.3116,
+     "informed_HR": 0.2678,
+     "curve_only_logerr": 0.06975,
+     "informed_logerr": 0.08176,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 0.5696,
+     "informed_HR": 0.2677,
+     "curve_only_logerr": 0.67304,
+     "informed_logerr": 0.08223,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 0.4396,
+     "informed_HR": 0.247,
+     "curve_only_logerr": 0.41388,
+     "informed_logerr": 0.16256,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 0.3968,
+     "informed_HR": 0.2521,
+     "curve_only_logerr": 0.31157,
+     "informed_logerr": 0.14201,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 0.3558,
+     "informed_HR": 0.2678,
+     "curve_only_logerr": 0.20235,
+     "informed_logerr": 0.08164,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 0.2928,
+     "informed_HR": 0.2483,
+     "curve_only_logerr": 0.00753,
+     "informed_logerr": 0.15749,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 0.3998,
+     "informed_HR": 0.2486,
+     "curve_only_logerr": 0.31891,
+     "informed_logerr": 0.15594,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 0.3116,
+     "informed_HR": 0.2668,
+     "curve_only_logerr": 0.06975,
+     "informed_logerr": 0.08557,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 0.3116,
+     "informed_HR": 0.2654,
+     "curve_only_logerr": 0.06975,
+     "informed_logerr": 0.09059,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "ebmt1",
+   "label": "EBMT transplant (overall survival, risk score)",
+   "n_exp": 167,
+   "n_ctl": 406,
+   "events": 225,
+   "censored_frac": 0.607,
+   "true_HR": 3.9665,
+   "variants": {
+    "base": {
+     "curve_only_HR": 5.0289,
+     "informed_HR": 3.7539,
+     "curve_only_logerr": 0.23732,
+     "informed_logerr": 0.0551,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 5.4479,
+     "informed_HR": 3.85,
+     "curve_only_logerr": 0.31735,
+     "informed_logerr": 0.0298,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 5.3382,
+     "informed_HR": 3.8158,
+     "curve_only_logerr": 0.29701,
+     "informed_logerr": 0.03874,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 5.25,
+     "informed_HR": 3.7966,
+     "curve_only_logerr": 0.28035,
+     "informed_logerr": 0.04378,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 5.2141,
+     "informed_HR": 3.7527,
+     "curve_only_logerr": 0.27349,
+     "informed_logerr": 0.0554,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 4.3073,
+     "informed_HR": 3.757,
+     "curve_only_logerr": 0.08244,
+     "informed_logerr": 0.05427,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 5.2212,
+     "informed_HR": 3.8585,
+     "curve_only_logerr": 0.27484,
+     "informed_logerr": 0.02759,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 5.0289,
+     "informed_HR": 3.4458,
+     "curve_only_logerr": 0.23732,
+     "informed_logerr": 0.14072,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 5.0289,
+     "informed_HR": 3.9368,
+     "curve_only_logerr": 0.23732,
+     "informed_logerr": 0.00752,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "bnct",
+   "error": "too few rows"
+  },
+  {
+   "ds": "cgd_fe",
+   "label": "CGD RCT (time to first serious infection, rIFN-g vs placebo; recurrent→first-event)",
+   "n_exp": 63,
+   "n_ctl": 65,
+   "events": 44,
+   "censored_frac": 0.656,
+   "true_HR": 0.3349,
+   "variants": {
+    "base": {
+     "curve_only_HR": 0.2482,
+     "informed_HR": 0.2628,
+     "curve_only_logerr": 0.29951,
+     "informed_logerr": 0.24248,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 0.186,
+     "informed_HR": 0.2331,
+     "curve_only_logerr": 0.58782,
+     "informed_logerr": 0.36218,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 0.2609,
+     "informed_HR": 0.2783,
+     "curve_only_logerr": 0.24959,
+     "informed_logerr": 0.18505,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 0.2604,
+     "informed_HR": 0.2623,
+     "curve_only_logerr": 0.25157,
+     "informed_logerr": 0.24434,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 0.253,
+     "informed_HR": 0.2618,
+     "curve_only_logerr": 0.28038,
+     "informed_logerr": 0.24637,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 0.2443,
+     "informed_HR": 0.262,
+     "curve_only_logerr": 0.31543,
+     "informed_logerr": 0.24536,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 0.2604,
+     "informed_HR": 0.2732,
+     "curve_only_logerr": 0.25157,
+     "informed_logerr": 0.20346,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 0.2482,
+     "informed_HR": 0.2618,
+     "curve_only_logerr": 0.29951,
+     "informed_logerr": 0.24634,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 0.2482,
+     "informed_HR": 0.2515,
+     "curve_only_logerr": 0.29951,
+     "informed_logerr": 0.28643,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "bladder_fe",
+   "label": "Bladder cancer (time to first recurrence, thiotepa vs placebo; recurrent→first-event)",
+   "n_exp": 38,
+   "n_ctl": 47,
+   "events": 47,
+   "censored_frac": 0.447,
+   "true_HR": 0.6958,
+   "variants": {
+    "base": {
+     "curve_only_HR": 0.6773,
+     "informed_HR": 0.6801,
+     "curve_only_logerr": 0.02703,
+     "informed_logerr": 0.02288,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 0.6948,
+     "informed_HR": 0.6406,
+     "curve_only_logerr": 0.00149,
+     "informed_logerr": 0.08265,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 0.6975,
+     "informed_HR": 0.7084,
+     "curve_only_logerr": 0.00247,
+     "informed_logerr": 0.01786,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 0.688,
+     "informed_HR": 0.7209,
+     "curve_only_logerr": 0.01128,
+     "informed_logerr": 0.03546,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 0.6851,
+     "informed_HR": 0.6737,
+     "curve_only_logerr": 0.01549,
+     "informed_logerr": 0.03233,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 0.671,
+     "informed_HR": 0.6925,
+     "curve_only_logerr": 0.03635,
+     "informed_logerr": 0.00484,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 0.688,
+     "informed_HR": 0.7118,
+     "curve_only_logerr": 0.01128,
+     "informed_logerr": 0.02266,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 0.6773,
+     "informed_HR": 0.7145,
+     "curve_only_logerr": 0.02703,
+     "informed_logerr": 0.02654,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 0.6773,
+     "informed_HR": 0.6785,
+     "curve_only_logerr": 0.02703,
+     "informed_logerr": 0.02516,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "alloauto",
+   "label": "Leukemia transplant (DFS, allogeneic vs autologous)",
+   "n_exp": 50,
+   "n_ctl": 51,
+   "events": 50,
+   "censored_frac": 0.505,
+   "true_HR": 0.8382,
+   "variants": {
+    "base": {
+     "curve_only_HR": 0.6777,
+     "informed_HR": 0.812,
+     "curve_only_logerr": 0.21256,
+     "informed_logerr": 0.03176,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 0.5413,
+     "informed_HR": 0.7008,
+     "curve_only_logerr": 0.43728,
+     "informed_logerr": 0.179,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 0.6082,
+     "informed_HR": 0.9388,
+     "curve_only_logerr": 0.32071,
+     "informed_logerr": 0.11342,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 0.6515,
+     "informed_HR": 0.9244,
+     "curve_only_logerr": 0.25196,
+     "informed_logerr": 0.09796,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 0.6474,
+     "informed_HR": 0.8061,
+     "curve_only_logerr": 0.25831,
+     "informed_logerr": 0.03905,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 0.7466,
+     "informed_HR": 0.8555,
+     "curve_only_logerr": 0.11574,
+     "informed_logerr": 0.02042,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 0.6793,
+     "informed_HR": 0.9244,
+     "curve_only_logerr": 0.21018,
+     "informed_logerr": 0.09796,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 0.6777,
+     "informed_HR": 0.8998,
+     "curve_only_logerr": 0.21256,
+     "informed_logerr": 0.07101,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 0.6777,
+     "informed_HR": 0.7519,
+     "curve_only_logerr": 0.21256,
+     "informed_logerr": 0.10861,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "larynx",
+   "label": "Larynx cancer (death, stage III vs I)",
+   "n_exp": 27,
+   "n_ctl": 33,
+   "events": 32,
+   "censored_frac": 0.467,
+   "true_HR": 1.8374,
+   "variants": {
+    "base": {
+     "curve_only_HR": 1.7112,
+     "informed_HR": 1.7207,
+     "curve_only_logerr": 0.07114,
+     "informed_logerr": 0.06563,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 2.1022,
+     "informed_HR": 1.7493,
+     "curve_only_logerr": 0.13461,
+     "informed_logerr": 0.04916,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 1.7678,
+     "informed_HR": 1.9176,
+     "curve_only_logerr": 0.0386,
+     "informed_logerr": 0.0427,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 1.7164,
+     "informed_HR": 1.819,
+     "curve_only_logerr": 0.06814,
+     "informed_logerr": 0.01007,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 1.6872,
+     "informed_HR": 1.7896,
+     "curve_only_logerr": 0.08526,
+     "informed_logerr": 0.02633,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 1.639,
+     "informed_HR": 1.8916,
+     "curve_only_logerr": 0.11426,
+     "informed_logerr": 0.02907,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 1.6847,
+     "informed_HR": 1.819,
+     "curve_only_logerr": 0.08677,
+     "informed_logerr": 0.01007,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 1.7112,
+     "informed_HR": 2.2848,
+     "curve_only_logerr": 0.07114,
+     "informed_logerr": 0.21794,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 1.7112,
+     "informed_HR": 1.7216,
+     "curve_only_logerr": 0.07114,
+     "informed_logerr": 0.06509,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "burn",
+   "label": "Burn RCT (time to staph infection, body cleansing vs routine bathing)",
+   "n_exp": 84,
+   "n_ctl": 70,
+   "events": 48,
+   "censored_frac": 0.688,
+   "true_HR": 0.5713,
+   "variants": {
+    "base": {
+     "curve_only_HR": 0.4663,
+     "informed_HR": 0.575,
+     "curve_only_logerr": 0.20306,
+     "informed_logerr": 0.00654,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 0.5391,
+     "informed_HR": 0.8528,
+     "curve_only_logerr": 0.05794,
+     "informed_logerr": 0.40068,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 0.5065,
+     "informed_HR": 0.6785,
+     "curve_only_logerr": 0.12042,
+     "informed_logerr": 0.17207,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 0.4905,
+     "informed_HR": 0.5984,
+     "curve_only_logerr": 0.15241,
+     "informed_logerr": 0.04646,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 0.4653,
+     "informed_HR": 0.6024,
+     "curve_only_logerr": 0.20516,
+     "informed_logerr": 0.05304,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 0.4579,
+     "informed_HR": 0.6511,
+     "curve_only_logerr": 0.22117,
+     "informed_logerr": 0.13074,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 0.4905,
+     "informed_HR": 0.5816,
+     "curve_only_logerr": 0.15241,
+     "informed_logerr": 0.01795,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 0.4663,
+     "informed_HR": 0.5842,
+     "curve_only_logerr": 0.20306,
+     "informed_logerr": 0.02243,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 0.4663,
+     "informed_HR": 0.5308,
+     "curve_only_logerr": 0.20306,
+     "informed_logerr": 0.07345,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "pneumon",
+   "label": "Infant pneumonia (time to hospitalization, mother smoking)",
+   "n_exp": 838,
+   "n_ctl": 2285,
+   "events": 62,
+   "censored_frac": 0.98,
+   "true_HR": 2.2373,
+   "variants": {
+    "base": {
+     "curve_only_HR": 2.2997,
+     "informed_HR": 2.2324,
+     "curve_only_logerr": 0.02751,
+     "informed_logerr": 0.00218,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 2.2957,
+     "informed_HR": 2.2064,
+     "curve_only_logerr": 0.02577,
+     "informed_logerr": 0.01392,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 2.2969,
+     "informed_HR": 2.2226,
+     "curve_only_logerr": 0.02628,
+     "informed_logerr": 0.0066,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 2.2988,
+     "informed_HR": 2.167,
+     "curve_only_logerr": 0.02713,
+     "informed_logerr": 0.03191,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 2.2985,
+     "informed_HR": 2.2285,
+     "curve_only_logerr": 0.027,
+     "informed_logerr": 0.00395,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 2.3005,
+     "informed_HR": 2.2493,
+     "curve_only_logerr": 0.02786,
+     "informed_logerr": 0.00533,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 2.0314,
+     "informed_HR": 1.98,
+     "curve_only_logerr": 0.09655,
+     "informed_logerr": 0.12216,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 2.2997,
+     "informed_HR": 2.2655,
+     "curve_only_logerr": 0.02751,
+     "informed_logerr": 0.01254,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 2.2997,
+     "informed_HR": 2.416,
+     "curve_only_logerr": 0.02751,
+     "informed_logerr": 0.07683,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "bfeed",
+   "label": "Breastfeeding (time to weaning, mother smoking)",
+   "n_exp": 270,
+   "n_ctl": 657,
+   "events": 892,
+   "censored_frac": 0.038,
+   "true_HR": 1.2446,
+   "variants": {
+    "base": {
+     "curve_only_HR": 2.1789,
+     "informed_HR": 1.5642,
+     "curve_only_logerr": 0.55999,
+     "informed_logerr": 0.22856,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 4.0504,
+     "informed_HR": 1.9502,
+     "curve_only_logerr": 1.18001,
+     "informed_logerr": 0.44913,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 3.2642,
+     "informed_HR": 1.8578,
+     "curve_only_logerr": 0.96419,
+     "informed_logerr": 0.40055,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 2.6971,
+     "informed_HR": 1.5572,
+     "curve_only_logerr": 0.77336,
+     "informed_logerr": 0.22408,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 2.5401,
+     "informed_HR": 1.6009,
+     "curve_only_logerr": 0.71338,
+     "informed_logerr": 0.25174,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 1.8799,
+     "informed_HR": 1.4335,
+     "curve_only_logerr": 0.41241,
+     "informed_logerr": 0.14131,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 2.6499,
+     "informed_HR": 1.538,
+     "curve_only_logerr": 0.7557,
+     "informed_logerr": 0.2117,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 2.1789,
+     "informed_HR": 1.6064,
+     "curve_only_logerr": 0.55999,
+     "informed_logerr": 0.25519,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 2.1789,
+     "informed_HR": 1.544,
+     "curve_only_logerr": 0.55999,
+     "informed_logerr": 0.21558,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "hepatoCellular",
+   "label": "Hepatocellular carcinoma (OS, vascular invasion)",
+   "n_exp": 41,
+   "n_ctl": 186,
+   "events": 97,
+   "censored_frac": 0.573,
+   "true_HR": 2.1799,
+   "variants": {
+    "base": {
+     "curve_only_HR": 2.0104,
+     "informed_HR": 1.9726,
+     "curve_only_logerr": 0.08093,
+     "informed_logerr": 0.09991,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 2.4382,
+     "informed_HR": 2.0155,
+     "curve_only_logerr": 0.112,
+     "informed_logerr": 0.0784,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 2.3101,
+     "informed_HR": 2.0821,
+     "curve_only_logerr": 0.05802,
+     "informed_logerr": 0.04589,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 2.1437,
+     "informed_HR": 2.0878,
+     "curve_only_logerr": 0.01672,
+     "informed_logerr": 0.04314,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 2.0983,
+     "informed_HR": 2.0211,
+     "curve_only_logerr": 0.03813,
+     "informed_logerr": 0.07562,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 1.9875,
+     "informed_HR": 2.0388,
+     "curve_only_logerr": 0.0924,
+     "informed_logerr": 0.06689,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 2.1389,
+     "informed_HR": 2.1608,
+     "curve_only_logerr": 0.01899,
+     "informed_logerr": 0.00877,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 2.0104,
+     "informed_HR": 2.1851,
+     "curve_only_logerr": 0.08093,
+     "informed_logerr": 0.00239,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 2.0104,
+     "informed_HR": 1.8552,
+     "curve_only_logerr": 0.08093,
+     "informed_logerr": 0.16129,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "cbio_luad",
+   "label": "TCGA lung adeno (OS, late vs early stage)",
+   "n_exp": 105,
+   "n_ctl": 394,
+   "events": 181,
+   "censored_frac": 0.637,
+   "true_HR": 2.6505,
+   "variants": {
+    "base": {
+     "curve_only_HR": 2.7021,
+     "informed_HR": 2.6675,
+     "curve_only_logerr": 0.01929,
+     "informed_logerr": 0.00642,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 3.3988,
+     "informed_HR": 2.8067,
+     "curve_only_logerr": 0.24868,
+     "informed_logerr": 0.05726,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 2.7725,
+     "informed_HR": 2.3942,
+     "curve_only_logerr": 0.04503,
+     "informed_logerr": 0.10169,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 2.7426,
+     "informed_HR": 2.542,
+     "curve_only_logerr": 0.03418,
+     "informed_logerr": 0.0418,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 2.7376,
+     "informed_HR": 2.6038,
+     "curve_only_logerr": 0.03233,
+     "informed_logerr": 0.01776,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 2.6659,
+     "informed_HR": 2.7091,
+     "curve_only_logerr": 0.00579,
+     "informed_logerr": 0.02187,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 2.7191,
+     "informed_HR": 2.5069,
+     "curve_only_logerr": 0.02556,
+     "informed_logerr": 0.0557,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 2.7021,
+     "informed_HR": 2.7845,
+     "curve_only_logerr": 0.01929,
+     "informed_logerr": 0.04935,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 2.7021,
+     "informed_HR": 2.5879,
+     "curve_only_logerr": 0.01929,
+     "informed_logerr": 0.02389,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "cbio_coadread",
+   "label": "TCGA colorectal (OS, late vs early stage)",
+   "n_exp": 247,
+   "n_ctl": 309,
+   "events": 111,
+   "censored_frac": 0.8,
+   "true_HR": 3.1074,
+   "variants": {
+    "base": {
+     "curve_only_HR": 1.6957,
+     "informed_HR": 3.2747,
+     "curve_only_logerr": 0.6057,
+     "informed_logerr": 0.05245,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 1.4642,
+     "informed_HR": 3.6146,
+     "curve_only_logerr": 0.75249,
+     "informed_logerr": 0.15121,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 1.5794,
+     "informed_HR": 4.3543,
+     "curve_only_logerr": 0.67675,
+     "informed_logerr": 0.33738,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 1.5936,
+     "informed_HR": 3.1031,
+     "curve_only_logerr": 0.66777,
+     "informed_logerr": 0.00136,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 1.6773,
+     "informed_HR": 3.5424,
+     "curve_only_logerr": 0.6166,
+     "informed_logerr": 0.13103,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 1.7853,
+     "informed_HR": 3.4375,
+     "curve_only_logerr": 0.55419,
+     "informed_logerr": 0.10096,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 1.5953,
+     "informed_HR": 3.0839,
+     "curve_only_logerr": 0.66671,
+     "informed_logerr": 0.00757,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 1.6957,
+     "informed_HR": 3.3352,
+     "curve_only_logerr": 0.6057,
+     "informed_logerr": 0.07075,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 1.6957,
+     "informed_HR": 3.1518,
+     "curve_only_logerr": 0.6057,
+     "informed_logerr": 0.01418,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "cbio_stad",
+   "label": "TCGA stomach (OS, late vs early stage)",
+   "n_exp": 224,
+   "n_ctl": 183,
+   "events": 160,
+   "censored_frac": 0.607,
+   "true_HR": 2.1944,
+   "variants": {
+    "base": {
+     "curve_only_HR": 1.6455,
+     "informed_HR": 2.3077,
+     "curve_only_logerr": 0.28786,
+     "informed_logerr": 0.05032,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 1.1782,
+     "informed_HR": 1.896,
+     "curve_only_logerr": 0.62191,
+     "informed_logerr": 0.14618,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 1.3772,
+     "informed_HR": 2.3614,
+     "curve_only_logerr": 0.46591,
+     "informed_logerr": 0.07335,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 1.4426,
+     "informed_HR": 2.1339,
+     "curve_only_logerr": 0.41948,
+     "informed_logerr": 0.02797,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 1.5237,
+     "informed_HR": 2.1357,
+     "curve_only_logerr": 0.3648,
+     "informed_logerr": 0.02714,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 1.7036,
+     "informed_HR": 2.3409,
+     "curve_only_logerr": 0.25315,
+     "informed_logerr": 0.06462,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 1.4437,
+     "informed_HR": 2.1241,
+     "curve_only_logerr": 0.41871,
+     "informed_logerr": 0.03256,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 1.6455,
+     "informed_HR": 2.3702,
+     "curve_only_logerr": 0.28786,
+     "informed_logerr": 0.07704,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 1.6455,
+     "informed_HR": 2.3043,
+     "curve_only_logerr": 0.28786,
+     "informed_logerr": 0.04884,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "cbio_kirc",
+   "label": "TCGA kidney clear-cell (OS, late vs early stage)",
+   "n_exp": 209,
+   "n_ctl": 301,
+   "events": 170,
+   "censored_frac": 0.667,
+   "true_HR": 4.0521,
+   "variants": {
+    "base": {
+     "curve_only_HR": 2.6001,
+     "informed_HR": 4.2786,
+     "curve_only_logerr": 0.44367,
+     "informed_logerr": 0.05438,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 3.0648,
+     "informed_HR": 4.3606,
+     "curve_only_logerr": 0.27925,
+     "informed_logerr": 0.07337,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 3.0638,
+     "informed_HR": 4.6458,
+     "curve_only_logerr": 0.27959,
+     "informed_logerr": 0.13673,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 2.9409,
+     "informed_HR": 3.8905,
+     "curve_only_logerr": 0.32051,
+     "informed_logerr": 0.04071,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 3.0498,
+     "informed_HR": 4.2071,
+     "curve_only_logerr": 0.28416,
+     "informed_logerr": 0.03754,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 3.0123,
+     "informed_HR": 4.1686,
+     "curve_only_logerr": 0.29652,
+     "informed_logerr": 0.02835,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 2.9165,
+     "informed_HR": 3.9434,
+     "curve_only_logerr": 0.32885,
+     "informed_logerr": 0.0272,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 2.6001,
+     "informed_HR": 4.7096,
+     "curve_only_logerr": 0.44367,
+     "informed_logerr": 0.15036,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 2.6001,
+     "informed_HR": 3.8807,
+     "curve_only_logerr": 0.44367,
+     "informed_logerr": 0.04323,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "cbio_hnsc",
+   "label": "TCGA head & neck (OS, late vs early stage)",
+   "n_exp": 349,
+   "n_ctl": 103,
+   "events": 191,
+   "censored_frac": 0.577,
+   "true_HR": 1.7618,
+   "variants": {
+    "base": {
+     "curve_only_HR": 1.1019,
+     "informed_HR": 1.67,
+     "curve_only_logerr": 0.46929,
+     "informed_logerr": 0.05356,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 0.8216,
+     "informed_HR": 1.5523,
+     "curve_only_logerr": 0.76289,
+     "informed_logerr": 0.12661,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 0.9687,
+     "informed_HR": 1.8786,
+     "curve_only_logerr": 0.59813,
+     "informed_logerr": 0.06417,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 1.1771,
+     "informed_HR": 1.6697,
+     "curve_only_logerr": 0.40329,
+     "informed_logerr": 0.05371,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 1.0433,
+     "informed_HR": 1.8204,
+     "curve_only_logerr": 0.52393,
+     "informed_logerr": 0.03267,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 1.1388,
+     "informed_HR": 1.7887,
+     "curve_only_logerr": 0.43638,
+     "informed_logerr": 0.01515,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 1.1523,
+     "informed_HR": 1.6683,
+     "curve_only_logerr": 0.42456,
+     "informed_logerr": 0.05454,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 1.1019,
+     "informed_HR": 1.7176,
+     "curve_only_logerr": 0.46929,
+     "informed_logerr": 0.02546,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 1.1019,
+     "informed_HR": 1.6936,
+     "curve_only_logerr": 0.46929,
+     "informed_logerr": 0.03948,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "cbio_skcm",
+   "label": "TCGA melanoma (OS, late vs early stage)",
+   "n_exp": 188,
+   "n_ctl": 203,
+   "events": 192,
+   "censored_frac": 0.509,
+   "true_HR": 1.6703,
+   "variants": {
+    "base": {
+     "curve_only_HR": 1.6444,
+     "informed_HR": 1.8145,
+     "curve_only_logerr": 0.01562,
+     "informed_logerr": 0.08281,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 2.1563,
+     "informed_HR": 2.021,
+     "curve_only_logerr": 0.25537,
+     "informed_logerr": 0.19058,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 1.6434,
+     "informed_HR": 1.7688,
+     "curve_only_logerr": 0.01624,
+     "informed_logerr": 0.05728,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 1.5131,
+     "informed_HR": 1.6601,
+     "curve_only_logerr": 0.09888,
+     "informed_logerr": 0.00611,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 1.6905,
+     "informed_HR": 1.8206,
+     "curve_only_logerr": 0.01201,
+     "informed_logerr": 0.08617,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 1.4931,
+     "informed_HR": 1.785,
+     "curve_only_logerr": 0.11219,
+     "informed_logerr": 0.06638,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 1.5189,
+     "informed_HR": 1.6801,
+     "curve_only_logerr": 0.09505,
+     "informed_logerr": 0.00584,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 1.6444,
+     "informed_HR": 1.8195,
+     "curve_only_logerr": 0.01562,
+     "informed_logerr": 0.08553,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 1.6444,
+     "informed_HR": 1.7564,
+     "curve_only_logerr": 0.01562,
+     "informed_logerr": 0.05027,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "cbio_blca",
+   "label": "TCGA bladder (OS, late vs early stage)",
+   "n_exp": 276,
+   "n_ctl": 131,
+   "events": 179,
+   "censored_frac": 0.56,
+   "true_HR": 2.2343,
+   "variants": {
+    "base": {
+     "curve_only_HR": 1.3636,
+     "informed_HR": 2.2678,
+     "curve_only_logerr": 0.4938,
+     "informed_logerr": 0.01489,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 1.1071,
+     "informed_HR": 1.4617,
+     "curve_only_logerr": 0.70222,
+     "informed_logerr": 0.4243,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 1.0688,
+     "informed_HR": 2.07,
+     "curve_only_logerr": 0.73736,
+     "informed_logerr": 0.07638,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 1.2125,
+     "informed_HR": 2.1529,
+     "curve_only_logerr": 0.61128,
+     "informed_logerr": 0.03712,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 1.4496,
+     "informed_HR": 2.3264,
+     "curve_only_logerr": 0.43266,
+     "informed_logerr": 0.04039,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 1.5258,
+     "informed_HR": 2.3192,
+     "curve_only_logerr": 0.38143,
+     "informed_logerr": 0.03729,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 1.2049,
+     "informed_HR": 2.1432,
+     "curve_only_logerr": 0.61754,
+     "informed_logerr": 0.04161,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 1.3636,
+     "informed_HR": 2.2965,
+     "curve_only_logerr": 0.4938,
+     "informed_logerr": 0.02746,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 1.3636,
+     "informed_HR": 2.2203,
+     "curve_only_logerr": 0.4938,
+     "informed_logerr": 0.00631,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "cbio_lusc",
+   "label": "TCGA lung squamous (OS, late vs early stage)",
+   "n_exp": 89,
+   "n_ctl": 388,
+   "events": 203,
+   "censored_frac": 0.574,
+   "true_HR": 1.636,
+   "variants": {
+    "base": {
+     "curve_only_HR": 1.5801,
+     "informed_HR": 1.6591,
+     "curve_only_logerr": 0.03477,
+     "informed_logerr": 0.01405,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 2.224,
+     "informed_HR": 2.0896,
+     "curve_only_logerr": 0.30709,
+     "informed_logerr": 0.24476,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 1.7487,
+     "informed_HR": 1.6939,
+     "curve_only_logerr": 0.06667,
+     "informed_logerr": 0.03481,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 1.8942,
+     "informed_HR": 1.6945,
+     "curve_only_logerr": 0.14656,
+     "informed_logerr": 0.03515,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 1.7404,
+     "informed_HR": 1.7473,
+     "curve_only_logerr": 0.06188,
+     "informed_logerr": 0.06583,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 1.4762,
+     "informed_HR": 1.6837,
+     "curve_only_logerr": 0.10274,
+     "informed_logerr": 0.02874,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 1.8872,
+     "informed_HR": 1.6912,
+     "curve_only_logerr": 0.14285,
+     "informed_logerr": 0.03321,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 1.5801,
+     "informed_HR": 1.7076,
+     "curve_only_logerr": 0.03477,
+     "informed_logerr": 0.04285,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 1.5801,
+     "informed_HR": 1.5802,
+     "curve_only_logerr": 0.03477,
+     "informed_logerr": 0.03465,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "cbio_esca",
+   "label": "TCGA esophageal (OS, late vs early stage)",
+   "n_exp": 64,
+   "n_ctl": 96,
+   "events": 64,
+   "censored_frac": 0.6,
+   "true_HR": 3.0986,
+   "variants": {
+    "base": {
+     "curve_only_HR": 4.1663,
+     "informed_HR": 3.0901,
+     "curve_only_logerr": 0.29607,
+     "informed_logerr": 0.00275,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 6.1976,
+     "informed_HR": 3.8811,
+     "curve_only_logerr": 0.69321,
+     "informed_logerr": 0.22517,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 5.2239,
+     "informed_HR": 2.8498,
+     "curve_only_logerr": 0.52229,
+     "informed_logerr": 0.08369,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 3.6949,
+     "informed_HR": 3.5783,
+     "curve_only_logerr": 0.17601,
+     "informed_logerr": 0.14395,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 4.6686,
+     "informed_HR": 3.5235,
+     "curve_only_logerr": 0.40992,
+     "informed_logerr": 0.12849,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 3.4221,
+     "informed_HR": 3.3655,
+     "curve_only_logerr": 0.0993,
+     "informed_logerr": 0.08262,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 3.5928,
+     "informed_HR": 3.5931,
+     "curve_only_logerr": 0.14799,
+     "informed_logerr": 0.14805,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 4.1663,
+     "informed_HR": 3.1871,
+     "curve_only_logerr": 0.29607,
+     "informed_logerr": 0.02817,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 4.1663,
+     "informed_HR": 3.1203,
+     "curve_only_logerr": 0.29607,
+     "informed_logerr": 0.00698,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "cbio_lihc",
+   "label": "TCGA liver HCC (OS, late vs early stage)",
+   "n_exp": 88,
+   "n_ctl": 257,
+   "events": 119,
+   "censored_frac": 0.655,
+   "true_HR": 2.3364,
+   "variants": {
+    "base": {
+     "curve_only_HR": 1.8782,
+     "informed_HR": 2.4526,
+     "curve_only_logerr": 0.2183,
+     "informed_logerr": 0.04854,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 1.2447,
+     "informed_HR": 2.391,
+     "curve_only_logerr": 0.62973,
+     "informed_logerr": 0.02309,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 1.714,
+     "informed_HR": 2.4345,
+     "curve_only_logerr": 0.30976,
+     "informed_logerr": 0.04113,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 1.7226,
+     "informed_HR": 2.4227,
+     "curve_only_logerr": 0.3048,
+     "informed_logerr": 0.03624,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 1.7716,
+     "informed_HR": 2.453,
+     "curve_only_logerr": 0.27675,
+     "informed_logerr": 0.04869,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 2.1586,
+     "informed_HR": 2.4156,
+     "curve_only_logerr": 0.07917,
+     "informed_logerr": 0.03334,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 1.7548,
+     "informed_HR": 2.409,
+     "curve_only_logerr": 0.28629,
+     "informed_logerr": 0.03059,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 1.8782,
+     "informed_HR": 2.4285,
+     "curve_only_logerr": 0.2183,
+     "informed_logerr": 0.03863,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 1.8782,
+     "informed_HR": 2.4558,
+     "curve_only_logerr": 0.2183,
+     "informed_logerr": 0.04983,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "cbio_kirp",
+   "label": "TCGA kidney papillary (OS, late vs early stage)",
+   "n_exp": 64,
+   "n_ctl": 189,
+   "events": 38,
+   "censored_frac": 0.85,
+   "true_HR": 6.1301,
+   "variants": {
+    "base": {
+     "curve_only_HR": 2.548,
+     "informed_HR": 15.5958,
+     "curve_only_logerr": 0.87791,
+     "informed_logerr": 0.9338,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 2.3144,
+     "informed_HR": 7.2031,
+     "curve_only_logerr": 0.97405,
+     "informed_logerr": 0.16131,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 2.3294,
+     "informed_HR": 7.0437,
+     "curve_only_logerr": 0.96759,
+     "informed_logerr": 0.13893,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 2.3237,
+     "informed_HR": 7.7443,
+     "curve_only_logerr": 0.97004,
+     "informed_logerr": 0.23375,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 2.4774,
+     "informed_HR": 7.3255,
+     "curve_only_logerr": 0.90598,
+     "informed_logerr": 0.17816,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 2.5485,
+     "informed_HR": 7.6149,
+     "curve_only_logerr": 0.8777,
+     "informed_logerr": 0.2169,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 2.2909,
+     "informed_HR": 7.5296,
+     "curve_only_logerr": 0.98427,
+     "informed_logerr": 0.20564,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 2.548,
+     "informed_HR": 15.6837,
+     "curve_only_logerr": 0.87791,
+     "informed_logerr": 0.93942,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 2.548,
+     "informed_HR": 10.4799,
+     "curve_only_logerr": 0.87791,
+     "informed_logerr": 0.53626,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "cbio_acc",
+   "label": "TCGA adrenocortical (OS, late vs early stage)",
+   "n_exp": 35,
+   "n_ctl": 53,
+   "events": 31,
+   "censored_frac": 0.648,
+   "true_HR": 7.5898,
+   "variants": {
+    "base": {
+     "curve_only_HR": 4.5097,
+     "informed_HR": 5.6638,
+     "curve_only_logerr": 0.52058,
+     "informed_logerr": 0.29272,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 4.328,
+     "informed_HR": 13.0323,
+     "curve_only_logerr": 0.56169,
+     "informed_logerr": 0.54063,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 4.4155,
+     "informed_HR": 6.2727,
+     "curve_only_logerr": 0.54168,
+     "informed_logerr": 0.19059,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 4.4852,
+     "informed_HR": 6.3805,
+     "curve_only_logerr": 0.52601,
+     "informed_logerr": 0.17356,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 4.4686,
+     "informed_HR": 6.6684,
+     "curve_only_logerr": 0.52973,
+     "informed_logerr": 0.12942,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 4.4066,
+     "informed_HR": 5.949,
+     "curve_only_logerr": 0.54369,
+     "informed_logerr": 0.24358,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 4.4852,
+     "informed_HR": 6.4952,
+     "curve_only_logerr": 0.52601,
+     "informed_logerr": 0.15575,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 4.5097,
+     "informed_HR": 5.6857,
+     "curve_only_logerr": 0.52058,
+     "informed_logerr": 0.28885,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 4.5097,
+     "informed_HR": 5.6039,
+     "curve_only_logerr": 0.52058,
+     "informed_logerr": 0.30335,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "cbio_brca",
+   "label": "TCGA breast (OS, late vs early stage)",
+   "n_exp": 264,
+   "n_ctl": 788,
+   "events": 143,
+   "censored_frac": 0.864,
+   "true_HR": 2.695,
+   "variants": {
+    "base": {
+     "curve_only_HR": 1.6581,
+     "informed_HR": 2.7416,
+     "curve_only_logerr": 0.48573,
+     "informed_logerr": 0.01712,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 2.0901,
+     "informed_HR": 2.3133,
+     "curve_only_logerr": 0.25418,
+     "informed_logerr": 0.15273,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 1.8098,
+     "informed_HR": 2.51,
+     "curve_only_logerr": 0.39818,
+     "informed_logerr": 0.07113,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 1.7524,
+     "informed_HR": 2.7528,
+     "curve_only_logerr": 0.43043,
+     "informed_logerr": 0.02123,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 1.7188,
+     "informed_HR": 2.838,
+     "curve_only_logerr": 0.44977,
+     "informed_logerr": 0.05169,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 1.8836,
+     "informed_HR": 2.9181,
+     "curve_only_logerr": 0.35824,
+     "informed_logerr": 0.07953,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 1.7395,
+     "informed_HR": 2.7034,
+     "curve_only_logerr": 0.43782,
+     "informed_logerr": 0.0031,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 1.6581,
+     "informed_HR": 2.8089,
+     "curve_only_logerr": 0.48573,
+     "informed_logerr": 0.04137,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 1.6581,
+     "informed_HR": 2.6718,
+     "curve_only_logerr": 0.48573,
+     "informed_logerr": 0.00867,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "cbio_meso",
+   "label": "TCGA mesothelioma (OS, late vs early stage)",
+   "n_exp": 60,
+   "n_ctl": 25,
+   "events": 73,
+   "censored_frac": 0.141,
+   "true_HR": 0.9925,
+   "variants": {
+    "base": {
+     "curve_only_HR": 1.2006,
+     "informed_HR": 1.1181,
+     "curve_only_logerr": 0.19034,
+     "informed_logerr": 0.11919,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": false
+    },
+    "K3": {
+     "curve_only_HR": 1.1282,
+     "informed_HR": 0.9275,
+     "curve_only_logerr": 0.1282,
+     "informed_logerr": 0.06773,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 1.2688,
+     "informed_HR": 1.0681,
+     "curve_only_logerr": 0.24565,
+     "informed_logerr": 0.07345,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": false
+    },
+    "K5": {
+     "curve_only_HR": 1.1965,
+     "informed_HR": 1.0127,
+     "curve_only_logerr": 0.18694,
+     "informed_logerr": 0.02014,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": false
+    },
+    "K6": {
+     "curve_only_HR": 0.9828,
+     "informed_HR": 0.9887,
+     "curve_only_logerr": 0.00982,
+     "informed_logerr": 0.00379,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 0.993,
+     "informed_HR": 1.0491,
+     "curve_only_logerr": 0.00056,
+     "informed_logerr": 0.05552,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": false
+    },
+    "K5r2": {
+     "curve_only_HR": 1.2072,
+     "informed_HR": 1.0201,
+     "curve_only_logerr": 0.19586,
+     "informed_logerr": 0.02749,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": false
+    },
+    "ev0.9": {
+     "curve_only_HR": 1.2006,
+     "informed_HR": 0.9426,
+     "curve_only_logerr": 0.19034,
+     "informed_logerr": 0.05159,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 1.2006,
+     "informed_HR": 1.1651,
+     "curve_only_logerr": 0.19034,
+     "informed_logerr": 0.16036,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": false
+    }
+   }
+  },
+  {
+   "ds": "cbio2_brcaMETABRIC_grade",
+   "label": "METABRIC breast (OS, grade 3 vs 1)",
+   "n_exp": 953,
+   "n_ctl": 169,
+   "events": 655,
+   "censored_frac": 0.416,
+   "true_HR": 1.6261,
+   "variants": {
+    "base": {
+     "curve_only_HR": 1.0781,
+     "informed_HR": 1.5766,
+     "curve_only_logerr": 0.41093,
+     "informed_logerr": 0.03092,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 0.8666,
+     "informed_HR": 1.5686,
+     "curve_only_logerr": 0.62933,
+     "informed_logerr": 0.036,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 0.9989,
+     "informed_HR": 1.5084,
+     "curve_only_logerr": 0.4873,
+     "informed_logerr": 0.07513,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 1.1299,
+     "informed_HR": 1.5852,
+     "curve_only_logerr": 0.36404,
+     "informed_logerr": 0.02547,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 1.011,
+     "informed_HR": 1.5835,
+     "curve_only_logerr": 0.47519,
+     "informed_logerr": 0.02651,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 1.1176,
+     "informed_HR": 1.5379,
+     "curve_only_logerr": 0.37497,
+     "informed_logerr": 0.05577,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 1.1291,
+     "informed_HR": 1.5774,
+     "curve_only_logerr": 0.36475,
+     "informed_logerr": 0.03038,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 1.0781,
+     "informed_HR": 1.6563,
+     "curve_only_logerr": 0.41093,
+     "informed_logerr": 0.01841,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 1.0781,
+     "informed_HR": 1.4922,
+     "curve_only_logerr": 0.41093,
+     "informed_logerr": 0.08595,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "cbio2_brcaMETABRIC_er_status",
+   "label": "METABRIC breast (OS, ER-negative vs positive)",
+   "n_exp": 473,
+   "n_ctl": 1507,
+   "events": 1144,
+   "censored_frac": 0.422,
+   "true_HR": 1.1599,
+   "variants": {
+    "base": {
+     "curve_only_HR": 1.1691,
+     "informed_HR": 1.1638,
+     "curve_only_logerr": 0.0079,
+     "informed_logerr": 0.00334,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 1.8643,
+     "informed_HR": 1.1901,
+     "curve_only_logerr": 0.47457,
+     "informed_logerr": 0.02571,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 1.5284,
+     "informed_HR": 1.196,
+     "curve_only_logerr": 0.27589,
+     "informed_logerr": 0.03064,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 1.371,
+     "informed_HR": 1.1677,
+     "curve_only_logerr": 0.1672,
+     "informed_logerr": 0.00673,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 1.2928,
+     "informed_HR": 1.1724,
+     "curve_only_logerr": 0.10847,
+     "informed_logerr": 0.01073,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 1.2432,
+     "informed_HR": 1.1649,
+     "curve_only_logerr": 0.06935,
+     "informed_logerr": 0.00427,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 1.3771,
+     "informed_HR": 1.1786,
+     "curve_only_logerr": 0.17165,
+     "informed_logerr": 0.01599,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 1.1691,
+     "informed_HR": 1.2107,
+     "curve_only_logerr": 0.0079,
+     "informed_logerr": 0.0429,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 1.1691,
+     "informed_HR": 1.1451,
+     "curve_only_logerr": 0.0079,
+     "informed_logerr": 0.01285,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "cbio2_brcaMETABRIC_tumor_stage",
+   "label": "METABRIC breast (OS, stage 2 vs 1)",
+   "n_exp": 825,
+   "n_ctl": 501,
+   "events": 725,
+   "censored_frac": 0.453,
+   "true_HR": 1.8122,
+   "variants": {
+    "base": {
+     "curve_only_HR": 1.3173,
+     "informed_HR": 1.7753,
+     "curve_only_logerr": 0.31899,
+     "informed_logerr": 0.02058,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 0.8703,
+     "informed_HR": 1.7858,
+     "curve_only_logerr": 0.73347,
+     "informed_logerr": 0.01471,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 0.9859,
+     "informed_HR": 1.7184,
+     "curve_only_logerr": 0.60874,
+     "informed_logerr": 0.05316,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 1.1118,
+     "informed_HR": 1.819,
+     "curve_only_logerr": 0.48853,
+     "informed_logerr": 0.00371,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 1.1772,
+     "informed_HR": 1.7857,
+     "curve_only_logerr": 0.43142,
+     "informed_logerr": 0.01472,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 1.4512,
+     "informed_HR": 1.7558,
+     "curve_only_logerr": 0.2222,
+     "informed_logerr": 0.03162,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 1.1212,
+     "informed_HR": 1.81,
+     "curve_only_logerr": 0.48011,
+     "informed_logerr": 0.00121,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 1.3173,
+     "informed_HR": 1.846,
+     "curve_only_logerr": 0.31899,
+     "informed_logerr": 0.01845,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 1.3173,
+     "informed_HR": 1.6869,
+     "curve_only_logerr": 0.31899,
+     "informed_logerr": 0.07165,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "cbio2_prad_gleason_score",
+   "label": "SU2C prostate (OS, Gleason 9 vs 7)",
+   "n_exp": 35,
+   "n_ctl": 36,
+   "events": 48,
+   "censored_frac": 0.324,
+   "true_HR": 1.354,
+   "variants": {
+    "base": {
+     "curve_only_HR": 1.2819,
+     "informed_HR": 1.4988,
+     "curve_only_logerr": 0.05474,
+     "informed_logerr": 0.10159,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 0.7711,
+     "informed_HR": 1.2084,
+     "curve_only_logerr": 0.56307,
+     "informed_logerr": 0.1138,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 1.0313,
+     "informed_HR": 1.322,
+     "curve_only_logerr": 0.27222,
+     "informed_logerr": 0.02394,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 1.0812,
+     "informed_HR": 1.3351,
+     "curve_only_logerr": 0.22506,
+     "informed_logerr": 0.01407,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 1.1888,
+     "informed_HR": 1.3893,
+     "curve_only_logerr": 0.13016,
+     "informed_logerr": 0.02568,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 1.3415,
+     "informed_HR": 1.3986,
+     "curve_only_logerr": 0.00933,
+     "informed_logerr": 0.03239,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 1.0152,
+     "informed_HR": 1.2526,
+     "curve_only_logerr": 0.28804,
+     "informed_logerr": 0.07783,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 1.2819,
+     "informed_HR": 1.5681,
+     "curve_only_logerr": 0.05474,
+     "informed_logerr": 0.14675,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 1.2819,
+     "informed_HR": 1.3107,
+     "curve_only_logerr": 0.05474,
+     "informed_logerr": 0.03255,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "cbio2_luad_pathologic_stage",
+   "label": "MSK lung adeno (OS, stage 3 vs 1)",
+   "n_exp": 62,
+   "n_ctl": 447,
+   "events": 35,
+   "censored_frac": 0.931,
+   "true_HR": 5.0222,
+   "variants": {
+    "base": {
+     "curve_only_HR": 2.1984,
+     "informed_HR": 4.6821,
+     "curve_only_logerr": 0.82616,
+     "informed_logerr": 0.07013,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 2.4902,
+     "informed_HR": 8.5318,
+     "curve_only_logerr": 0.70151,
+     "informed_logerr": 0.52993,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 2.1222,
+     "informed_HR": 3.996,
+     "curve_only_logerr": 0.86142,
+     "informed_logerr": 0.22858,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 2.2309,
+     "informed_HR": 5.3848,
+     "curve_only_logerr": 0.81148,
+     "informed_logerr": 0.06972,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 2.1192,
+     "informed_HR": 5.6345,
+     "curve_only_logerr": 0.86284,
+     "informed_logerr": 0.11504,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 2.1585,
+     "informed_HR": 5.8691,
+     "curve_only_logerr": 0.84448,
+     "informed_logerr": 0.15584,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 2.2676,
+     "informed_HR": 5.3983,
+     "curve_only_logerr": 0.79516,
+     "informed_logerr": 0.07222,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 2.1984,
+     "informed_HR": 4.8246,
+     "curve_only_logerr": 0.82616,
+     "informed_logerr": 0.04015,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 2.1984,
+     "informed_HR": 4.3417,
+     "curve_only_logerr": 0.82616,
+     "informed_logerr": 0.14559,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  },
+  {
+   "ds": "cbio2_crc_stage_at_diagnosis",
+   "label": "MSK colorectal (OS, stage IV vs III)",
+   "n_exp": 662,
+   "n_ctl": 216,
+   "events": 318,
+   "censored_frac": 0.638,
+   "true_HR": 1.0317,
+   "variants": {
+    "base": {
+     "curve_only_HR": 1.0111,
+     "informed_HR": 1.0287,
+     "curve_only_logerr": 0.02013,
+     "informed_logerr": 0.00291,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K3": {
+     "curve_only_HR": 1.1786,
+     "informed_HR": 1.3415,
+     "curve_only_logerr": 0.1331,
+     "informed_logerr": 0.26262,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K4": {
+     "curve_only_HR": 1.0982,
+     "informed_HR": 1.112,
+     "curve_only_logerr": 0.06246,
+     "informed_logerr": 0.07492,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K5": {
+     "curve_only_HR": 1.0603,
+     "informed_HR": 1.1301,
+     "curve_only_logerr": 0.02734,
+     "informed_logerr": 0.09108,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K6": {
+     "curve_only_HR": 1.0295,
+     "informed_HR": 1.0107,
+     "curve_only_logerr": 0.00216,
+     "informed_logerr": 0.02054,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "K12": {
+     "curve_only_HR": 0.9845,
+     "informed_HR": 1.0729,
+     "curve_only_logerr": 0.04679,
+     "informed_logerr": 0.03918,
+     "curve_only_dir_ok": false,
+     "informed_dir_ok": true
+    },
+    "K5r2": {
+     "curve_only_HR": 1.0608,
+     "informed_HR": 1.1121,
+     "curve_only_logerr": 0.02779,
+     "informed_logerr": 0.07503,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev0.9": {
+     "curve_only_HR": 1.0111,
+     "informed_HR": 1.0267,
+     "curve_only_logerr": 0.02013,
+     "informed_logerr": 0.00483,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    },
+    "ev1.1": {
+     "curve_only_HR": 1.0111,
+     "informed_HR": 1.0376,
+     "curve_only_logerr": 0.02013,
+     "informed_logerr": 0.00576,
+     "curve_only_dir_ok": true,
+     "informed_dir_ok": true
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,323 @@
+{
+ "common_min": {
+  "K3": {
+   "n": 28,
+   "two_line": {
+    "n": 28,
+    "median_fold": 1.27,
+    "within20": 13,
+    "reversed": 5,
+    "recon_closer": 16,
+    "ratio_closer": 12
+   },
+   "curve_only": {
+    "n": 28,
+    "median_fold": 1.303,
+    "reversed": 2
+   },
+   "informed": {
+    "n": 28,
+    "median_fold": 1.05,
+    "reversed": 0
+   }
+  },
+  "K4": {
+   "n": 28,
+   "two_line": {
+    "n": 28,
+    "median_fold": 1.27,
+    "within20": 13,
+    "reversed": 5,
+    "recon_closer": 17,
+    "ratio_closer": 11
+   },
+   "curve_only": {
+    "n": 28,
+    "median_fold": 1.289,
+    "reversed": 2
+   },
+   "informed": {
+    "n": 28,
+    "median_fold": 1.049,
+    "reversed": 0
+   }
+  },
+  "K6": {
+   "n": 28,
+   "two_line": {
+    "n": 28,
+    "median_fold": 1.27,
+    "within20": 13,
+    "reversed": 5,
+    "recon_closer": 19,
+    "ratio_closer": 9
+   },
+   "curve_only": {
+    "n": 28,
+    "median_fold": 1.257,
+    "reversed": 2
+   },
+   "informed": {
+    "n": 28,
+    "median_fold": 1.035,
+    "reversed": 0
+   }
+  },
+  "base": {
+   "n": 28,
+   "two_line": {
+    "n": 28,
+    "median_fold": 1.27,
+    "within20": 13,
+    "reversed": 5,
+    "recon_closer": 22,
+    "ratio_closer": 6
+   },
+   "curve_only": {
+    "n": 28,
+    "median_fold": 1.223,
+    "reversed": 1
+   },
+   "informed": {
+    "n": 28,
+    "median_fold": 1.037,
+    "reversed": 0
+   }
+  },
+  "K12": {
+   "n": 28,
+   "two_line": {
+    "n": 28,
+    "median_fold": 1.27,
+    "within20": 13,
+    "reversed": 5,
+    "recon_closer": 23,
+    "ratio_closer": 5
+   },
+   "curve_only": {
+    "n": 28,
+    "median_fold": 1.174,
+    "reversed": 2
+   },
+   "informed": {
+    "n": 28,
+    "median_fold": 1.034,
+    "reversed": 0
+   }
+  }
+ },
+ "common_max": {
+  "K3": {
+   "n": 28,
+   "two_line": {
+    "n": 27,
+    "median_fold": 1.251,
+    "within20": 12,
+    "reversed": 6,
+    "recon_closer": 15,
+    "ratio_closer": 12
+   },
+   "curve_only": {
+    "n": 28,
+    "median_fold": 1.258,
+    "reversed": 4
+   },
+   "informed": {
+    "n": 28,
+    "median_fold": 1.048,
+    "reversed": 1
+   }
+  },
+  "K4": {
+   "n": 28,
+   "two_line": {
+    "n": 27,
+    "median_fold": 1.251,
+    "within20": 12,
+    "reversed": 6,
+    "recon_closer": 15,
+    "ratio_closer": 12
+   },
+   "curve_only": {
+    "n": 28,
+    "median_fold": 1.243,
+    "reversed": 4
+   },
+   "informed": {
+    "n": 28,
+    "median_fold": 1.055,
+    "reversed": 0
+   }
+  },
+  "K6": {
+   "n": 28,
+   "two_line": {
+    "n": 27,
+    "median_fold": 1.251,
+    "within20": 12,
+    "reversed": 6,
+    "recon_closer": 20,
+    "ratio_closer": 7
+   },
+   "curve_only": {
+    "n": 28,
+    "median_fold": 1.219,
+    "reversed": 4
+   },
+   "informed": {
+    "n": 28,
+    "median_fold": 1.033,
+    "reversed": 1
+   }
+  },
+  "base": {
+   "n": 28,
+   "two_line": {
+    "n": 27,
+    "median_fold": 1.251,
+    "within20": 12,
+    "reversed": 6,
+    "recon_closer": 21,
+    "ratio_closer": 6
+   },
+   "curve_only": {
+    "n": 28,
+    "median_fold": 1.183,
+    "reversed": 2
+   },
+   "informed": {
+    "n": 28,
+    "median_fold": 1.04,
+    "reversed": 0
+   }
+  },
+  "K12": {
+   "n": 28,
+   "two_line": {
+    "n": 27,
+    "median_fold": 1.251,
+    "within20": 12,
+    "reversed": 6,
+    "recon_closer": 22,
+    "ratio_closer": 5
+   },
+   "curve_only": {
+    "n": 28,
+    "median_fold": 1.159,
+    "reversed": 2
+   },
+   "informed": {
+    "n": 28,
+    "median_fold": 1.031,
+    "reversed": 0
+   }
+  }
+ },
+ "per_arm": {
+  "K3": {
+   "n": 28,
+   "two_line": {
+    "n": 28,
+    "median_fold": 1.473,
+    "within20": 8,
+    "reversed": 8,
+    "recon_closer": 15,
+    "ratio_closer": 13
+   },
+   "curve_only": {
+    "n": 28,
+    "median_fold": 1.417,
+    "reversed": 8
+   },
+   "informed": {
+    "n": 28,
+    "median_fold": 1.053,
+    "reversed": 0
+   }
+  },
+  "K4": {
+   "n": 28,
+   "two_line": {
+    "n": 28,
+    "median_fold": 1.347,
+    "within20": 8,
+    "reversed": 8,
+    "recon_closer": 19,
+    "ratio_closer": 9
+   },
+   "curve_only": {
+    "n": 28,
+    "median_fold": 1.32,
+    "reversed": 8
+   },
+   "informed": {
+    "n": 28,
+    "median_fold": 1.055,
+    "reversed": 0
+   }
+  },
+  "K6": {
+   "n": 28,
+   "two_line": {
+    "n": 28,
+    "median_fold": 1.245,
+    "within20": 12,
+    "reversed": 8,
+    "recon_closer": 20,
+    "ratio_closer": 8
+   },
+   "curve_only": {
+    "n": 28,
+    "median_fold": 1.19,
+    "reversed": 4
+   },
+   "informed": {
+    "n": 28,
+    "median_fold": 1.029,
+    "reversed": 0
+   }
+  },
+  "base": {
+   "n": 28,
+   "two_line": {
+    "n": 28,
+    "median_fold": 1.225,
+    "within20": 14,
+    "reversed": 8,
+    "recon_closer": 20,
+    "ratio_closer": 8
+   },
+   "curve_only": {
+    "n": 28,
+    "median_fold": 1.157,
+    "reversed": 5
+   },
+   "informed": {
+    "n": 28,
+    "median_fold": 1.037,
+    "reversed": 0
+   }
+  },
+  "K12": {
+   "n": 28,
+   "two_line": {
+    "n": 28,
+    "median_fold": 1.245,
+    "within20": 13,
+    "reversed": 8,
+    "recon_closer": 19,
+    "ratio_closer": 9
+   },
+   "curve_only": {
+    "n": 28,
+    "median_fold": 1.11,
+    "reversed": 5
+   },
+   "informed": {
+    "n": 28,
+    "median_fold": 1.039,
+    "reversed": 0
+   }
+  }
+ }
+}

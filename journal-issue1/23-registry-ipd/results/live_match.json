@@ -1,0 +1,5837 @@
+{
+ "fetched": "2026-12-12",
+ "records": {
+  "NCT00005803": {
+   "n_arms": 3,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00031486": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Survival With no or Mild Neuropsychological Impairment at 90 Days and at 6 and 12 Months, as Measured by the Mattis Dementia Rating Scale (MDRS)",
+   "param": "NUMBER",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00032591": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Time to First Event (Death, Stroke, Major Bleed)",
+   "param": "NUMBER",
+   "unit": "cumulative probability of event",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 1,
+   "group_titles": [
+    "Patient Self-Testing (PST)",
+    "High Quality Anticoagulation Management (HQACM)"
+   ],
+   "arm_ids": [
+    "OG000",
+    "OG001"
+   ],
+   "reference_arm_id": null,
+   "rule": "unresolved",
+   "hr": 0.88,
+   "ci": null,
+   "analysis_text": "The null hypothesis was the hazard ratio was equal to 1. | Hazard Ratio (HR) | A target of 363 patients with primary events required to discern a 32% relative drop in annual primary event rates with 90% power (from 5.5% for HQACM to 3.75% for PST) was based on a sample size of 3200 patients with 1 year of enrollment and a minimum of 2 years follow-up. Due to slower than planned enrollment, we randomized 2922 patients over 2.75 years, with a mean follow-up of 3 years."
+  },
+  "NCT00036738": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Leukemia-free Survival",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00045032": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 25,
+   "om_title": "OS Rate According to Kaplan-Meier Analysis Compared to Observation: 11-Year Median Follow-Up",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00058552": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Kaplan Meier Estimate of Percentage of Participants Who Were Free of Disease Progression at 3, 6, and 12 Months",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00075803": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Overall Survival",
+   "param": "NUMBER",
+   "unit": "percentage of patients",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00075829": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Overall Survival (OS) for Standard Risk",
+   "param": "NUMBER",
+   "unit": "percentage of patients",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00088166": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "The Proportion of Patients in Each Treatment Group Who Are Responders at Week 2 and Who Continue to be Responders at Weeks 5 and 8",
+   "param": "NUMBER",
+   "unit": "participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00123487": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00124748": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 12,
+   "om_title": "Kaplan-Meier Estimates of Duration of First Major Molecular Response Until Confirmed Loss",
+   "param": "NUMBER",
+   "unit": "Percent probability",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00134563": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Time to 12-week Sustained Disability Progression: Kaplan-Meier Estimates of the Rate of Disability Progression at Timepoints",
+   "param": "NUMBER",
+   "unit": "percent probability",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00135356": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 16,
+   "om_title": "Kaplan-Meier Cumulative Proportion of Participants Without Virologic Rebound (HIV RNA \u2265400 c/mL) at Timepoints up to Week 96 in Treated Participants With HIV RNA <400 c/mL at Baseline",
+   "param": "NUMBER",
+   "unit": "Proportion of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 1,
+   "group_titles": [
+    "ATV/RTV Switch Arm",
+    "PI/RTV Control Arm"
+   ],
+   "arm_ids": [
+    "OG000",
+    "OG001"
+   ],
+   "reference_arm_id": null,
+   "rule": "unresolved",
+   "hr": 1.06,
+   "ci": [
+    0.3,
+    3.72
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "NCT00143403": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Overall Survival Rates",
+   "param": "NUMBER",
+   "unit": "survival rate",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00159861": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Survival Status",
+   "param": "NUMBER",
+   "unit": "participants",
+   "event_count_row_in_outcome": true
+  },
+  "NCT00167661": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Participant Graft Survival",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00168324": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Cumulative Response Rate of 15 or More Letter Improvement",
+   "param": "NUMBER",
+   "unit": "Kaplan-Meier Estimate",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00171158": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Overall Survival (by Month)",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00171223": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Percentage of Participants Alive Over Time Based on Kaplan-Meier Estimates",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00171249": {
+   "n_arms": 4,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00172042": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Kaplan-Meier Estimate of the Time to Occurrence of Bone Metastases",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00176904": {
+   "n_arms": 1,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00177307": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "1-, 2-, and 3-year Overall Survival",
+   "param": "NUMBER",
+   "unit": "percent chance",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00185211": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Time to Confirmed Expanded Disability Status Scale (EDSS) Progression Represented by Kaplan-Meier Estimates of the Cumulative Percentage of Participants With Confirmed EDSS Progression at Selected Points in Time",
+   "param": "NUMBER",
+   "unit": "percentage of particip. with EDSS progr.",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 1,
+   "group_titles": [
+    "Initial IFNB-1b (Interferon Beta-1b)",
+    "Initial Placebo"
+   ],
+   "arm_ids": [
+    "OG000",
+    "OG001"
+   ],
+   "reference_arm_id": "OG001",
+   "rule": "arm_type_or_title",
+   "hr": 0.764,
+   "ci": null,
+   "analysis_text": "Time to confirmed EDSS progression was modelled by a Cox proportional hazards regression model with the following covariates: treatment group and volume of T2 lesions on screening MRI. The null hypothesis was: Initial IFNB-1b and initial placebo do not differ with regard to the hazard for confirmed EDSS progression, i.e. hazard ratio = 1. | Hazard Ratio (HR) | The variable used as additional covariate adjustment was volume of T2 lesions on screening MRI. | The direction of comparison is initial IFNB-1b (numerator) versus initial placebo (denominator), i.e. the Hazard Ratio represents the relative risk of initial IFNB-1b treatment compared to initial placebo treatment."
+  },
+  "NCT00191477": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00194779": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "OS in Patients With Operable Breast Cancer Treated With Neoadjuvant Chemotherapy for 12 Weeks Followed Weekly Paclitaxel for 12 Weeks and Adjuvant Chemotherapy With XMN",
+   "param": "NUMBER",
+   "unit": "survival probability",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00201240": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 9,
+   "om_title": "Disease-free Survival (DFS)",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00207142": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Kaplan-Meier Cumulative Proportion for Treatment Failure (HIV-1 RNA \u226550 c/mL) at Different Time Points Through Week 48 of the Maintenance Phase",
+   "param": "NUMBER",
+   "unit": "Proportion of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00223080": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Kaplan-Meier Estimate of HIV-1 Infection Rate in Intent to Treat Population",
+   "param": "NUMBER",
+   "unit": "Percetage of subjects",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00224406": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00232505": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00234052": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "Progression Free Survival at 6, 12, 18, 24 Months",
+   "param": "NUMBER",
+   "unit": "percentage of patients with PFS",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00238433": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Disease-Free Survival",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00244855": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Survival",
+   "param": "NUMBER",
+   "unit": "Kaplan-Meier estimated % of patients",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00245037": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Overall Survival",
+   "param": "NUMBER",
+   "unit": "percentage of analyzed participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00248040": {
+   "n_arms": 3,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00258362": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Percent of Patients Estimated to be Progression-Free and Alive",
+   "param": "NUMBER",
+   "unit": "Percentage of Patients",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00261443": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Proportion of Participants Not Experiencing Relapse of Manic Episode Through Phase 3",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 1,
+   "group_titles": [
+    "Placebo",
+    "Aripiprazole"
+   ],
+   "arm_ids": [
+    "OG000",
+    "OG001"
+   ],
+   "reference_arm_id": "OG000",
+   "rule": "arm_type_or_title",
+   "hr": 0.348,
+   "ci": [
+    0.146,
+    0.829
+   ],
+   "analysis_text": "Hazard Ratio (HR) | Cox proportional hazards model, with type of mood stabilizer and type of index mood episode as stratification factors, and treatment group as covariate."
+  },
+  "NCT00261846": {
+   "n_arms": 11,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00263328": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 27,
+   "om_title": "Kaplan-Meier Analysis of Percentage of Participants With Cytomegalovirus (CMV) Disease by Visit",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00265148": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00266409": {
+   "n_arms": 4,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00277212": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Proportion of Participants Not Experiencing Relapse Through Week 52 in the Double-Blind Relapse Assessment Phase (Phase 2)",
+   "param": "NUMBER",
+   "unit": "Proportion of Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00278538": {
+   "n_arms": 1,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00288626": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 7,
+   "om_index": 2,
+   "om_title": "Survival From Treatment-Related Mortality",
+   "param": "NUMBER",
+   "unit": "Probability",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00301821": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Overall Survival",
+   "param": "NUMBER",
+   "unit": "percentage of Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00302159": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Percentage of Participants With Progression Free Survival at 6, 12, and 24 Months",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00303459": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Time to First Confirmed Death, Hospitalization for Worsening or Complication of PAH or Initiation of Intravenous Prostanoids, Atrial Septostomy, or Lung Transplantation",
+   "param": "NUMBER",
+   "unit": "percentage of participants-Kaplan Meier",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 1,
+   "group_titles": [
+    "Bosentan",
+    "Placebo"
+   ],
+   "arm_ids": [
+    "OG000",
+    "OG001"
+   ],
+   "reference_arm_id": "OG001",
+   "rule": "arm_type_or_title",
+   "hr": 0.963,
+   "ci": [
+    0.673,
+    1.38
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "NCT00307736": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Percentage of Participants With Disease-free Survival",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00310375": {
+   "n_arms": 1,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00310388": {
+   "n_arms": 1,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00324155": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Survival Rate at 1 Year, 18 Months, 2 Years, and 3 Years",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00324259": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Progression-free Survival (PFS)",
+   "param": "NUMBER",
+   "unit": "participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00333138": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 9,
+   "om_title": "Time to Event Analysis: Kaplan Meier Estimates of Percentage of Relapse-free Patients",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00333840": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Kaplan-Meier Estimates of Overall Survival (All Randomized Participants)",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00337467": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Cumulative Proportion of Participants Without Treatment Failure Through Week 100",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00350272": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "The Proportion Of Participants With Virologic Response For 10 mg/Day Elvucitabine In HIV-1-Infected Participants By 12 Weeks Compared With The Proportion Of Participants With Lamivudine 300 mg/Day",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00357552": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 10,
+   "om_title": "Proportion of Participants With Plasma HIV-1 RNA Levels < 400 Copies/mL From Baseline to Week 104",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00365365": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Disease-free Survival (DFS) Rate",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00371254": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Proportion of Participants With Progression-Free Survival (PFS) at Weeks 9, 17, and 25",
+   "param": "NUMBER",
+   "unit": "Proportion of Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00371345": {
+   "n_arms": 4,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Percentage of Participants With Progression-free Survival (PFS) at Weeks 9, 17, and 25",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00371826": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 37,
+   "om_title": "Number of Patient Survival and Graft Survival (36 Months Analysis)",
+   "param": "NUMBER",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00372229": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 31,
+   "om_title": "Percentage of Participants With Graft Survival at Month 24 and Every 12 Months up to Month 84",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00374322": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00377637": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Maintenance Phase: Kaplan-Meier Estimates of Percentage of Participants Treatment Failure Free, by Time Interval",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00387894": {
+   "n_arms": 1,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00389207": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Proportion of Patients With VL < 50 Copies/ml",
+   "param": "NUMBER",
+   "unit": "Proportion of patients",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00397540": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "1,3,5 Year-Disease Free Survival (or Recurrence Free Survival)",
+   "param": "NUMBER",
+   "unit": "participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00402246": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 10,
+   "om_title": "CareLink Transmission Compliance",
+   "param": "MEAN",
+   "unit": "Proportion of subjects",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00405587": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 25,
+   "om_title": "Percentage of Participants With Progression-Free Survival (PFS) Using RECIST v 1.0 - Melanoma Extension Cohort",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00409188": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "One-, Two- and Three-year Survival Rate",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00412061": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Overall Survival Using Kaplan-Meier Methodology",
+   "param": "NUMBER",
+   "unit": "Percentage of Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00422084": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Proportion of Patients With Parasite Clearance at Day 1, 2 and 3",
+   "param": "NUMBER",
+   "unit": "percentage of subjects",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00424021": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 23,
+   "om_title": "Long-term Survival",
+   "param": "NUMBER",
+   "unit": "Probability (%)",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00427934": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 21,
+   "om_title": "Survival Analysis of Time to Withdrawal: Proportion of Subjects Who Did Not Withdraw From the Study Due to Lack of Efficacy.",
+   "param": "NUMBER",
+   "unit": "proportion",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00435409": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Percent Chance of Participant Survival",
+   "param": "NUMBER",
+   "unit": "probability of survival",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00436280": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Percent of Participants With Overall Survival (OS) After 1 Year, 2 Years and 4 Years",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00436566": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 7,
+   "om_title": "Proportion of Patients Experienced a Significant Decline in LINEAR ANALOGUE SELF ASSESSMENT (LASA) and a Overall Symptom Distress Scale (SDS) QOL Measurements",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00460746": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 2,
+   "om_index": 0,
+   "om_title": "Proportion of Patients Who Maintain Plasma HIV Viral Load Measurements < 400 Copies/ml at 2, 4, 8, 12, 16, 24, 36 and 48 Weeks After Switching to DRV/r and ETR, Missing Equals Failure.",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00482703": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 15,
+   "om_title": "Number of Participants With Progression-Free Survival (PFS) at Months 0 - 24 (PFS Life Table)",
+   "param": "NUMBER",
+   "unit": "participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00490529": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Overall Survival (OS)",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00492297": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Percentage of Subjects With Progression-free Survival at Specific Time-points",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00495040": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Overall Survival and Progression Free Survival",
+   "param": "NUMBER",
+   "unit": "percentage of participants (%)",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00517413": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 10,
+   "om_title": "Mean Hematocrit Levels Over Time",
+   "param": "MEAN",
+   "unit": "Proportion of red blood cells in blood",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00521404": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Kaplan-Meier (Non-Parametric) Analysis of Progression-Free Survival Following Treatment With CS-1008 in Combination With Gemcitabine in Chemotherapy-Na\u00efve Participants With Unresectable or Metastatic Pancreatic Cancer",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00529100": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "Phase 2: Percentage of Participants With Progression Free Survival (PFS)",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00536471": {
+   "n_arms": 4,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 37,
+   "om_title": "Probability of Remission at 12 Week Endpoint and Sustained Remission at 9 Month Endpoint",
+   "param": "LEAST_SQUARES_MEAN",
+   "unit": "probability of remission",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00541385": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Proportion of Subjects With Fever Cleared on Days 1, 2, and 3",
+   "param": "NUMBER",
+   "unit": "percentage of subjects",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00549302": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Probability of No Pulmonary Arterial Hypertension (PAH) Deterioration at Weeks 16, 28, 40 and up to 52",
+   "param": "NUMBER",
+   "unit": "probability (%) no PAH deterioration",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00552760": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Cumulative Proportion of Participants in Each Arm Surviving Without Relapse",
+   "param": "NUMBER",
+   "unit": "Cumulative proportion of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00555321": {
+   "n_arms": 5,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00559845": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Percentage of Participants With Disease-Free Interval",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00559988": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Composite Primary Endpoint: Kaplan-Meier Estimate of Patients Without a Stroke, Systemic Embolism, or Major Bleed",
+   "param": "NUMBER",
+   "unit": "percentage of participants-Kaplan Meier",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 1,
+   "group_titles": [
+    "Home Monitoring Guided OAC",
+    "Physician-Directed OAC"
+   ],
+   "arm_ids": [
+    "OG000",
+    "OG001"
+   ],
+   "reference_arm_id": "OG001",
+   "rule": "arm_type_or_title",
+   "hr": 1.064,
+   "ci": [
+    0.75,
+    1.51
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "NCT00561925": {
+   "n_arms": 3,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00562965": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Overall Survival Probability at Months 6, 12 and 24",
+   "param": "NUMBER",
+   "unit": "percent chance of survival",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 1,
+   "group_titles": [
+    "Rituximab + Inotuzumab Ozogamicin",
+    "Control Regimens R-CVP + R-FND"
+   ],
+   "arm_ids": [
+    "OG000",
+    "OG001"
+   ],
+   "reference_arm_id": "OG001",
+   "rule": "arm_type_or_title",
+   "hr": 0.3,
+   "ci": [
+    0.05,
+    1.81
+   ],
+   "analysis_text": "Hazard Ratio (HR) | Stratified Cox proportional hazard regression model was utilized. | In this regression model, treatment arm was the covariate and the strata (number of prior regimens, investigator's choice of therapy and geographical region) over which participants were stratified prior to randomization were the variables."
+  },
+  "NCT00578786": {
+   "n_arms": 4,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 20,
+   "om_title": "Long-term Survival",
+   "param": "NUMBER",
+   "unit": "percent probability (KM estimate)",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00581555": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Probability of Being Relapse Free During the 24 Weeks After Randomization",
+   "param": "NUMBER",
+   "unit": "probability of relapse free",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00612313": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00617305": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 10,
+   "om_title": "Overall Survival, Evaluated at Weeks 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, and After Week 48",
+   "param": "NUMBER",
+   "unit": "Probability of death occurring (%)",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00623766": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "Number of Participants Surviving at 6, 12, 18, 24, and 36 Months (Overall Survival [OS] Rate)",
+   "param": "NUMBER",
+   "unit": "Probability of being alive",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00636168": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 7,
+   "om_title": "Rate of Overall Survival (OS)",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00658359": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Kaplan-Meier Analysis of Percentage of Participants With Clinically Significant Infection by Visit",
+   "param": "NUMBER",
+   "unit": "Percentage of Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00660179": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Time to Death Due to Any Cause up to the End of Treatment (Kaplan-Meier Estimate of Patients Without an Event)",
+   "param": "NUMBER",
+   "unit": "percentage of participants-Kaplan Meier",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00676806": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00680992": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Time to Disease Progression or Recurrence During the On-Study Period for Cohort 1, Presented as Kaplan-Meier Estimates of Probability",
+   "param": "NUMBER",
+   "unit": "Percent probability",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00681473": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Percentage of Participants With Overall Survival",
+   "param": "NUMBER",
+   "unit": "% of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00682643": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00682786": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Relapse-free Survival",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00686725": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "Relationship Between MGMT Status and Therapy Response: Overall Survival Rate for the MGMT Positive Group",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00686959": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Survival Rates at 1, 2, and 3 Years",
+   "param": "NUMBER",
+   "unit": "probability of survival",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00699816": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Recurrence Free Survival(RFS) Rate",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00702403": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Survival",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00709111": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 33,
+   "om_title": "Proportion of Participants With Detectable HIV-1 Viremia as Measured by Single Copy Assay (SCA)",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00711412": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 7,
+   "om_title": "Determine Progressive Free Survival",
+   "param": "NUMBER",
+   "unit": "percentage of patents progression free",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00720434": {
+   "n_arms": 4,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00725985": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "OLMP: Time to 3 Month Confirmed Expanded Disability Status Scale (EDSS) Progression From Randomization Represented by Kaplan-Meier Estimates of Probability of Disability Progression",
+   "param": "NUMBER",
+   "unit": "Probability of Disability Progression",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00736255": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "N-back Test Proportion Correct Across 4 Load Factors",
+   "param": "MEAN",
+   "unit": "proportion correct to stimuli response",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00741455": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Overall Survival Measured in Participants",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00743093": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00756652": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Kaplan Meier Estimated Cumulative Incidence of Reported Complications",
+   "param": "NUMBER",
+   "unit": "Cumulative Reoperation Events",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00761280": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00787722": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Survival",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00790036": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Overall Survival (OS)",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 1,
+   "group_titles": [
+    "RAD001 (Everolimus)1",
+    "Placebo"
+   ],
+   "arm_ids": [
+    "OG000",
+    "OG001"
+   ],
+   "reference_arm_id": "OG001",
+   "rule": "arm_type_or_title",
+   "hr": 0.75,
+   "ci": [
+    0.52,
+    1.09
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "NCT00796562": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Survival",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00811070": {
+   "n_arms": 3,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00819052": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Kaplan-Meier Estimates of the Proportions of Patients Without Loss of Virologic Response Using Lower Limit of Quantification (LLOQ) = 50 Copies/mL, Full Analysis Set Population",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00840658": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Change (Baseline to 4-, 8-, and 12-months) in the Proportional Odds of Higher Receptive Needle Sharing",
+   "param": "MEAN",
+   "unit": "Odds Receptive Needle Sharing",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00852995": {
+   "n_arms": 5,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Kaplan-Meier Probability of Non-Closure",
+   "param": "NUMBER",
+   "unit": "Probability of Non-Closure",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00861614": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Overall Survival Rate",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00863655": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "Proportion of Patients With no Deterioration of Eastern Cooperative Oncology Group Performance Status (ECOG PS) Using Kaplan-Meier",
+   "param": "NUMBER",
+   "unit": "Proportion of patients",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00867113": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Kaplan-Meier Estimates for Recurrence-free Survival up to 60 Months",
+   "param": "NUMBER",
+   "unit": "percentage of patients",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00867529": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Overall Survival and Progression-free Survival",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00868608": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "Probability of Maintaining a Response at 6, 12 and 24 Months in Participants With Indolent NHL",
+   "param": "NUMBER",
+   "unit": "Probability",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00869778": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "The Proportion of Patients With Serum HBV DNA Load Decrease Equal or Greater Than 1 Log Scale;",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00878709": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Overall Survival (OS)",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 1,
+   "group_titles": [
+    "Neratinib",
+    "Placebo"
+   ],
+   "arm_ids": [
+    "OG000",
+    "OG001"
+   ],
+   "reference_arm_id": "OG001",
+   "rule": "arm_type_or_title",
+   "hr": 0.952,
+   "ci": [
+    0.747,
+    1.212
+   ],
+   "analysis_text": "The 2-sided P-value was based on stratified log-rank test (stratification factors: prior Trastuzumab (concurrent or sequential), nodal status (\\<=3 or \\>=4) and ER/PgR status (positive or negative). The hazard ratio and corresponding 95% CI from the stratified cox proportional hazard model were also presented. | Hazard Ratio (HR)"
+  },
+  "NCT00882713": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 2,
+   "om_index": 8,
+   "om_title": "Mean Hematocrit Levels Over Time",
+   "param": "MEAN",
+   "unit": "Proportion of red blood cells in blood",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00883337": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Core Treatment Period: Time to Failure: Kaplan-Meier Estimates of the Rate of Failure at Timepoints",
+   "param": "NUMBER",
+   "unit": "percent probability",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00905840": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Success and Survival Rate of Both Study Implants Titanium Grade IV and Titanium Zirconium) According to Definition by Buser et al. 1990",
+   "param": "NUMBER",
+   "unit": "implants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00908544": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00908947": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Primary Target Lesion Patency (TLP) for Lesions > 160 mm at 12, 24, and 36 Months Post-Index Procedure",
+   "param": "NUMBER",
+   "unit": "Probability of Event Free",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00909532": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Time-to-first Pulmonary Exacerbation Through Week 24 and Week 48",
+   "param": "NUMBER",
+   "unit": "proportion of event-free participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00913458": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 29,
+   "om_title": "Change From Baseline mTSS at Week 91 and Final on Therapy",
+   "param": "LEAST_SQUARES_MEAN",
+   "unit": "Units on a scale",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00934544": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT00950859": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Proportion of Participants Who Achieved Plasma HIV-1 RNA <400 c/mL and <50 c/mL From Week 48 Every 12 Weeks up to Study Completion",
+   "param": "NUMBER",
+   "unit": "Percentage of Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00952289": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Maintenance of a \u2265 35% Reduction From Baseline in Spleen Volume Among Patients Initially Randomized to Receive Ruxolitinib",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00967343": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Transplant Related Mortality",
+   "param": "NUMBER",
+   "unit": "Kaplan-Meier estimates (%)",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00985985": {
+   "n_arms": 4,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Proportion of Participants With Seven Day Point Prevalence Abstinence",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT00986440": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Percentage Rate of Overall Survival Following Use of CS-7017 in Colorectal Cancer Participants Who Have Achieved Disease Control Following First-Line Chemotherapy",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT00989235": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Time to Disease Relapse Through Month 12 (Kaplan-Meier Cumulative Percentage of Events of Disease Relapse)",
+   "param": "NUMBER",
+   "unit": "Percentage of Events",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 1,
+   "group_titles": [
+    "Abatacept (10 mg/kg)",
+    "Abatacept (5 mg/kg)"
+   ],
+   "arm_ids": [
+    "OG000",
+    "OG001"
+   ],
+   "reference_arm_id": null,
+   "rule": "unresolved",
+   "hr": 0.87,
+   "ci": [
+    0.45,
+    1.69
+   ],
+   "analysis_text": "Through Month 12 | Hazard Ratio (HR) | Hazard ratio determined by a Cox proportional hazards model with treatment as the only covariate."
+  },
+  "NCT01000649": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Proportion of Patients Maintaining Target Mean Arterial Pressure (MAP) (>60 mmHg) With no Open Label NE (Norepinephrine)",
+   "param": "NUMBER",
+   "unit": "Percentage of patients",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01006122": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 10,
+   "om_title": "Number of Participants With Response to Sheehan Suicidality Tracking Scale (STS)",
+   "param": "NUMBER",
+   "unit": "participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01006603": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT01018186": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 17,
+   "om_title": "Number of Participants With the Indicated Change From Baseline in Lens Opacities Classification System, Version III (LOCS III) Posterior Subcapsular Opacity (P) at Week 28 and Week 52",
+   "param": "NUMBER",
+   "unit": "participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01020448": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Proportion of Patients Medically Castrated (i.e. With Serum Testosterone Levels of <50 ng/dL)",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01036529": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT01055496": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "Kaplan-Meier Estimates of the Probability of Being Alive and Free From PD or New Anticancer Therapy at 6, 12, and 24 Months in the DE Cohorts",
+   "param": "NUMBER",
+   "unit": "Percent Probability",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01059773": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Proportion of Patients Achieving PASI 50 Response",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01071356": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Methamphetamine Days of Abstinence : Proportion of Days Abstinent",
+   "param": "MEAN",
+   "unit": "proportion of days abstinent",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01081873": {
+   "n_arms": 10,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT01085435": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Extension Phase Rate of Long-term S-ICD System-related Adverse Events",
+   "param": "NUMBER",
+   "unit": "Percentage of Survival w/o l-term AE",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01108445": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Overall Survival Rates",
+   "param": "NUMBER",
+   "unit": "percentage probability",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01111305": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Proportion of Subjects Who Clear Blood Microfilariae",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01125046": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Number of Patients Alive at 1 Year, 2 Years and 3 Years Post Treatment Initiation (Overall Survival) for Patients With Recurrent or Progressive Meningiomas Treated With Bevacizumab",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01144364": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Disease-Free Survival (DFS) From Randomization - Percentage of Participants Disease Free at 12, 24, and 36 Months",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 1,
+   "group_titles": [
+    "Rituximab Induction, Rituximab Maintenance",
+    "Rituximab Induction, Observation Maintenance"
+   ],
+   "arm_ids": [
+    "OG000",
+    "OG001"
+   ],
+   "reference_arm_id": "OG001",
+   "rule": "arm_type_or_title",
+   "hr": 0.58,
+   "ci": [
+    0.31,
+    1.12
+   ],
+   "analysis_text": "Hazard Ratio (HR) | Adjusted for randomization stratum and the known prognostic factors."
+  },
+  "NCT01145495": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Disease Progression",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01151137": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Time to First Co-primary Outcome (Cumulative Incidence Function)",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 1,
+   "group_titles": [
+    "Placebo",
+    "Dronedarone"
+   ],
+   "arm_ids": [
+    "OG000",
+    "OG001"
+   ],
+   "reference_arm_id": "OG000",
+   "rule": "arm_type_or_title",
+   "hr": 2.294,
+   "ci": [
+    1.337,
+    3.936
+   ],
+   "analysis_text": "As a consequence of the early termination of the study, the analysis was performed for information only without any adjustment. | Hazard Ratio (HR) | 2-sided Log-rank's asymptotic test | Hazard ratio (HR) of Dronedarone versus placebo for stroke, systemic arterial embolism, myocardial infarction or cardiovascular death\n\nHR and confidence interval were estimated using Cox regression model with treatment group as the only factor."
+  },
+  "NCT01160822": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Part B: Proportion of Participants Who Used Rescue Analgesic During Study",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01188876": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Overall Survival",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01201798": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Proportion of Subjects With Anterior Chamber Cell Count of 0",
+   "param": "NUMBER",
+   "unit": "Percentage of subjects",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01235962": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "DFS Rates at Yearly Time Points With Pazopanib vs. Placebo",
+   "param": "NUMBER",
+   "unit": "Proportion of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01240902": {
+   "n_arms": 4,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT01244984": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Laboratory Parameter of Hematocrit at Baseline (Week -2), Week 12, Week 24, and Week 52/WD",
+   "param": "MEAN",
+   "unit": "Proportions of I",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01249274": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Proportion of Positive Urine Samples Per Week",
+   "param": "MEAN",
+   "unit": "proportion of positive urines per week",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01250119": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Probability of Being Alive and Free of Progression by Timepoint",
+   "param": "NUMBER",
+   "unit": "probability of being alive",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01252355": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "Time to Relapse: Kaplan-Meier Estimates of the Probability of no Relapse at Week 24, 48, and 72",
+   "param": "NUMBER",
+   "unit": "percent probability of no relapse",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01254188": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "Overall Survival",
+   "param": "NUMBER",
+   "unit": "percentage probability",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01258660": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Proportion of Participants With RBC Folate Below 906 Nmol/L in the Yasmin + Metafolin Group in the Folate Elimination Phase (Week 24 to 44)",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01286272": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Progression-free Survival (PFS)",
+   "param": "NUMBER",
+   "unit": "percentage of patients",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 1,
+   "group_titles": [
+    "Arm A (Ofatumumab, Bendamustine Hydrochloride)",
+    "Arm B (Ofatumumab, Bendamustine Hydrochloride, Bortezomib)"
+   ],
+   "arm_ids": [
+    "OG000",
+    "OG001"
+   ],
+   "reference_arm_id": null,
+   "rule": "unresolved",
+   "hr": 0.94,
+   "ci": [
+    0.51,
+    1.74
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "NCT01307501": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Overall Disease-Specific Participant Survival Post-Cryoablation",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01312961": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Time to First Asthma Exacerbation: Kaplan-Meier Estimates at Week 4, Week 8 and Week 12",
+   "param": "NUMBER",
+   "unit": "Probability of asthma exacerbation",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01316887": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 6,
+   "om_index": 5,
+   "om_title": "Change From Baseline in Calcium, Carbon Dioxide (CO2) Content/Bicarbonate, Chloride, Glucose, Inorganic Phosphorus (IP), Potassium, Sodium, and Urea/Blood Urea Nitrogen (BUN) at Months 3, 6, 9, and 12",
+   "param": "MEAN",
+   "unit": "Millimoles per liter (mmol/L)",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01320943": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Proportion of Participants Who Restart TDF Therapy in the Stop TDF Arm",
+   "param": "NUMBER",
+   "unit": "Proportion of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01332019": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 16,
+   "om_title": "Time to Sustained Disability Progression",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01335399": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Progression Free Survival (PFS) Rate at Specific Time-points",
+   "param": "NUMBER",
+   "unit": "Percent of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 1,
+   "group_titles": [
+    "E-Ld Cohort",
+    "Ld Cohort"
+   ],
+   "arm_ids": [
+    "OG000",
+    "OG001"
+   ],
+   "reference_arm_id": null,
+   "rule": "unresolved",
+   "hr": 0.93,
+   "ci": [
+    0.78,
+    1.12
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "NCT01336621": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 25,
+   "om_title": "Change From Baseline in Percent Basophils, Percent Eosinophils, Percent Lymphocytes, Percent Monocytes, Percent Neutrophils and RBC Distribution Width (RDW) Levels",
+   "param": "MEAN",
+   "unit": "Percent of blood components",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01345019": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Kaplan-Meier Estimate of Percentage of Participants With an On-study Skeletal Related Event",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01353274": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Proportion of Patients Who Achieved the Target BP",
+   "param": "NUMBER",
+   "unit": "Percentage of patients (target BP)",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01358721": {
+   "n_arms": 4,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Progression Free Survival Rate in BMS-936558",
+   "param": "NUMBER",
+   "unit": "percent",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01358877": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Kaplan-Meier Estimate of the Percentage of Participants Who Were IDFS Event-Free (Excluding SPNBC) at 6, 8, and 10 Years, as Assessed Using Radiologic, Histologic Examinations or Laboratory Findings",
+   "param": "NUMBER",
+   "unit": "Estimate of percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01371851": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Change in Psychostimulant-positive Urines Over Time",
+   "param": "MEAN",
+   "unit": "proportion of psychostimulant-pos urines",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01374451": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Overall Survival (OS) Using Kaplan Meier Method",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01376388": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "Hematocrit Values at Baseline (BL; Week -2), Week 12, Week 24, Week 52, the Withdrawal (WD) Visit, Week 24/WD, and Week 52/WD",
+   "param": "MEAN",
+   "unit": "Proportion",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01380080": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Proportion of Participants With HIV-1 RNA Level <400 Copies/mL",
+   "param": "NUMBER",
+   "unit": "Proportion of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01391819": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Proportion of Subjects With Prevalence of Past Dengue Infection (Dengue Seroprevalence) at Enrollment",
+   "param": "NUMBER",
+   "unit": "Proportion of subjects",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01392443": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Kaplan Meier Estimates of Duration of Response of at Least \u2265 35% Reduction From Baseline in Spleen Volume Per Kaplan Meier Estimates",
+   "param": "MEAN",
+   "unit": "weeks",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01393899": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 9,
+   "om_title": "Kaplan-Meier Estimate of the Rate of Time to Relapse",
+   "param": "NUMBER",
+   "unit": "Percent Probability",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01397617": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Implant Survival Rate From the Time of Implant Insertion to Follow-up Visits (3,6,12,24,36 and 60 Months).",
+   "param": "NUMBER",
+   "unit": "percentage of surviving implants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01404312": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT01410344": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Percentage of Participants With Overall Survival",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01424670": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT01442038": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT01455181": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Proportion of Patients Achieving the Primary Endpoint at Each Visit",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01465347": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Overall Survival",
+   "param": "NUMBER",
+   "unit": "participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01471197": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT01471444": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Overall Survival (OS) Post Transplant at 1, 3 and 5 Years",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01481779": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT01500278": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 8,
+   "om_title": "Kaplan-Meier Estimates of Proportion of Subjects Who Discontinued After Response at Week 12",
+   "param": "NUMBER",
+   "unit": "proportion of subjects",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01515072": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 15,
+   "om_title": "Recipient Survival",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01515189": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Rate of Overall Survival",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01524783": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Probability of Participants Remaining Event-Free in Progression-Free Survival (PFS) Based on Central Radiology Assessment",
+   "param": "NUMBER",
+   "unit": "Percent event-free probability in PFS",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 1,
+   "group_titles": [
+    "Everolimus + BSC",
+    "Placebo + BSC"
+   ],
+   "arm_ids": [
+    "OG000",
+    "OG001"
+   ],
+   "reference_arm_id": "OG001",
+   "rule": "arm_type_or_title",
+   "hr": 0.48,
+   "ci": [
+    0.35,
+    0.67
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "NCT01531374": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Conduction Disturbance Requiring Permanent Pacemaker Implantation",
+   "param": "NUMBER",
+   "unit": "percentage of participants, Kaplan-Meier",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01535729": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Median Overall Survival: Age",
+   "param": "MEDIAN",
+   "unit": "months",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01539824": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Survival",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01551173": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Proportion of Patients Achieving Their LDL-C Treatment Goals at Week 4, Week 8, Week 12, and Endpoint",
+   "param": "NUMBER",
+   "unit": "Percent of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01563354": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Kaplan-Meier Estimates of Progression-free Survival (PFS)",
+   "param": "NUMBER",
+   "unit": "event free probability estimates",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01566721": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 10,
+   "om_title": "Overall Survival Rate",
+   "param": "NUMBER",
+   "unit": "Kaplan-Meier survival probability",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01568892": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT01574716": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Part 2: Radiologic Progression-free Survival Rate (PFR)",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01578239": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Rate of Overall Survival (OS)",
+   "param": "NUMBER",
+   "unit": "Percentage of Survival Estimates",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01592370": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 14,
+   "om_title": "Progression Free Survival Rate",
+   "param": "NUMBER",
+   "unit": "Percentage of Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01596062": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Proportion of CD3+, CD4+, CD8+, CD19+ and CD56+ T Cells",
+   "param": "MEAN",
+   "unit": "10^9 cells/L",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01600040": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Progression-free Survival (PFS)",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01608724": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Proportion (%) of Patients Achieving HbA1c <7%",
+   "param": "NUMBER",
+   "unit": "Percentage",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01621490": {
+   "n_arms": 12,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 14,
+   "om_title": "Overall Survival Rate (OSR)",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01626664": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Progression Free Survival",
+   "param": "MEDIAN",
+   "unit": "percentage of subjects",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01635283": {
+   "n_arms": 1,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT01642004": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Progression Free Survival Rate (PFSR)",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01658878": {
+   "n_arms": 15,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 17,
+   "om_title": "Overall Survival (OS) Rate",
+   "param": "NUMBER",
+   "unit": "Percent of Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01672957": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 9,
+   "om_title": "Percentage of Participants With Graft Survival",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01676727": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Kaplan-Meier Estimate of Major Adverse Cardiovascular and Cerebrovascular Events (MACCE)",
+   "param": "NUMBER",
+   "unit": "Percentage of subjects",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01693614": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Percentage of Participants - Overall Survival- Kaplan Meier Estimates (FAS)",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01695772": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 8,
+   "om_title": "Percent Probability Of Being Alive and Disease Free at Months 3, 6, 9, and 12",
+   "param": "MEDIAN",
+   "unit": "PP of being alive and disease free",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01702363": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "Hematocrit Values at BL (Week -2), Week 12, Week 24, Week 36, Week 52, the Withdrawal (WD) Visit, Week 24/WD, and Week 52/WD",
+   "param": "MEAN",
+   "unit": "Proportion of red blood cells in blood",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01713946": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Core Phase: Probability That a Patient Remains On-treatment up to a Specified Time Point",
+   "param": "NUMBER",
+   "unit": "Percentage event-free prob. estimates",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01721772": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Progression-free Survival (PFS) Rate",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01722162": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Progression Free Survival (Arm A)",
+   "param": "NUMBER",
+   "unit": "proportion of patients with PFS",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01733628": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Number of Participants With or Without Blood Pressure Increase as a Predictor of Progression Free Survival (PFS)",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01740427": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 14,
+   "om_title": "Survival Probability at 1 Year, 2 Year and 3 Year",
+   "param": "NUMBER",
+   "unit": "Percent probability",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01743560": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Progression-free Survival (PFS) - % Event-free Probability Estimate - FAS",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01743989": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Cumulative Incidence of MR4.0 During the Pre-randomization Induction/Consolidation Phase Among Participants Without That Response at Study Entry",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01755767": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Overall Survival (OS) Rate At Different Time Points Following Treatment With Tivantinib 120 mg BID Compared to Placebo Group in Participants With MET Diagnostic-High Inoperable Hepatocellular Carcinoma (HCC) Treated With One Prior Systemic Therapy",
+   "param": "NUMBER",
+   "unit": "percentage of participants still alive",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01777139": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Change From Baseline in Hematocrit",
+   "param": "MEAN",
+   "unit": "Proportion of red blood cells in blood",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01777997": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Plasma HIV-1 RNA Level Measured by Single Copy Assay Using Primer in Integrase (iSCA) as the Proportion of Participants Below the Limit of the Assay",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01782131": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Number of Participants Experiencing Mortality at Day 42, Day 84, and Day 114 in the FAS Population (Kaplan-Meier Time To Death Estimate)",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01791985": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Proportion of Tumour Size Change at 6, 20 and 28 Weeks",
+   "param": "MEAN",
+   "unit": "Proportion of tumuour size change",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01794299": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Relapse-related Mortality (RRM)",
+   "param": "NUMBER",
+   "unit": "Kaplan-Meier estimates (%)",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01802151": {
+   "n_arms": 4,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT01808313": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 9,
+   "om_index": 2,
+   "om_title": "Number of Participants With a Change From Baseline in Their World Health Organization (WHO) Functional Classification (FC) at Weeks 12 and 24",
+   "param": "NUMBER",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01816971": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "Percentage of Participants With Overall Survival (OS)",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01833169": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 7,
+   "om_title": "Overall Survival (OS)- Kaplan-Meier Estimates of OS Rate in Percentages",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01842958": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT01844505": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Rate of Overall Survival",
+   "param": "NUMBER",
+   "unit": "Probability of survival at Time T",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01850004": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Progression Free Survival (PFS) Rate",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01850446": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 9,
+   "om_title": "Proportion of Patients With Negative Results of Virological Analysis.",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01853384": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Compare the Treatment Groups for the Proportion of Subjects With Wound Closure at Each of the 12-Week Treatment Period From Baseline",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01853644": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "3, 6, and 12 Month Progression Free Survival",
+   "param": "NUMBER",
+   "unit": "probability of patients progression free",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01875237": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 3,
+   "om_index": 1,
+   "om_title": "Number of Participants Assessed Post Donor Lymphocyte Infusion (DLI): Disease-free Survival & Non-relapse Mortality, Chimerism and GVHD.",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01883362": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Proportion of Participants With Relapse Free Survival (RFS) - Time From Transplant (Full Analysis Set) by Kaplan-Meier Analysis",
+   "param": "NUMBER",
+   "unit": "Proportion of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 1,
+   "group_titles": [
+    "Standard of Care With Midostaurin",
+    "Standard of Care"
+   ],
+   "arm_ids": [
+    "OG000",
+    "OG001"
+   ],
+   "reference_arm_id": null,
+   "rule": "unresolved",
+   "hr": 0.6,
+   "ci": [
+    0.17,
+    2.14
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "NCT01884675": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT01892436": {
+   "n_arms": 4,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Proportion of Subject Who Reached (American College of Rheumatology Score of 20) ACR20",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01895335": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Time to Relapse: Kaplan-Meier Estimates of the Probability of Treated Relapse at Week 4, Week 24 and Week 48",
+   "param": "NUMBER",
+   "unit": "percent probability of treated relapse",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01902290": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 12,
+   "om_title": "Proportion of Asthma Symptom-free Days in 4-weeks Intervals Over the Treatment Period",
+   "param": "MEAN",
+   "unit": "proportion of days",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01903031": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 20,
+   "om_title": "Proportion of Participants With Progesterone Levels Greater Than 5 ng/mL.",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01910402": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 20,
+   "om_title": "Change From Baseline in Hematocrit Count at Indicated Time Points",
+   "param": "MEAN",
+   "unit": "Proportion of red blood cells in blood",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01942135": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Survival Probabilities at Year 1, Year 2, and Year 3",
+   "param": "NUMBER",
+   "unit": "Survival Probability",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01957787": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Overall Participant Survival Post-cryoablation",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT01972789": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT01974206": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "Percentage of Participants With Graft Survival (Long-term Follow up)",
+   "param": "NUMBER",
+   "unit": "Percentage of Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT01983683": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT01987895": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Kaplan-Meier Estimates for Resolution of Diarrhea",
+   "param": "NUMBER",
+   "unit": "KM estimate (%)",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 1,
+   "group_titles": [
+    "Cadazolid",
+    "Vancomycin"
+   ],
+   "arm_ids": [
+    "OG000",
+    "OG001"
+   ],
+   "reference_arm_id": "OG001",
+   "rule": "arm_type_or_title",
+   "hr": 0.96,
+   "ci": [
+    0.8,
+    1.14
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "NCT02002689": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Summary of Timing and Estimated Rate for Progression-free Survival (PFS) - Full Analysis Set",
+   "param": "NUMBER",
+   "unit": "% progression free surviors",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02010203": {
+   "n_arms": 4,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02022033": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Disease-free Survival",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02022111": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Proportion of Participants Achieving All 3 CVD Risk Factor Targets in the Two Groups",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02026271": {
+   "n_arms": 5,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02035748": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Proportion of Subjects With Nonsurgical Closure of Macular Hole (MH), if Present at Baseline",
+   "param": "NUMBER",
+   "unit": "percentage of subjects",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02038049": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 3,
+   "om_index": 2,
+   "om_title": "Number of New T1-weighted Gadolinium (Gd)-Enhancing Lesions at Weeks 4, 8, 12 and 16",
+   "param": "NUMBER",
+   "unit": "Lesions",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02047045": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02052739": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02088073": {
+   "n_arms": 4,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 8,
+   "om_title": "Proportion of Subjects Who Remained Normokalemic During Maintenance Phase",
+   "param": "NUMBER",
+   "unit": "Proportion of subjects",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02094417": {
+   "n_arms": 4,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02096211": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Kaplan Meier Device Survivorship at Years 1 Through 6",
+   "param": "NUMBER",
+   "unit": "Percentage of implants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02100657": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 3,
+   "om_index": 8,
+   "om_title": "Time to Progression Rates",
+   "param": "MEAN",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02106884": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Deterioration-free Survival Rate of the QOL Global Health Status at 3, 6 and 12 Months (Mos)",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02107092": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Proportion of Subjects With Average Serum Potassium Values \u2264 5.1 mmol/L",
+   "param": "NUMBER",
+   "unit": "Proportion of Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02117479": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Percentage of Participants Achieving Progression Free Survival (PFS)",
+   "param": "MEDIAN",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02120352": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 34,
+   "om_index": 1,
+   "om_title": "Number of Participants With Protocol Defined Virologic Failure (PDVF) Until Week 32",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02120417": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Percentage of Participants Achieving Overall Survival",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02132949": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 12,
+   "om_title": "Kaplan-Meier Estimate of the Percentage of Participants Event-Free for Event-Free Survival (EFS) at 1 to 5 Years, Determined by the Investigator According to RECIST v1.1",
+   "param": "NUMBER",
+   "unit": "Estimate of percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02134210": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "The Proportion of Subjects With a Change in a PSGA (Physician's Static Global Assessment) Score = 0 to 1",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02145403": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Phase II: Cumulative Incidence of Chronic GVHD",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02147301": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Progression Free Survival (PFS) Rate",
+   "param": "NUMBER",
+   "unit": "participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02160041": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Kaplan-Meier Estimates of PFS Rate, % (95% CI)",
+   "param": "NUMBER",
+   "unit": "percent of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02162667": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Disease-free Survival",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02163395": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "The Implant Survival",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02173301": {
+   "n_arms": 4,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02180230": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Cumulative Survival Rates of the Implants",
+   "param": "NUMBER",
+   "unit": "percentage of surviving implants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02186821": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Percentage of Participants With Progression-Free Survival (PFS) - Kaplan-Meier Estimates",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02193074": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Time to Death or Permanent Ventilation in the Subgroup of Participants Below the Study Median Disease Duration",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 1,
+   "group_titles": [
+    "Control",
+    "Nusinersen"
+   ],
+   "arm_ids": [
+    "OG000",
+    "OG001"
+   ],
+   "reference_arm_id": "OG000",
+   "rule": "arm_type_or_title",
+   "hr": 0.24,
+   "ci": [
+    0.1002,
+    0.5753
+   ],
+   "analysis_text": "Hazard Ratio (HR) | Based on Cox proportional hazards model adjusted for each subject's disease duration at screening."
+  },
+  "NCT02201108": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Probability of Participants Who Were Clinical Relapse Free at Weeks 24, 48, 72, 96, 120, 144, 168 and 192",
+   "param": "NUMBER",
+   "unit": "probability of relapse free participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02211131": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Kaplan-Meier (K-M) Estimate of RFS Rate at 1 Year, 2 Years, 3 Years, and 5 Years",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02213328": {
+   "n_arms": 1,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02227238": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 5,
+   "om_index": 9,
+   "om_title": "Number of Participants With Fold Change in Treatment-emergent Phenotypic Resistance From Baseline-Randomized Phase",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02243579": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Overall Survival (OS)",
+   "param": "NUMBER",
+   "unit": "Overall Survival Probability",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02247349": {
+   "n_arms": 6,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02257684": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "The Response Rate in Children & Young Adults With ALL/LBL and Hypersensitivity to Pegaspargase Defined as the Proportion of Subjects Having a Serum Asparaginase Activity (SAA) Level of >= 0.1 IU/mL Following the First IV Dose in Course 1",
+   "param": "NUMBER",
+   "unit": "SAA Level IU/mL",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02260804": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Secondary Efficacy Endpoint - Overall Survival (OS)",
+   "param": "NUMBER",
+   "unit": "Proportion of Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02272803": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Progression Free Survival (PFS) Rate",
+   "param": "NUMBER",
+   "unit": "Percentage of Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02283853": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 7,
+   "om_title": "Part 1: Proportion of Relapse-Free Participants",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02285166": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 13,
+   "om_title": "Percentage of Participants (Cumulative Incidence) With Individual Cardiovascular Events (Non-fatal Stroke) in Population of Omega-3 Fatty Acid Ethyl Esters 2 g Never User",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02287402": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Time to Progression to Type 2 Diabetes Mellitus in the Treatment Period Calculated by the Kaplan-Meier Method",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02296125": {
+   "n_arms": 4,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Percentage of Participants in Progression Free Survival at 6, 12, and 18 Months",
+   "param": "NUMBER",
+   "unit": "Percentage of Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02300987": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "Overall Survival Rate",
+   "param": "NUMBER",
+   "unit": "Percentage of Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02301611": {
+   "n_arms": 4,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Disease Free Survival Assessment",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02315066": {
+   "n_arms": 6,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 30,
+   "om_title": "Overall Survival Rates at Months 6, 12, and 24 in Part B",
+   "param": "NUMBER",
+   "unit": "Probability of survival",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02328755": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02333383": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Proportion of Participants With Enthesitis of the Plantar Fascia",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02333799": {
+   "n_arms": 3,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02340962": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02353871": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02357459": {
+   "n_arms": 3,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02360228": {
+   "n_arms": 3,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02405780": {
+   "n_arms": 4,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02414854": {
+   "n_arms": 4,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 26,
+   "om_title": "Time to First Severe Exacerbation Event: Kaplan-Meier Estimates During The 52-Week Treatment Period: ITT Population",
+   "param": "NUMBER",
+   "unit": "probability of severe exacerbation",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02419417": {
+   "n_arms": 11,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Progression Free Survival Rate (PFSR)",
+   "param": "NUMBER",
+   "unit": "Percent of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02445586": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 31,
+   "om_title": "Probability of Participants Remaining Event-Free in Progression-Free Survival From 2 to 32 Months",
+   "param": "NUMBER",
+   "unit": "Percent probability of PFS",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02450526": {
+   "n_arms": 4,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 18,
+   "om_title": "The Proportion of Responders With Respect to the SGA Score at All Other Study Visits (OL Period).",
+   "param": "NUMBER",
+   "unit": "percentage of responders",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02450552": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 10,
+   "om_title": "Proportion of Days With Fasciculations",
+   "param": "MEAN",
+   "unit": "Proportion of Days",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02462876": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 9,
+   "om_title": "Probability of Secondary Patency",
+   "param": "NUMBER",
+   "unit": "probability",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02478463": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 20,
+   "om_index": 0,
+   "om_title": "Cabotegravir Concentration in Blood Plasma Following IM Administration",
+   "param": "MEAN",
+   "unit": "Micrograms per milliliter",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02485899": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Probability of Unreversed 2-point Decline in Motor-language (ML) Score or Score of 0",
+   "param": "NUMBER",
+   "unit": "Probability of decline",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 1,
+   "group_titles": [
+    "BMN 190-202 (300 mg)",
+    "Natural History Comparator"
+   ],
+   "arm_ids": [
+    "OG000",
+    "OG001"
+   ],
+   "reference_arm_id": null,
+   "rule": "unresolved",
+   "hr": 0.14,
+   "ci": [
+    0.06,
+    0.33
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "NCT02486367": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Inflammatory Monocyte Proportion",
+   "param": "MEDIAN",
+   "unit": "percentage of inflammatory monocyte",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02511106": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 7,
+   "om_title": "Overall Survival Rate at 2, 3 and 5 Years",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02521870": {
+   "n_arms": 8,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "Phase 1 Dose Escalation and Phase 2 Dose Expansion - Progression-Free Survival Rate by Analysis Group",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02522767": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "The Proportion of Subjects in Clinical Remission at Weeks 2, 4, and 8",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02522780": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02527798": {
+   "n_arms": 7,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02531633": {
+   "n_arms": 5,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02533375": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 4,
+   "om_index": 4,
+   "om_title": "Mean Change From Baseline in JDA Severity Index of GPP Over Time",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02562625": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Assessing the Efficacy of Pembrolizumab Based on Progression Free Survival (PFS).",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02564042": {
+   "n_arms": 6,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02564055": {
+   "n_arms": 6,
+   "matched": true,
+   "n_matching_outcomes": 5,
+   "om_index": 18,
+   "om_title": "Number of Participants With Reported Tolerability Score of 0 to 4 Over Time",
+   "param": "NUMBER",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02565511": {
+   "n_arms": 4,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Time to Event (Diagnosis of Mild Cognitive Impairment or Dementia, Due to Alzheimer's Disease (AD))",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02572843": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Overall Survival (OS) Rate",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02573259": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 23,
+   "om_title": "Probability of Survival at 6 Months, 1 Year, and 2 Years - Part 2",
+   "param": "NUMBER",
+   "unit": "Probability",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02582684": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 7,
+   "om_title": "Proportion of Participants With Plasma HIV-1 RNA <200 Copies/mL- ITT Missing = Ignored",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02586025": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 7,
+   "om_title": "Kaplan-Meier Estimate of the Percentage of Participants Event-Free for Disease-Free Survival (DFS) at 1, 3, and 5 Years",
+   "param": "NUMBER",
+   "unit": "estimate of percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 1,
+   "group_titles": [
+    "Pertuzumab, Trastuzumab, and Chemotherapy",
+    "Placebo, Trastuzumab, and Chemotherapy"
+   ],
+   "arm_ids": [
+    "OG000",
+    "OG001"
+   ],
+   "reference_arm_id": "OG001",
+   "rule": "arm_type_or_title",
+   "hr": 0.52,
+   "ci": [
+    0.3,
+    0.88
+   ],
+   "analysis_text": "Hazard Ratio for DFS Event in the Pertuzumab arm vs. Placebo arm | Hazard Ratio (HR) | Two-sided log-rank test used, stratified by disease category (early-stage/locally advanced) \\& hormone-receptor status (ER+ \\&/or PgR+ or ER- \\& PgR-) | The hazard ratio was calculated by stratified Cox proportional hazards model."
+  },
+  "NCT02601950": {
+   "n_arms": 8,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "All Cohorts: Progression-Free Survival (PFS) Rate at Weeks 24, 32 and 56",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02629692": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02632175": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Proportion of Participants Who Achieve Clinical Remission as Measured by Partial Mayo Score (PMS)",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02638259": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 19,
+   "om_title": "Treatment Period 2: Proportion of Patients Achieving EULAR Reponse",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02648152": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Kaplan-Meier Estimate: Overall Survivorship of POLARSTEM",
+   "param": "NUMBER",
+   "unit": "percentage of hips",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02649894": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Proportion of Surviving Subjects Without a Trapped Lung Diagnosis Following IPC Placement Who Have Confirmed Pleurodesis Without Recurrence at 14, 30, 60, 90 Days.",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02678689": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Probability of Unreversed 2-Point Decline in Motor-language (ML) Score or Score of 0",
+   "param": "NUMBER",
+   "unit": "Probability of decline",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 1,
+   "group_titles": [
+    "BMN 190-203",
+    "Natural History Comparator: 190-901 Participants"
+   ],
+   "arm_ids": [
+    "OG000",
+    "OG001"
+   ],
+   "reference_arm_id": null,
+   "rule": "unresolved",
+   "hr": 0.091,
+   "ci": [
+    0.021,
+    0.393
+   ],
+   "analysis_text": "Hazard Ratio (HR) | Hazard ratio is based on Cox proportional hazards model with a factor of study group"
+  },
+  "NCT02681523": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 2,
+   "om_index": 1,
+   "om_title": "Clinical Benefit Rate as Assessed by RECIST v1.1",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02684188": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 9,
+   "om_title": "Primary Care Provider (PCP) Visits Analyzed by Logistic Regression",
+   "param": "NUMBER",
+   "unit": "Proportion with Primary Care Visits",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02688647": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 22,
+   "om_title": "Efficacy: Event-free Probability of Respiratory-related Death",
+   "param": "NUMBER",
+   "unit": "Event-free Probability",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02710422": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 3,
+   "om_index": 1,
+   "om_title": "Proportion of Men in Each Group With Mild Erectile Dysfunction (ED) or Better Post-RARP",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02713867": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Overall Survival (OS) Rate up to 60 Months",
+   "param": "NUMBER",
+   "unit": "Proportion of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02714595": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02715258": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "Proportion of Subjects Who Achieve an HbA1c < 7%",
+   "param": "NUMBER",
+   "unit": "participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02730169": {
+   "n_arms": 4,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02744755": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Study Period 1- Proportion of Patients Achieving EULAR Criterion for Remission",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02756013": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Number of Participants With Progression-free Survival (PFS)",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02762084": {
+   "n_arms": 3,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02766088": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "Proportion of Subjects With Dengue Virus Antibody IgG Positive Result (ELISA) at First Visit (Indicative of Past DENV Infection), by Study Site and Age Category.",
+   "param": "NUMBER",
+   "unit": "Proportion of subjects",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02773849": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Rate of Event-free Survival, Where Event-free Survival is Defined as High-grade Recurrence Free (HGRF) Survival in Patients With High-grade Ta or T1 Disease (Without Concomitant CIS)",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02784106": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Proportion of Participants Achieving American College of Rheumatology-50 (ACR50) Response",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02792959": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 55,
+   "om_title": "Progression-free Survival as Per RECIST v1.1",
+   "param": "NUMBER",
+   "unit": "percentage of patients",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02793544": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 9,
+   "om_title": "Cumulative Incidences of Viral Reactivations and Infections: Grade 2-3 CMV Reactivation or Infection",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02800642": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 7,
+   "om_title": "The Proportion of Participants With Change in Retinal Non-perfusion (FA/FP) Status From Baseline",
+   "param": "NUMBER",
+   "unit": "percent",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02814838": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 8,
+   "om_title": "Proportion of Patients Maintaining a Residual \u03b2-cell Function",
+   "param": "NUMBER",
+   "unit": "Percentage of patients",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02819726": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 26,
+   "om_title": "Proportion of Participants With European League Against Rheumatism (EULAR) Response at Weeks 8, 16, 24 36 and 52",
+   "param": "NUMBER",
+   "unit": "participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02819752": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02848651": {
+   "n_arms": 6,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 7,
+   "om_title": "Percentage of Participants Who Are Alive and Progression-Free (Per RECIST v1.1) at 6, 9, 12, and 18 Months by Various bTMB Quantiles",
+   "param": "NUMBER",
+   "unit": "Percentage of Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02862106": {
+   "n_arms": 6,
+   "matched": true,
+   "n_matching_outcomes": 2,
+   "om_index": 3,
+   "om_title": "The Proportion of Patients About HBsAg / Anti-HBs Seroconversion at Week 95,108,120,144",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02864498": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Proportion of Patients Achieving a Decrease of at Least 2 Points in IGA in Treated Population Compared to Placebo Population From Baseline to Weeks 2, 4, 6, 8, and 10",
+   "param": "NUMBER",
+   "unit": "Proportion of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02875834": {
+   "n_arms": 4,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02880852": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 7,
+   "om_index": 3,
+   "om_title": "Terminal Phase Rate Constant (Lambda z) of Belimumab",
+   "param": "GEOMETRIC_MEAN",
+   "unit": "1/day",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02883452": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Proportion of Patients Achieving Clinical Response According to CDAI-100 Criteria (Part 2 - CD)",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02896855": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Kaplan-Meier Estimate of the Percentage of Participants Event-Free for Progression-Free Survival at 1 to 3 Years, as Determined by the Investigator Using RECIST v1.1",
+   "param": "NUMBER",
+   "unit": "estimate of percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02900924": {
+   "n_arms": 1,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02911922": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02913261": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "Kaplan Meier Estimates of Probability of Overall Survival (OS) by Time Interval",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02913482": {
+   "n_arms": 1,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02913924": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Proportion of Cannabis Use Days Per Week",
+   "param": "MEAN",
+   "unit": "proportion of use days",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02925793": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Proportion of Patients Achieving a Decrease of at Least 2.7 Points in NRS in the Treated Populations Compared to Vehicle Population From Baseline to Weeks 2, 4, 6, 8, and 10.",
+   "param": "NUMBER",
+   "unit": "Proportion of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02929498": {
+   "n_arms": 1,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02930837": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 2,
+   "om_index": 3,
+   "om_title": "Patient Survival Probability at Visit 5 (Censoring at Day 90)",
+   "param": "NUMBER",
+   "unit": "Percentage of patients",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02938520": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 15,
+   "om_title": "Absolute Values for Hematology Parameters Over Time Including Week 48: Hematocrit",
+   "param": "MEAN",
+   "unit": "Proportion of red blood cells in blood",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02943070": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Proportion of Responders - Responders With a \u2265 30% International Prostate Symptom Score (IPSS) Improvement",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02947984": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Progression Free Survival",
+   "param": "NUMBER",
+   "unit": "percentage of participants surviving",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02951052": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT02952924": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 4,
+   "om_index": 11,
+   "om_title": "Part 3: Proportion of Patients Achieving Functional Cure",
+   "param": "NUMBER",
+   "unit": "Percentage",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02956122": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 15,
+   "om_index": 0,
+   "om_title": "Percentage of Participants Achieving Overall Response (OR) At Day 28",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT02959944": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Primary Analysis: Cumulative Incidence of Withdrawal of All Corticosteroids for Treatment of cGVHD",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT02980692": {
+   "n_arms": 5,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Proportion of Subjects Achieving American College of Rheumatology50 Response Rate",
+   "param": "NUMBER",
+   "unit": "proportion of subjects",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03000439": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Probability of Occurrence of sJIA Disease Flare at DB Weeks 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48 and 52: Double-Blind Phase",
+   "param": "NUMBER",
+   "unit": "Percentage probability of occurrence",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03002974": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 6,
+   "om_index": 7,
+   "om_title": "Physician's Assessment of Clinical Signs in Index Joint: Tenderness",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03004846": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 12,
+   "om_title": "Change From Baseline in Hematocrit Levels: Part A",
+   "param": "MEAN",
+   "unit": "Proportion of Red blood cells in blood",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03016598": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 7,
+   "om_title": "Individual and Group Therapy Attendance Rates",
+   "param": "MEAN",
+   "unit": "proportion of OTP visits attended",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03018288": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Overall Survival at 6, 12 and 24 Months, Post-registration",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03029247": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 34,
+   "om_title": "Absolute Values for Hematology Parameter: Hematocrit",
+   "param": "MEAN",
+   "unit": "Proportion of red blood cells in blood",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03038438": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Primary Assisted Patency",
+   "param": "NUMBER",
+   "unit": "Event-Free %",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03041025": {
+   "n_arms": 3,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03041467": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 13,
+   "om_title": "Target Lesion Revascularizations (TLR)",
+   "param": "NUMBER",
+   "unit": "% of Cumulative Incidence Rate",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03053440": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "DOR as Assessed by the Investigator: Event-Free Rate",
+   "param": "NUMBER",
+   "unit": "Percentage of Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03084237": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "Overall Survival at 12, 24, and 36 Months",
+   "param": "NUMBER",
+   "unit": "percentage of participants with OS",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03092219": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 8,
+   "om_title": "Assessments of the Lip Function (Lip Movement) by the Treating Investigator (TI) for the Safety Evaluation of TEOSYAL RHA\u00ae Redensity.",
+   "param": "MEAN",
+   "unit": "Proportion of words pronounced correctly",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03092518": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Intraperitoneal Progression Free Survival (IPFS) at 6 Months, 12 Months and 18 Months",
+   "param": "MEDIAN",
+   "unit": "Months",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03096847": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Progression Free Survival (PFS) for Different Populations - Kaplan-Meier Estimates (%, 95% CI)",
+   "param": "NUMBER",
+   "unit": "Percentage of Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03110107": {
+   "n_arms": 9,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03112603": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 9,
+   "om_title": "Cumulative Incidence of Non-relapse Mortality (NRM)",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03117998": {
+   "n_arms": 3,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03120949": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 4,
+   "om_index": 1,
+   "om_title": "Incidence of Treatment-Emergent Serious Adverse Events (SAEs), by System Organ Class and Preferred Term (Safety Population)",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03125915": {
+   "n_arms": 4,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03126227": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03131453": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Time to Event (Diagnosis of Mild Cognitive Impairment or Dementia, Due to Alzheimer's Disease (AD))",
+   "param": "NUMBER",
+   "unit": "probability of an event",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03139604": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 15,
+   "om_title": "Proportion of Subjects Who Discontinue Corticosteroids",
+   "param": "NUMBER",
+   "unit": "participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03142568": {
+   "n_arms": 4,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Change in Moderate-severe BPD or Death",
+   "param": "MEAN",
+   "unit": "Percent probability of risk BPD or death",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03149848": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 9,
+   "om_title": "Assessment of Hematology Parameters: Hematocrit and Reticulocytes/Erythrocytes (R/E)",
+   "param": "MEAN",
+   "unit": "Proportion of red blood cells in blood",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03154086": {
+   "n_arms": 6,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03158727": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 23,
+   "om_title": "Survival at Baseline, Days 10, 20, 30, 40, 50, 60, 70, 80, and 90",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03186378": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Proportion of Subjects Exhibiting a 90% or Greater Reduction of All Treated Molluscum Lesions (Baseline and New) at the EOS Visit.",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03192137": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03206918": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Progression-free Survival (PFS): Percentage of Participants Progression/Death Event Free",
+   "param": "MEDIAN",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03207243": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03207958": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 2,
+   "om_index": 1,
+   "om_title": "Incidence and Severity of Chronic GvHD",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03213938": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Proportion of Responders at Other Time Points",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03222492": {
+   "n_arms": 6,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03258710": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 23,
+   "om_title": "Absolute Values for Hematology Parameter: Hematocrit",
+   "param": "MEAN",
+   "unit": "Proportion of red blood cells in blood",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03259373": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03259789": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "Proportion of Subjects Achieving HbA1c < 7% Over Time for Double-blind Group",
+   "param": "LEAST_SQUARES_MEAN",
+   "unit": "Proportion of subjects",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03260023": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03264157": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03286400": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "Probability of Freedom From Serious Adverse Events, Other Than Major Adverse Events",
+   "param": "NUMBER",
+   "unit": "Probability",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03287310": {
+   "n_arms": 6,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03298022": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "The Proportion of Patients With Clinical Response (mITT)",
+   "param": "NUMBER",
+   "unit": "percentage of total number of patients",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03298451": {
+   "n_arms": 4,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Overall Survival (OS) at 18, 24, and 36 Months After Randomization",
+   "param": "NUMBER",
+   "unit": "percentage of survival",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03299049": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03306264": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 25,
+   "om_title": "AML: Survival Rates at 6 Months, 1 Year, and 2 Years",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03332173": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "PFS: Event-free Rate",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03341962": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 30,
+   "om_title": "Maintenance Phase: Proportion of Patients in Symptomatic Remission",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03371706": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Change in Script Accuracy (Trained Scripts)",
+   "param": "MEAN",
+   "unit": "proportion of accuracy",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03384940": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 7,
+   "om_title": "Progression-Free Survival at Various Time Points Based on Independent Central Review Following DS-8201a Treatment in Participants With Human Epidermal Growth Factor Receptor 2 (HER2)-Expressing Advanced Colorectal Cancer",
+   "param": "NUMBER",
+   "unit": "point estimate percentage",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03395314": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 9,
+   "om_title": "Change in Behavior in the Economic Trust Game - Cooperation",
+   "param": "LEAST_SQUARES_MEAN",
+   "unit": "proportion of amount returned",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03409614": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 15,
+   "om_title": "Part 1: Estimated Survival Probability",
+   "param": "NUMBER",
+   "unit": "Estimated percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03436615": {
+   "n_arms": 5,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03437941": {
+   "n_arms": 7,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03439748": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Effort Expenditure for Rewards Task (EEfRT)",
+   "param": "MEAN",
+   "unit": "proportion of high effort choices",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03446612": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03452137": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Percentage of Participants Event-Free for IRF-assessed EFS at 1, 2, 3, and 4 Years",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03456882": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03468075": {
+   "n_arms": 1,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03481114": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Progression-free Survival (PFS)",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03481634": {
+   "n_arms": 3,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03487549": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 7,
+   "om_title": "Cohort 2: Proportion of Subjects Exhibiting Complete Clearance of All Treatable Warts, (Baseline and New), at Visit 2, Visit 3, Visit 4 and Over the Duration of the Study",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03491215": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03493854": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Kaplan-Meier Estimate of the Percentage of Participants Who Are Event-Free According to Invasive Disease-Free Survival (iDFS; Excluding Second Primary Non-Breast Cancer [SPNBC]) Criteria",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 1,
+   "group_titles": [
+    "Arm A: Pertuzumab IV + Trastuzumab IV + Chemotherapy",
+    "Arm B: Pertuzumab and Trastuzumab FDC SC + Chemotherapy"
+   ],
+   "arm_ids": [
+    "OG000",
+    "OG001"
+   ],
+   "reference_arm_id": "OG000",
+   "rule": "arm_type_or_title",
+   "hr": 1.2,
+   "ci": [
+    0.68,
+    2.11
+   ],
+   "analysis_text": "Hazard Ratio (HR) | Descriptive analysis only"
+  },
+  "NCT03494725": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 24,
+   "om_title": "Change of Reported Sleep Disruptions Over the Course of the Treatment by Week (Proportion Yes/Total)",
+   "param": "NUMBER",
+   "unit": "Proportion of participants (yes/total)",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03520920": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "DOR: Event-free Rate",
+   "param": "NUMBER",
+   "unit": "Percentage of Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03555149": {
+   "n_arms": 8,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Percentage of Participants Who Were Alive at Landmark Timepoints for Overall Survival (OS)",
+   "param": "NUMBER",
+   "unit": "Percentage of Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03562195": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Percent Probability of First Clinically Significant Exacerbations at Week 16, Week 32, and Week 52",
+   "param": "NUMBER",
+   "unit": "Percent probability",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03569371": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 4,
+   "om_index": 5,
+   "om_title": "Proportion of Participants With a Hidradenitis Suppurativa Clinical Response (HiSCR) at Each Visit",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03575351": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 8,
+   "om_title": "Event-free Survival (EFS) Rate",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03577990": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Medication Adherence by Proportion of Days Covered",
+   "param": "LEAST_SQUARES_MEAN",
+   "unit": "Proportion of days",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03590366": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Proportion of Subjects With Change in PSA at Week 1, Week 4, Week 8 and Week 12 From Baseline.",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03591380": {
+   "n_arms": 1,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03596762": {
+   "n_arms": 5,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03596866": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 8,
+   "om_title": "Cumulative Incidence of Intracranial Disease Progression (iPD) as Assessed by BIRC Per Modified RECIST v1.1",
+   "param": "NUMBER",
+   "unit": "probability",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03605862": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Proportion Positive for EV/RV by RT-PCR at Days 2, 3 and 7",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03607487": {
+   "n_arms": 4,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03611491": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 2,
+   "om_index": 3,
+   "om_title": "Proportion of Subjects With \u22651 Point Reduction in Nasolabial Folds-Severity Rating Scale (NLF-SRS) Grade Based on Investigator Assessment at Weeks 4 and 36",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03621280": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Proportions of Participants With Mean Urinary Free Cortisol (mUFC) Categorization Based on Upper Limit of Normal (ULN)",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03622775": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Number of Participants That Relapsed With Progression-free Survival (PFS)",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03636477": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Overall Survival (OS)",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03639311": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 5,
+   "om_index": 2,
+   "om_title": "Number of Participants With Protocol-defined Confirmed Virologic Failure up to End of Maintenance Phase",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03644303": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Progression-Free Survival (PFS) Estimates",
+   "param": "NUMBER",
+   "unit": "Percentage of patients",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03646123": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 21,
+   "om_title": "Overall Survival (OS) Rate (Parts B and C)",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03659916": {
+   "n_arms": 3,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03674112": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 2,
+   "om_index": 14,
+   "om_title": "Percentage of Healthcare Professionals (HCPs) by Their Responses on Perception of Impact of PH FDC SC on Clinical Management and Clinical Efficiency, Question 2 of the HCPQ - Drug Preparation Room",
+   "param": "NUMBER",
+   "unit": "Percentage of HCPs",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03676192": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Time to Progression From Central Review",
+   "param": "NUMBER",
+   "unit": "Proportion of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03696160": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 11,
+   "om_title": "Discontinuation or Modification of Study Medication Due to Insufficient Virological Response or Resistance Mutation Development",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03707977": {
+   "n_arms": 1,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03718130": {
+   "n_arms": 6,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Proportion of Seropositive Subjects",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03718299": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Proportion of Subjects With Dermatology Life Quality Index Score of 0 or 1",
+   "param": "NUMBER",
+   "unit": "Percentage of subjects",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03725384": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 15,
+   "om_title": "Proportion of Patients With Side Effects at 4, 8 and 12 Weeks",
+   "param": "NUMBER",
+   "unit": "Proportion of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03732209": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03754556": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 23,
+   "om_title": "Cumulative Incidence of IUD Expulsion Categorized by Postpartum Timing-first Observed IUD Insertions",
+   "param": "NUMBER",
+   "unit": "number of outcomes/IUD insertions (%)",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03766165": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Proportion of All Participants Who Respond to the Text Message Survey",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03774082": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "Failure Free Survival (FFS)",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03781167": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 10,
+   "om_index": 3,
+   "om_title": "Hematocrit (Hematology): Change From Baseline to End of Study",
+   "param": "MEAN",
+   "unit": "proportion of red blood cells in blood",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03799445": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 3,
+   "om_index": 0,
+   "om_title": "Radiographic (RECIST) Response",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03802630": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Proportion of Participants With a Gain \u2265 5, 10 and 15 Letters in BCVA by Visit Compared to Baseline",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03810313": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03816696": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 5,
+   "om_index": 27,
+   "om_title": "Period 3: Change From Baseline in Hematology Parameter: Erythrocytes Mean Corpuscular Volume",
+   "param": "MEAN",
+   "unit": "Femtoliter",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03817190": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03829449": {
+   "n_arms": 1,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03836729": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 18,
+   "om_index": 16,
+   "om_title": "Number of Participants With Non-serious Adverse Events (Non-SAEs) and Serious Adverse Events (SAE)",
+   "param": "NUMBER",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03851705": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03866837": {
+   "n_arms": 4,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 9,
+   "om_title": "Proportion of Participants Who Experienced Inflammation",
+   "param": "NUMBER",
+   "unit": "Proportion of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03898908": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Intracranial Progression-free Rates",
+   "param": "NUMBER",
+   "unit": "Percentage of patients free of PD",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03907410": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Mean Monthly Adherence to Inhaled Corticosteroid Regimen (Unadjusted)",
+   "param": "MEAN",
+   "unit": "proportion of prescribed doses taken",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03917472": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "Time to First Fluid-free Macula - Time-to-first Absence of Subretinal Fluid (SRF) and Intraretinal Fluid (IRF) in the Study Eye - Kaplan-Meier Analysis - Probability of Absence of SRF/IRF by Visit",
+   "param": "NUMBER",
+   "unit": "Probability of absence of SRF/IRF",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03927105": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 6,
+   "om_index": 0,
+   "om_title": "Overall Response Rate (ORR) at Four Months (LYRIC Criteria)",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT03943589": {
+   "n_arms": 1,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03952377": {
+   "n_arms": 3,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT03968978": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 2,
+   "om_index": 2,
+   "om_title": "Proportions of Devices That Have Been Reported as Malfunctioning (Product Complaints)",
+   "param": "COUNT_OF_UNITS",
+   "unit": "Devices",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT03981822": {
+   "n_arms": 4,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT04006119": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "To Determine the Survival Rates at 6, 12, and 18 Months",
+   "param": "NUMBER",
+   "unit": "participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT04058067": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 9,
+   "om_title": "Time to Achieve Gain of >= 5 Letters in BCVA From Baseline or Reach BCVA >=84 Letters for the Study Eye - Probability of BCVA Gain",
+   "param": "NUMBER",
+   "unit": "Probability of BCVA gain",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT04067492": {
+   "n_arms": 6,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT04078022": {
+   "n_arms": 4,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT04107766": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Overall Survival",
+   "param": "NUMBER",
+   "unit": "Percent Probability",
+   "event_count_row_in_outcome": false
+  },
+  "NCT04140266": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 5,
+   "om_index": 5,
+   "om_title": "Number and Proportion of Mothers With Detectable Emtricitabine Triphosphate (FTC-TP) Concentrations",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT04144322": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT04170296": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "The Proportion of Participants With Improved (+1 or Better) Score on I GAIS for Either Posterolateral Thigh",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT04207801": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Proportion of Patients Achieving Psoriasis Area and Severity Index (PASI) 50 (i.e. 50% Reduction From Baseline PASI Score). (Scores Range From 0 (Minimum) to 30 (Maximum))",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT04239027": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "The Probability of the First q12w Interval for Determining Successful q12w Maintenance",
+   "param": "NUMBER",
+   "unit": "Probability of Q12 maintain",
+   "event_count_row_in_outcome": false
+  },
+  "NCT04250207": {
+   "n_arms": 3,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT04305496": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Progression Free Survival: Overall Population (Percentage) in the Global Cohort",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT04311502": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 18,
+   "om_title": "Cumulative Proportion of Participants Who Have a TB Recurrence, From End of Treatment Until Week 65",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT04313400": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "Part 2 (Phase II) Secondary Efficacy Endpoints: Proportion of Subjects With EASI-75, Defined as Achieving at Least a 75% Reduction From Baseline in EASI at Days 7, 14, 21, 28, and 42",
+   "param": "NUMBER",
+   "unit": "Percentage of Subjects With EASI-75",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT04314895": {
+   "n_arms": 3,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT04324073": {
+   "n_arms": 4,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Percentage of Participants Surviving (Overall Survival)",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT04328727": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Overall Survival (OS) Rate",
+   "param": "NUMBER",
+   "unit": "percent probability",
+   "event_count_row_in_outcome": false
+  },
+  "NCT04329949": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 8,
+   "om_title": "Overall Survival (OS)",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT04331808": {
+   "n_arms": 4,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Percentage of Participants Surviving (Overall Survival)",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT04338581": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Proportion of Participants Achieving a \u2265 25% Improvement From Baseline in the Facial Vitiligo Area Scoring Index (F-VASI25) at Weeks 12, 24, 36, 48.",
+   "param": "NUMBER",
+   "unit": "Proportion of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT04341584": {
+   "n_arms": 4,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "Percentage of Participants Surviving (Overall Survival)",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT04352101": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Proportion of Hard-Task Choices During the Effort-Expenditure for Rewards Task (EEfRT)",
+   "param": "MEAN",
+   "unit": "proportion of hard-task choices",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT04355143": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Composite Event-Free Survival Over Time (Days)",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT04375761": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Number of Index Participants and Their Household Contacts With SARS-CoV-2 RNA Detection in Nasal Samples Over the Study/Surveillance Period",
+   "param": "NUMBER",
+   "unit": "Percent surviving using Kaplan-Meier",
+   "event_count_row_in_outcome": false
+  },
+  "NCT04388826": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Proportion of Subjects With Fever Normalization and SPO2 Greater Than 94% by Visit",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT04402957": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Time to Each of Mild, Moderate, or Severe ARDS",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT04425629": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 55,
+   "om_title": "Proportion of Participants With High Viral Load at Each Visit - (Phase 2 Only)",
+   "param": "NUMBER",
+   "unit": "Percentage of Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT04425902": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 46,
+   "om_title": "Treatment C: Absolute Values of Hematocrit",
+   "param": "MEAN",
+   "unit": "Proportion of red blood cells in blood",
+   "event_count_row_in_outcome": false
+  },
+  "NCT04475588": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT04493242": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Overall Survival Rates",
+   "param": "NUMBER",
+   "unit": "Survival Percentage",
+   "event_count_row_in_outcome": false
+  },
+  "NCT04512066": {
+   "n_arms": 4,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT04533737": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Time to PASI 100 Response (Summarized as the Cumulative Incidence for Achieving PASI 100 at Each Timepoint, Stratified by Weight)",
+   "param": "NUMBER",
+   "unit": "percentage of subjects",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT04538417": {
+   "n_arms": 1,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT04540406": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 4,
+   "om_index": 2,
+   "om_title": "Proportion of Participants Who Are \"Alive and Not Admitted to the Hospital\"",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT04544709": {
+   "n_arms": 1,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT04545814": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 2,
+   "om_index": 2,
+   "om_title": "The Number of Subjects Achieving CNS Progression-free Survival.",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT04550832": {
+   "n_arms": 5,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 7,
+   "om_title": "Efficacy Outcome: The Proportion Converted by Day Corresponding to End of Each Week",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT04563845": {
+   "n_arms": 4,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT04602000": {
+   "n_arms": 3,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT04666298": {
+   "n_arms": 4,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT04680052": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Overall Population: Kaplan-Meier Estimates of PFS by Investigator Assessment, Using the Lugano 2014 Criteria, Defined as the Time From Randomization to the First Documented PD, or Death From Any Cause, Whichever Occurred First",
+   "param": "NUMBER",
+   "unit": "percent probability",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 1,
+   "group_titles": [
+    "FL and MZL: Tafasitamab + Rituximab + Lenalidomide",
+    "FL and MZL: Placebo + Rituximab + Lenalidomide"
+   ],
+   "arm_ids": [
+    "OG000",
+    "OG001"
+   ],
+   "reference_arm_id": "OG001",
+   "rule": "arm_type_or_title",
+   "hr": 0.5,
+   "ci": [
+    0.383,
+    0.653
+   ],
+   "analysis_text": "Hazard Ratio (HR) | The hazard ratio was estimated using a stratified Cox proportional hazards model."
+  },
+  "NCT04705597": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Survival",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT04737187": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 5,
+   "om_title": "Probability of Participants With Progression Free Survival at 3, 6, 9 and 12 Months",
+   "param": "NUMBER",
+   "unit": "probability of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT04774926": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 34,
+   "om_title": "Cumulative Incidence of Patients With Sustained Dryness of the Study Eye",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT04786444": {
+   "n_arms": 3,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT04801758": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Cumulative Incidence of Participants With First Viral Load \u2265 200 Copies/mL at Week 8, 16, and 24 of Schedule 1: Monitoring ATI",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT04816591": {
+   "n_arms": 4,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 13,
+   "om_title": "Percentage of Participants With New Onset of Seizures (Kaplan-Meier Estimate) Within 3, 6, and 12 Months as Assessed by the Clinical Events Committee (CEC)",
+   "param": "NUMBER",
+   "unit": "Percentage of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT04817189": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Evaluation of the Probability of Acute (0 to 24 Hours), Delayed (>24 to 120 Hours), and Overall (0-120 Hours) CINV Indicators in Each Cycle of Chemotherapy",
+   "param": "NUMBER",
+   "unit": "Probability",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT04842747": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "The Proportion of Subjects That Are Alive Without Respiratory Failure at Day 15, Day 22 and Day 29.",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT04857892": {
+   "n_arms": 3,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT04860323": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Cumulative Incidence of Participants With First Viral Load \u2265 200 Copies/mL at Week 8, 16, and 24 of Schedule 1: Monitoring ATI",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT04878055": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT04878432": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 7,
+   "om_title": "Overall Survival - Percent Probability - Kaplan-Meier Probability Estimates",
+   "param": "NUMBER",
+   "unit": "percent probability",
+   "event_count_row_in_outcome": false
+  },
+  "NCT04883632": {
+   "n_arms": 4,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT04964089": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Proportion of Patients Who Gain \u2265 5, \u226510 and \u226515 Letters From Baseline Over Time",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT04966013": {
+   "n_arms": 3,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT05032755": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT05064358": {
+   "n_arms": 5,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT05085002": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Probability of Progression-Free Survival (PFS)",
+   "param": "NUMBER",
+   "unit": "probability",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT05120856": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 6,
+   "om_title": "Proportion of Past-Week Complete Abstinence at Post-Intervention and Follow Up Assessments",
+   "param": "MEAN",
+   "unit": "proportion of participants abstinent",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT05121480": {
+   "n_arms": 6,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT05254990": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT05263908": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Cumulative Incidence Rate of COVID-19 Related Hospitalization or Death From Any Cause Through Day 28 (Efficacy Analysis Set #3)",
+   "param": "NUMBER",
+   "unit": "Percent probability",
+   "event_count_row_in_outcome": false
+  },
+  "NCT05291520": {
+   "n_arms": 3,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT05292586": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT05321810": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 28,
+   "om_title": "Time Course of Proportion of Incidence of Gastrointestinal Bleeding-Free Participants: Secondary Prevention (Balanced) Cohorts",
+   "param": "NUMBER",
+   "unit": "Probability of being event free",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT05323656": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 8,
+   "om_title": "Overall Survival (OS)",
+   "param": "NUMBER",
+   "unit": "percentage of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT05384041": {
+   "n_arms": 4,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 11,
+   "om_title": "Subgroup Analysis - Proportion of Subjects Achieving at Least 50% Improvement From Baseline in BDI-II (ITT Analyses)",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT05386030": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT05440097": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 2,
+   "om_title": "Secondary Endpoint 2- Change From Baseline in the Proportion of Patients on the Treatment of ICS-formoterol as Reliever at Week 12, 24, 36 and 48",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT05507333": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 8,
+   "om_title": "Proportion of Patients Having a Reduction in the Sum of the 3 Vulvovaginal Symptoms Scores (Itching, Burning, and Irritation) Over Time Compared to Screening",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT05565820": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT05622682": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 1,
+   "om_title": "Proportion of Patients With Seroprevalence of Measles Antibodies at Each Study Timepoint",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT05625477": {
+   "n_arms": 5,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT05710640": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT05762393": {
+   "n_arms": 4,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Proportion of Participants With Clinical Safety Laboratory Adverse Events Measured at 7 Days and 28 Days After Each Study Vaccination.",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT05781750": {
+   "n_arms": 3,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT05782179": {
+   "n_arms": 6,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Proportion of Participants Achieving Antibody Concentrations for Antibodies to the Four Individual Alps",
+   "param": "NUMBER",
+   "unit": "participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT05856526": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "IASI-E Subscore Response, Defined as a Decrease of at Least 50% Absolute Change in IASI-E Subscore at Weeks 4, 8, 12, and 16 (Yes/No)",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  },
+  "NCT05875532": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 0,
+   "om_title": "Incidence Probability of Progression to Pulmonary Fibrosing-Interstitial Lung Disease (PF-ILDs)",
+   "param": "NUMBER",
+   "unit": "Cumulative incidence probability",
+   "event_count_row_in_outcome": false
+  },
+  "NCT05876351": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 7,
+   "om_title": "Proportion of Participants On or Off Dialysis at Each Timepoint",
+   "param": "NUMBER",
+   "unit": "proportion of participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT05896748": {
+   "n_arms": 1,
+   "matched": true,
+   "n_matching_outcomes": 3,
+   "om_index": 12,
+   "om_title": "Change From Baseline in Chemistry Parameters Following Administration of SC Injection: Glucose, Potassium, Sodium, Blood Urea Nitrogen, Carbon Dioxide, Chloride, Phosphate",
+   "param": "MEAN",
+   "unit": "Millimoles per liter (mmol/L)",
+   "event_count_row_in_outcome": false
+  },
+  "NCT05941442": {
+   "n_arms": 2,
+   "matched": false,
+   "n_matching_outcomes": 0
+  },
+  "NCT05999435": {
+   "n_arms": 3,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Proportion of Participants With Marked Improvement in PGI-C",
+   "param": "COUNT_OF_PARTICIPANTS",
+   "unit": "Participants",
+   "event_count_row_in_outcome": false
+  },
+  "NCT06193967": {
+   "n_arms": 4,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 3,
+   "om_title": "Proportion of Items Tracked on Day of Intake, Weekly",
+   "param": "MEAN",
+   "unit": "proportion of items tracked",
+   "event_count_row_in_outcome": false
+  },
+  "NCT06597084": {
+   "n_arms": 2,
+   "matched": true,
+   "n_matching_outcomes": 1,
+   "om_index": 4,
+   "om_title": "Probability of Failure at 6, 12, and 18 Months After Randomization",
+   "param": "NUMBER",
+   "unit": "Percentage of failure",
+   "event_count_row_in_outcome": false,
+   "n_hr_analyses": 0
+  }
+ }
+}

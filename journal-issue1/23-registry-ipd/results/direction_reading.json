@@ -1,0 +1,6 @@
+{
+ "read_by": "AI system, 16 December 2026; analysis texts of the hazard ratios in results/live_link.json for the 33 scored records; not checked by a human",
+ "records_read": 33,
+ "state_a_direction": ["NCT00185211", "NCT00636168", "NCT01151137", "NCT01942135", "NCT02272803", "NCT02511106", "NCT02586025", "NCT02896855"],
+ "contradict_reference_arm_rule": []
+}

@@ -1,0 +1,41 @@
+{
+ "two_arm_matched": 200,
+ "with_count": 1,
+ "count_unresolved": 0,
+ "count_from_other_measure": 1,
+ "with_hr": 47,
+ "hr_from_other_measure": 24,
+ "hr_resolved": 33,
+ "hr_resolved_with_count": 1,
+ "hr_resolved_same_time_frame": 20,
+ "harvest_count_differs": 1,
+ "harvest_count_stored_and_linked": 1,
+ "v2_with_count": 3,
+ "v2_count_unresolved": 0,
+ "v2_from_events_table": 2,
+ "v2_hr_resolved_with_count": 2,
+ "v2_records": [
+  "NCT01942135",
+  "NCT02120417",
+  "NCT05085002"
+ ],
+ "v2_scored_records": [
+  "NCT01942135",
+  "NCT02120417"
+ ],
+ "v2_harvest_stored_and_linked": 2,
+ "v2_harvest_differs": 2,
+ "scored_endpoint_classes": {
+  "other": 7,
+  "OS": 12,
+  "DFS": 4,
+  "IDFS": 2,
+  "PFS": 8
+ },
+ "scored_other_endpoints": 7,
+ "time_all_match": 32,
+ "time_any_differ": 1,
+ "time_some_unlabelled_none_differ": 0,
+ "scored_rising": 0,
+ "scored_rows_in_order": 33
+}

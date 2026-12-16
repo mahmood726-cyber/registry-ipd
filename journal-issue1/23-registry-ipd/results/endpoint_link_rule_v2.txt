@@ -1,0 +1,13 @@
+Endpoint linking rule, version 2. 16 December 2026. POST HOC, and written AFTER the results of version 1 were known
+and after a review had named two records (NCT02120417, NCT05085002) with counts that version 1 missed.
+Version 1 (endpoint_link_rule.txt) is unchanged; results are reported under both.
+
+One change, to rule item 4 only. In addition to the version 1 single-total layout, a count-type measure of the same
+endpoint (items 1 to 3) may give the event count as an events-and-censored table:
+ - exactly two rows in the whole measure, one labelled as censored and the other as events, deaths, observed
+   events, progression, relapse or recurrence (not itself mentioning censoring);
+ - unit participants, patients, subjects, deaths or events, not a percentage; no adverse-event measures;
+ - for each of the two linked groups, both values whole numbers and events + censored = the denominator;
+ - any title (the endpoint match of items 1 to 3 already applies); event count > 0.
+Time-frame preference and "unresolved if the preferred tier disagrees" are as in version 1.
+Hazard-ratio linking, the reference-arm rule and scoring are unchanged. All 200 two-arm records are searched.

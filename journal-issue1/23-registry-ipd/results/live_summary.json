@@ -1,0 +1,246 @@
+{
+ "n": 33,
+ "n_with_95ci": 31,
+ "harvested_count_ignored": 21,
+ "recon": {
+  "n_fold": 33,
+  "median_fold": 1.08,
+  "median_fold_ci95": [
+   1.023,
+   1.116
+  ],
+  "within20": 27,
+  "in_CI": 27,
+  "n_CI": 31,
+  "wilson95": [
+   0.711,
+   0.949
+  ]
+ },
+ "cumhaz": {
+  "n_fold": 33,
+  "median_fold": 1.079,
+  "median_fold_ci95": [
+   1.042,
+   1.126
+  ],
+  "within20": 26,
+  "in_CI": 27,
+  "n_CI": 31,
+  "wilson95": [
+   0.711,
+   0.949
+  ]
+ },
+ "null": {
+  "n_fold": 33,
+  "median_fold": 1.309,
+  "median_fold_ci95": [
+   1.19,
+   1.587
+  ],
+  "within20": 11,
+  "in_CI": 17,
+  "n_CI": 31,
+  "wilson95": [
+   0.378,
+   0.708
+  ]
+ },
+ "paired_vs_cumhaz": {
+  "n": 31,
+  "recon_only": 1,
+  "other_only": 1,
+  "difference": 0.0,
+  "ci95": [
+   -0.097,
+   0.097
+  ],
+  "n_fold": 33,
+  "recon_closer": 20,
+  "other_closer": 13
+ },
+ "paired_vs_null": {
+  "n": 31,
+  "recon_only": 10,
+  "other_only": 0,
+  "difference": 0.323,
+  "ci95": [
+   0.161,
+   0.484
+  ],
+  "n_fold": 33,
+  "recon_closer": 31,
+  "other_closer": 2
+ },
+ "median_registry_ci_width_fold": 1.95,
+ "opposite_side_of_1": 1,
+ "subsets": {
+  "same_measure": {
+   "n": 15,
+   "n_with_95ci": 14,
+   "opposite_side_of_1": 1,
+   "recon": {
+    "n_fold": 15,
+    "median_fold": 1.116,
+    "within20": 11,
+    "in_CI": 12,
+    "n_CI": 14
+   },
+   "cumhaz": {
+    "n_fold": 15,
+    "median_fold": 1.126,
+    "within20": 10,
+    "in_CI": 11,
+    "n_CI": 14
+   },
+   "null": {
+    "n_fold": 15,
+    "median_fold": 1.724,
+    "within20": 4,
+    "in_CI": 8,
+    "n_CI": 14
+   }
+  },
+  "other_measure": {
+   "n": 18,
+   "n_with_95ci": 17,
+   "opposite_side_of_1": 0,
+   "recon": {
+    "n_fold": 18,
+    "median_fold": 1.031,
+    "within20": 16,
+    "in_CI": 15,
+    "n_CI": 17
+   },
+   "cumhaz": {
+    "n_fold": 18,
+    "median_fold": 1.062,
+    "within20": 16,
+    "in_CI": 16,
+    "n_CI": 17
+   },
+   "null": {
+    "n_fold": 18,
+    "median_fold": 1.232,
+    "within20": 7,
+    "in_CI": 9,
+    "n_CI": 17
+   }
+  },
+  "same_time_frame": {
+   "n": 20,
+   "n_with_95ci": 19,
+   "opposite_side_of_1": 1,
+   "recon": {
+    "n_fold": 20,
+    "median_fold": 1.114,
+    "within20": 15,
+    "in_CI": 16,
+    "n_CI": 19
+   },
+   "cumhaz": {
+    "n_fold": 20,
+    "median_fold": 1.122,
+    "within20": 13,
+    "in_CI": 15,
+    "n_CI": 19
+   },
+   "null": {
+    "n_fold": 20,
+    "median_fold": 1.46,
+    "within20": 7,
+    "in_CI": 11,
+    "n_CI": 19
+   }
+  },
+  "time_labels_agree": {
+   "n": 32,
+   "n_with_95ci": 30,
+   "opposite_side_of_1": 1,
+   "recon": {
+    "n_fold": 32,
+    "median_fold": 1.082,
+    "within20": 26,
+    "in_CI": 26,
+    "n_CI": 30
+   },
+   "cumhaz": {
+    "n_fold": 32,
+    "median_fold": 1.089,
+    "within20": 25,
+    "in_CI": 26,
+    "n_CI": 30
+   },
+   "null": {
+    "n_fold": 32,
+    "median_fold": 1.321,
+    "within20": 10,
+    "in_CI": 16,
+    "n_CI": 30
+   }
+  }
+ },
+ "with_posted_counts": [
+  {
+   "nct": "NCT01942135",
+   "posted_counts": {
+    "OG000": 201,
+    "OG001": 109
+   },
+   "registry_HR": 0.814,
+   "registry_CI95": [
+    0.644,
+    1.029
+   ],
+   "recon_HR": 0.8175,
+   "counted_HR": 0.7914,
+   "in_CI_recon": true,
+   "in_CI_counted": true,
+   "fold_recon": 1.0042,
+   "fold_counted": 1.0286
+  }
+ ],
+ "with_posted_counts_v2": [
+  {
+   "nct": "NCT01942135",
+   "posted_counts": {
+    "OG000": 201,
+    "OG001": 109
+   },
+   "registry_HR": 0.814,
+   "registry_CI95": [
+    0.644,
+    1.029
+   ],
+   "recon_HR": 0.8175,
+   "counted_HR": 0.7914,
+   "in_CI_recon": true,
+   "in_CI_counted": true,
+   "fold_recon": 1.0042,
+   "fold_counted": 1.0286
+  },
+  {
+   "nct": "NCT02120417",
+   "posted_counts": {
+    "OG000": 39,
+    "OG001": 38
+   },
+   "registry_HR": 0.932,
+   "registry_CI95": null,
+   "recon_HR": 0.9236,
+   "counted_HR": 0.894,
+   "in_CI_recon": null,
+   "in_CI_counted": null,
+   "fold_recon": 1.0091,
+   "fold_counted": 1.0425
+  }
+ ],
+ "opposite_rows": [
+  {
+   "nct": "NCT00303459",
+   "registry_HR": 0.963,
+   "recon_HR": 1.075
+  }
+ ]
+}

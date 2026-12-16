@@ -240,6 +240,21 @@
   "journal_match": true
  },
  {
+  "key": "Parmar1998",
+  "doi": "10.1002/(SICI)1097-0258(19981230)17:24<2815::AID-SIM110>3.0.CO;2-8",
+  "resolved": true,
+  "first_author": "Parmar",
+  "year": 1998,
+  "container": "Statistics in Medicine",
+  "volume": "17",
+  "issue": "24",
+  "page": "2815-2834",
+  "title": "Extracting summary statistics to perform meta-analyses of the published literature for survival endpoints",
+  "author_match": true,
+  "year_match": true,
+  "journal_match": true
+ },
+ {
   "key": "arXiv:2511.01785",
   "resolved": true,
   "title": "RESOLVE-IPD: High-Fidelity Individual Patient Data Reconstruction and Uncertainty-Aware Subgroup Meta-Analysis",

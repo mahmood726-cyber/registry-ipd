@@ -20,6 +20,7 @@ REFS=[ # (key, doi, expected first author, year, journal fragment)
  ('Yao2016','10.1016/S0140-6736(15)00817-X','Yao',2016,'Lancet'),
  ('Morris2019','10.1002/sim.8086','Morris',2019,'Statistics in Medicine'),
  ('Zarin2011','10.1056/NEJMsa1012065','Zarin',2011,'New England'),
+ ('Parmar1998','10.1002/(SICI)1097-0258(19981230)17:24<2815::AID-SIM110>3.0.CO;2-8','Parmar',1998,'Statistics in Medicine'),
 ]
 UA={'User-Agent':'reference-checker/1.0'}
 out=[]

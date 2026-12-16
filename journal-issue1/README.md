@@ -5,13 +5,13 @@ Nothing here is peer reviewed or accepted. All drafting and review so far was by
 "[OWNER TO CONFIRM]" marks facts only the owner can supply. Cochrane study-level data are never included.
 
 ## 23-registry-ipd
-- **Status:** REVIEWED (AI), not gate-passed
-- **Done:** Method, software and simulated validation only. Found a scoring defect (arm compared with itself) in this repo.
-- **Open:** No validation against real patient-level data. Fix the source scoring. Triage advice: merge into a software note.
+- **Status:** REVISED 16 Dec; AI review: minor revision, two blocking sentences then fixed
+- **Done:** Method, software and simulated validation. Not usable for meta-analysis. Known-data test now uses one time grid for both arms. Number check 136/136.
+- **Open:** No validation against patient-level data with a registry record; human check of endpoint links and direction; the accuracy figures for registry records in the software repository need regenerating; owner facts.
 
 ## All Issue 1 papers, in their project repos
 
-State on 12 December 2026. "AI review" means AI agents, not peer review. Target: 25 papers; do not start a study listed here again.
+State on 16 December 2026. "AI review" means AI agents, not peer review. Target: 40 papers at PMC flagship quality (a target, not yet reached); do not start a study listed here again.
 
 | Paper | Repository | Status |
 |---|---|---|
@@ -27,10 +27,12 @@ State on 12 December 2026. "AI review" means AI agents, not peer review. Target:
 | 12-dossiergap | [dossiergap](https://github.com/mahmood726-cyber/dossiergap/tree/main/journal-issue1) | REJECTED at review; not in Issue 1 |
 | 15-hksj-floor | [hksj-q-floor-atlas](https://github.com/mahmood726-cyber/hksj-q-floor-atlas/tree/master/journal-issue1) | REVISED 12 Dec; AI review: minor revision in all three roles, no blocking items |
 | 21-loader-fault | [metaaudit](https://github.com/mahmood726-cyber/metaaudit/tree/master/journal-issue1) | REVISED 12 Dec; AI review: minor revision in all three roles, no blocking items |
+| 31-rr-vs-rd | [metaaudit](https://github.com/mahmood726-cyber/metaaudit/tree/master/journal-issue1) | REVISED 16 Dec; AI review: minor / minor / accept |
+| 33-single-trial-dependence | [metaaudit](https://github.com/mahmood726-cyber/metaaudit/tree/master/journal-issue1) | REVISED 16 Dec; AI review: minor revision; text held by the owner |
 | 22-spec-collapse | [spec-collapse-atlas](https://github.com/mahmood726-cyber/spec-collapse-atlas/tree/main/journal-issue1) | REVISED 12 Dec; AI review: minor revision, no blocking items |
-| 23-registry-ipd | [registry-ipd](https://github.com/mahmood726-cyber/registry-ipd/tree/master/journal-issue1) | REVIEWED (AI), not gate-passed |
+| 23-registry-ipd | [registry-ipd](https://github.com/mahmood726-cyber/registry-ipd/tree/master/journal-issue1) | REVISED 16 Dec; AI review: minor revision, two blocking sentences then fixed |
 | 24-prediction-gap | [conformal-ma](https://github.com/mahmood726-cyber/conformal-ma/tree/master/journal-issue1) | REVISED 12 Dec; AI review: minor revision, integrity accept |
 | 25-topo-transport | [topo-transport-ma](https://github.com/mahmood726-cyber/topo-transport-ma/tree/master/journal-issue1) | DRAFT; claim does not survive; reserve only |
-| 26-ai-app-audit | [rapidmeta-finerenone](https://github.com/mahmood726-cyber/rapidmeta-finerenone/tree/main/journal-issue1) | REVIEWED (AI), not gate-passed |
+| 26-ai-app-audit | [rapidmeta-finerenone](https://github.com/mahmood726-cyber/rapidmeta-finerenone/tree/main/journal-issue1) | REVISED 16 Dec; AI review: minor revision, no blocking items |
 | 32-subgroup-interactions | [synthesis-subgroup-protocol](https://github.com/mahmood726-cyber/synthesis-subgroup-protocol/tree/main/journal-issue1) | PRE-REGISTERED (tag v1.0); analysis run, results held by the owner |
 

@@ -1,0 +1,12 @@
+{
+ "records": 595,
+ "records_shared_grid": 558,
+ "two_arm": 260,
+ "two_arm_shared_grid": 243,
+ "scored": 33,
+ "scored_shared_grid": 31,
+ "arm_follow_up_vs_last_time": {
+  "equals_last_time": 1307,
+  "missing": 25
+ }
+}

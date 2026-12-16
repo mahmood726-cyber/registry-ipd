@@ -7,6 +7,6 @@
 | 3 | "ClinicalTrials.gov" "Kaplan-Meier" posted results hazard ratio survival data reconstruction registry | 0 | |
 | 4 | pseudo-individual patient data[Title] ClinicalTrials.gov | 0 | |
 | 5 | AACT ClinicalTrials.gov time-to-event results survival analysis registry-reported hazard ratio | 0 | |
-| 6 | reporting discrepancies ClinicalTrials.gov results database publications | 70 | Used only to find refs 12 and 13 (checked by CrossRef). |
+| 6 | reporting discrepancies ClinicalTrials.gov results database publications | 70 | Used only to find refs 13 and 14 (checked by CrossRef). |
 
-Limits: PubMed only; no Embase, Scopus, arXiv or repository search by this agent; PubMed's automatic term mapping turned "reconstruct" into the MeSH heading for plastic surgery in queries 1 to 3, so these searches are weak evidence of absence. Titman 2026 (ref 14), RESOLVE-IPD and KM-GPT (refs 7, 8) were known from the author's earlier note and verified by CrossRef/arXiv.
+Limits: PubMed only; no Embase, Scopus, arXiv or repository search by this agent; PubMed's automatic term mapping turned "reconstruct" into the MeSH heading for plastic surgery in queries 1 to 3, so these searches are weak evidence of absence. Titman 2026 (ref 15), RESOLVE-IPD and KM-GPT (refs 7, 8) were known from the author's earlier note and verified by CrossRef/arXiv.

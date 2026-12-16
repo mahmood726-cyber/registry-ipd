@@ -2,7 +2,7 @@
 /* Does passing the TRUE hr in the trial object (as the repository gold-standard script does) change the reconstruction?
    Compares curve-only and informed reconstructed HR with hr = true value versus hr = null, K = 8. Writes ../results/hr_leak_check.json */
 const fs = require('fs'); const path = require('path');
-const REPO = process.env.REGISTRY_IPD_DIR || 'C:/Projects/registry-ipd';
+const REPO = process.env.REGISTRY_IPD_DIR || path.resolve(__dirname, '../../../../registry-ipd');
 const RIPD = require(path.join(REPO, 'src', 'engine.js')); const _ = RIPD._;
 const { CONFIGS, loadArms, coxHR } = require(path.join(REPO, 'validate', 'goldstandard.js'));
 const out = []; let maxd = 0, nd = 0;

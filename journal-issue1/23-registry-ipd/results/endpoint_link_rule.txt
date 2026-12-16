@@ -1,0 +1,37 @@
+Endpoint linking rule for registry event counts and hazard ratios. Version 1, 16 December 2026. POST HOC.
+
+What was known when this was written: an AI review panel had named two records (NCT01942135, NCT00636168) whose
+counts and hazard ratios sit in sibling outcome measures, and errors had already been computed under the earlier
+same-measure rule. The rule was written before any count or hazard ratio linked under it was compared with a
+reconstruction. It was not changed after the errors were seen.
+
+Scope: two-arm records whose stored curve was reproduced by a live outcome measure (the "curve measure").
+
+1. Endpoint of a measure, from its title (lower case). First class that matches:
+   IDFS  invasive disease-free / IDFS
+   DFS   disease-free, recurrence-free, relapse-free, DFS, RFS, "recurrence or death", "relapse or death"
+   PFS   progression-free, PFS, "progression or death"
+   EFS   event-free survival, EFS
+   OS    overall survival, OS, "participants/patients who died", "number of deaths", survival rate/probability,
+         or a title beginning "survival"; not if the title also names progression, recurrence, relapse,
+         disease-free, event-free, graft, deterioration, transplant, censoring, failure, safety, adverse,
+         "due to", "on-treatment" or non-relapse.
+   Otherwise the title core: parentheses and the words for estimate, proportion, percentage, probability, number,
+   rate, participants, time and "at <time points>" removed. Cores must be identical and non-empty.
+   Two titles are not the same endpoint if one names investigator assessment and the other independent, central,
+   blinded or committee review, or if they name different "part", "phase" or "period" numbers.
+2. Arms: each of the two curve groups must have a group with the identical title (ignoring case and punctuation)
+   in the other measure.
+3. Population: the other measure's participant denominators must equal the curve measure's, arm by arm.
+4. Event count: a count-type measure (unit participants, patients, subjects, deaths or events; not a percentage)
+   with a single row, whose title is a count of deaths, events, recurrences or progressions, with
+   0 < count <= denominator. The curve measure itself is eligible. Choose measures with a time frame identical to
+   the curve measure's first; if the chosen tier holds different values, the count is unresolved.
+   Adverse-event measures are never used.
+5. Hazard ratio: an analysis typed as a hazard ratio with a numeric value, comparing exactly the two groups, in any
+   measure meeting 1 to 3. Order: the curve measure, then measures with an identical time frame, then the rest;
+   within a tier PRIMARY first, then registry order, first analysis.
+6. Time frames that differ are accepted but flagged; results are also given for identical time frames only.
+7. Reference arm: the earlier title / registered-arm-type rule, unchanged, applied to the curve measure's groups.
+8. Scoring: curve-only for every record with a linked hazard ratio and a resolved reference arm; additionally
+   with the linked counts where both arms have one.

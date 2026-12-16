@@ -7,15 +7,18 @@
  *   K5r2      K=5 and S rounded to 2 decimals (coarse posting)
  *   ev0.9/1.1 the posted total-event count is 10% too low / too high (informed method only)
  *
- * Reads (read-only): a checkout of registry-ipd at commit 19d0426 (env REGISTRY_IPD_DIR; default C:/Projects/registry-ipd)
+ * Posted time points: see grid.js (both arms share one grid in the main analysis; env GRID selects the sensitivity runs).
+ *
+ * Reads (read-only): a checkout of registry-ipd at commit f91657d (env REGISTRY_IPD_DIR; default a sibling registry-ipd folder)
  * Writes: ../results/gold_variants.json
  * Usage:  node 01_gold_variants.js
  */
 const fs = require('fs');
 const path = require('path');
-const REPO = process.env.REGISTRY_IPD_DIR || 'C:/Projects/registry-ipd';
-const RIPD = require(path.join(REPO, 'src', 'engine.js'));
+const REPO = process.env.REGISTRY_IPD_DIR || path.resolve(__dirname, '../../../../registry-ipd');
+const RIPD = require('./engine_snapshot_f91657d.js');
 const _ = RIPD._;
+const GRID = require('./grid.js');
 const { CONFIGS, loadArms, coxHR } = require(path.join(REPO, 'validate', 'goldstandard.js'));
 
 const VARIANTS = [
@@ -30,8 +33,8 @@ const VARIANTS = [
   { id: 'ev1.1', K: 8, dec: 4, evmult: 1.1 },
 ];
 
-function coarse(km, ipd, K, dec, evmult) {
-  const tmax = 0.95 * Math.max(...ipd.map(r => r.time));
+function coarse(km, ipd, other, K, dec, evmult) {
+  const tmax = GRID.horizon(ipd, other);
   const pts = [{ t: 0, S: 1 }];
   for (let i = 1; i <= K; i++) { const t = tmax * i / K; pts.push({ t: +t.toFixed(2), S: +_.evalKM(km, t).toFixed(dec) }); }
   const ev = ipd.filter(r => r.status === 1).length;
@@ -39,7 +42,7 @@ function coarse(km, ipd, K, dec, evmult) {
 }
 
 function recon(expT, ctlT, kmE, kmC, trueHR, v, useEvents) {
-  const aE = coarse(kmE, expT, v.K, v.dec, v.evmult), aC = coarse(kmC, ctlT, v.K, v.dec, v.evmult);
+  const aE = coarse(kmE, expT, ctlT, v.K, v.dec, v.evmult), aC = coarse(kmC, ctlT, expT, v.K, v.dec, v.evmult);
   const t = { nct_id: 'G', time_unit: 'days', arms: [
     Object.assign({ arm_id: 'exp', label: 'Experimental', role: 'experimental' }, aE),
     Object.assign({ arm_id: 'ctl', label: 'Comparator', role: 'comparator' }, aC)],
@@ -72,6 +75,6 @@ for (const cfg of CONFIGS) {
   }
   rows.push(base);
 }
-fs.writeFileSync(path.join(__dirname, '..', 'results', 'gold_variants.json'),
-  JSON.stringify({ engine_commit: '19d0426', variants: VARIANTS, rows }, null, 1));
-console.log('wrote gold_variants.json', rows.length, 'datasets');
+fs.writeFileSync(path.join(__dirname, '..', 'results', 'gold_variants' + GRID.suffix + '.json'),
+  JSON.stringify({ engine_commit: 'f91657d', grid: GRID.MODE, variants: VARIANTS, rows }, null, 1));
+console.log('wrote', GRID.MODE, rows.length, 'datasets');

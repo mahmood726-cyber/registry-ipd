@@ -1,0 +1,2891 @@
+{
+ "NCT00032591": {
+  "om_index": 0,
+  "endpoint": "core:first event",
+  "curve_title": "Time to First Event (Death, Stroke, Major Bleed)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 0,
+   "title": "Time to First Event (Death, Stroke, Major Bleed)",
+   "time_frame": "Time to event",
+   "same_time_frame": true,
+   "hr": 0.88,
+   "ci": null,
+   "analysis_text": "The null hypothesis was the hazard ratio was equal to 1. | Hazard Ratio (HR) | A target of 363 patients with primary events required to discern a 32% relative drop in annual primary event rates with 90% power (from 5.5% for HQACM to 3.75% for PST) was based on a sample size of 3200 patients with 1 year of enrollment and a minimum of 2 years follow-up. Due to slower than planned enrollment, we randomized 2922 patients over 2.75 years, with a mean follow-up of 3 years."
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Patient Self-Testing (PST)",
+   "High Quality Anticoagulation Management (HQACM)"
+  ],
+  "reference_arm_id": null,
+  "rule": "unresolved"
+ },
+ "NCT00058552": {
+  "om_index": 6,
+  "endpoint": "core:free disease progression",
+  "curve_title": "Kaplan Meier Estimate of Percentage of Participants Who Were Free of Disease Progression at 3, 6, and 12 Months",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00075803": {
+  "om_index": 3,
+  "endpoint": "OS",
+  "curve_title": "Overall Survival",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00075829": {
+  "om_index": 1,
+  "endpoint": "OS",
+  "curve_title": "Overall Survival (OS) for Standard Risk",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00088166": {
+  "om_index": 2,
+  "endpoint": "core:in each treatment group are responders",
+  "curve_title": "The Proportion of Patients in Each Treatment Group Who Are Responders at Week 2 and Who Continue to be Responders at Weeks 5 and 8",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00124748": {
+  "om_index": 12,
+  "endpoint": "core:duration first major molecular response until confirmed loss",
+  "curve_title": "Kaplan-Meier Estimates of Duration of First Major Molecular Response Until Confirmed Loss",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00135356": {
+  "om_index": 16,
+  "endpoint": "core:cumulative without virologic rebound at timepoints up week 96 in treated hiv rna 400 c ml at baseline",
+  "curve_title": "Kaplan-Meier Cumulative Proportion of Participants Without Virologic Rebound (HIV RNA \u2265400 c/mL) at Timepoints up to Week 96 in Treated Participants With HIV RNA <400 c/mL at Baseline",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 16,
+   "title": "Kaplan-Meier Cumulative Proportion of Participants Without Virologic Rebound (HIV RNA \u2265400 c/mL) at Timepoints up to Week 96 in Treated Participants With HIV RNA <400 c/mL at Baseline",
+   "time_frame": "Weeks 8-12, Weeks 20-24, Weeks 32-36, Weeks 44-48, Weeks 56-60, Weeks 68-72, Weeks 80-84, Weeks 92-96",
+   "same_time_frame": true,
+   "hr": 1.06,
+   "ci": [
+    0.3,
+    3.72
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "ATV/RTV Switch Arm",
+   "PI/RTV Control Arm"
+  ],
+  "reference_arm_id": null,
+  "rule": "unresolved"
+ },
+ "NCT00143403": {
+  "om_index": 1,
+  "endpoint": "OS",
+  "curve_title": "Overall Survival Rates",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00172042": {
+  "om_index": 2,
+  "endpoint": "core:occurrence bone metastases",
+  "curve_title": "Kaplan-Meier Estimate of the Time to Occurrence of Bone Metastases",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00185211": {
+  "om_index": 1,
+  "endpoint": "core:confirmed expanded disability status scale progression represented by cumulative confirmed edss progression at selected points in",
+  "curve_title": "Time to Confirmed Expanded Disability Status Scale (EDSS) Progression Represented by Kaplan-Meier Estimates of the Cumulative Percentage of Participants With Confirmed EDSS Progression at Selected Points in Time",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 1,
+   "title": "Time to Confirmed Expanded Disability Status Scale (EDSS) Progression Represented by Kaplan-Meier Estimates of the Cumulative Percentage of Participants With Confirmed EDSS Progression at Selected Points in Time",
+   "time_frame": "up to 60 months after start of treatment",
+   "same_time_frame": true,
+   "hr": 0.764,
+   "ci": null,
+   "analysis_text": "Time to confirmed EDSS progression was modelled by a Cox proportional hazards regression model with the following covariates: treatment group and volume of T2 lesions on screening MRI. The null hypothesis was: Initial IFNB-1b and initial placebo do not differ with regard to the hazard for confirmed EDSS progression, i.e. hazard ratio = 1. | Hazard Ratio (HR) | The variable used as additional covariate adjustment was volume of T2 lesions on screening MRI. | The direction of comparison is initial IFNB-1b (numerator) versus initial placebo (denominator), i.e. the Hazard Ratio represents the relative risk of initial IFNB-1b treatment compared to initial placebo treatment."
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Initial IFNB-1b (Interferon Beta-1b)",
+   "Initial Placebo"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 6,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT00207142": {
+  "om_index": 2,
+  "endpoint": "core:cumulative for treatment failure at different points through week 48 maintenance phase",
+  "curve_title": "Kaplan-Meier Cumulative Proportion for Treatment Failure (HIV-1 RNA \u226550 c/mL) at Different Time Points Through Week 48 of the Maintenance Phase",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00223080": {
+  "om_index": 0,
+  "endpoint": "core:hiv 1 infection in intent treat population",
+  "curve_title": "Kaplan-Meier Estimate of HIV-1 Infection Rate in Intent to Treat Population",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00244855": {
+  "om_index": 1,
+  "endpoint": "OS",
+  "curve_title": "Survival",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00261443": {
+  "om_index": 2,
+  "endpoint": "core:not experiencing relapse manic episode through phase 3",
+  "curve_title": "Proportion of Participants Not Experiencing Relapse of Manic Episode Through Phase 3",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 2,
+   "title": "Proportion of Participants Not Experiencing Relapse of Manic Episode Through Phase 3",
+   "time_frame": "Weeks 0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52 of phase 3",
+   "same_time_frame": true,
+   "hr": 0.348,
+   "ci": [
+    0.146,
+    0.829
+   ],
+   "analysis_text": "Hazard Ratio (HR) | Cox proportional hazards model, with type of mood stabilizer and type of index mood episode as stratification factors, and treatment group as covariate."
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Placebo",
+   "Aripiprazole"
+  ],
+  "reference_arm_id": "OG000",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 26,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT00277212": {
+  "om_index": 0,
+  "endpoint": "core:not experiencing relapse through week 52 in double blind relapse assessment phase",
+  "curve_title": "Proportion of Participants Not Experiencing Relapse Through Week 52 in the Double-Blind Relapse Assessment Phase (Phase 2)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00303459": {
+  "om_index": 1,
+  "endpoint": "core:first confirmed death hospitalization for worsening or complication pah or initiation intravenous prostanoids atrial septostomy or lung transplantation",
+  "curve_title": "Time to First Confirmed Death, Hospitalization for Worsening or Complication of PAH or Initiation of Intravenous Prostanoids, Atrial Septostomy, or Lung Transplantation",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 1,
+   "title": "Time to First Confirmed Death, Hospitalization for Worsening or Complication of PAH or Initiation of Intravenous Prostanoids, Atrial Septostomy, or Lung Transplantation",
+   "time_frame": "Baseline to end of study, approximately 86 months",
+   "same_time_frame": true,
+   "hr": 0.963,
+   "ci": [
+    0.673,
+    1.38
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Bosentan",
+   "Placebo"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 42,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT00324155": {
+  "om_index": 0,
+  "endpoint": "OS",
+  "curve_title": "Survival Rate at 1 Year, 18 Months, 2 Years, and 3 Years",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 9,
+   "title": "Overall Survival (OS)",
+   "time_frame": "Date of randomization to 37 months through 5-year follow-up and up to approximately 76 months",
+   "same_time_frame": false,
+   "hr": 0.716,
+   "ci": [
+    0.588,
+    0.872
+   ],
+   "analysis_text": "Analysis stratified for metastasis stage (M0 vs M1a vs M1b vs M1c) and Eastern Cooperative Oncology Group performance status (0 vs 1) recorded at randomization. | Hazard Ratio (HR) | Hazard ratio via stratified Cox proportional hazards model."
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Ipilimumab and Dacarbazine",
+   "Placebo and Dacarbazine"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 8,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT00324259": {
+  "om_index": 1,
+  "endpoint": "PFS",
+  "curve_title": "Progression-free Survival (PFS)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00333840": {
+  "om_index": 0,
+  "endpoint": "OS",
+  "curve_title": "Kaplan-Meier Estimates of Overall Survival (All Randomized Participants)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00350272": {
+  "om_index": 0,
+  "endpoint": "core:virologic response for 10 mg day elvucitabine in hiv 1 infected by 12 weeks compared lamivudine 300 mg day",
+  "curve_title": "The Proportion Of Participants With Virologic Response For 10 mg/Day Elvucitabine In HIV-1-Infected Participants By 12 Weeks Compared With The Proportion Of Participants With Lamivudine 300 mg/Day",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00371254": {
+  "om_index": 3,
+  "endpoint": "PFS",
+  "curve_title": "Proportion of Participants With Progression-Free Survival (PFS) at Weeks 9, 17, and 25",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00372229": {
+  "om_index": 31,
+  "endpoint": "core:graft survival",
+  "curve_title": "Percentage of Participants With Graft Survival at Month 24 and Every 12 Months up to Month 84",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00377637": {
+  "om_index": 1,
+  "endpoint": "core:maintenance phase treatment failure free by interval",
+  "curve_title": "Maintenance Phase: Kaplan-Meier Estimates of Percentage of Participants Treatment Failure Free, by Time Interval",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00389207": {
+  "om_index": 2,
+  "endpoint": "core:vl 50 copies ml",
+  "curve_title": "Proportion of Patients With VL < 50 Copies/ml",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00397540": {
+  "om_index": 0,
+  "endpoint": "DFS",
+  "curve_title": "1,3,5 Year-Disease Free Survival (or Recurrence Free Survival)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00409188": {
+  "om_index": 3,
+  "endpoint": "OS",
+  "curve_title": "One-, Two- and Three-year Survival Rate",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 0,
+   "title": "Overall Survival",
+   "time_frame": "Up to 66 months",
+   "same_time_frame": false,
+   "hr": 0.893,
+   "ci": [
+    0.763,
+    1.044
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Tecemotide (L-BLP25) + Cyclophosphamide",
+   "Saline + Placebo"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 6,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT00412061": {
+  "om_index": 3,
+  "endpoint": "OS",
+  "curve_title": "Overall Survival Using Kaplan-Meier Methodology",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00422084": {
+  "om_index": 6,
+  "endpoint": "core:parasite clearance",
+  "curve_title": "Proportion of Patients With Parasite Clearance at Day 1, 2 and 3",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00427934": {
+  "om_index": 21,
+  "endpoint": "core:survival analysis withdrawal did not withdraw from study due lack efficacy",
+  "curve_title": "Survival Analysis of Time to Withdrawal: Proportion of Subjects Who Did Not Withdraw From the Study Due to Lack of Efficacy.",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00435409": {
+  "om_index": 4,
+  "endpoint": "core:percent chance participant survival",
+  "curve_title": "Percent Chance of Participant Survival",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00482703": {
+  "om_index": 15,
+  "endpoint": "PFS",
+  "curve_title": "Number of Participants With Progression-Free Survival (PFS) at Months 0 - 24 (PFS Life Table)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00541385": {
+  "om_index": 6,
+  "endpoint": "core:fever cleared on days 1 2 and 3",
+  "curve_title": "Proportion of Subjects With Fever Cleared on Days 1, 2, and 3",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00549302": {
+  "om_index": 3,
+  "endpoint": "core:no pulmonary arterial hypertension deterioration",
+  "curve_title": "Probability of No Pulmonary Arterial Hypertension (PAH) Deterioration at Weeks 16, 28, 40 and up to 52",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00552760": {
+  "om_index": 4,
+  "endpoint": "core:cumulative in each arm surviving without relapse",
+  "curve_title": "Cumulative Proportion of Participants in Each Arm Surviving Without Relapse",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00559988": {
+  "om_index": 0,
+  "endpoint": "core:composite primary endpoint without stroke systemic embolism or major bleed",
+  "curve_title": "Composite Primary Endpoint: Kaplan-Meier Estimate of Patients Without a Stroke, Systemic Embolism, or Major Bleed",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 0,
+   "title": "Composite Primary Endpoint: Kaplan-Meier Estimate of Patients Without a Stroke, Systemic Embolism, or Major Bleed",
+   "time_frame": "From date of enrollment until date of primary endpoint event, assessed up to study exit, with a mean treatment duration of 2.0 years",
+   "same_time_frame": true,
+   "hr": 1.064,
+   "ci": [
+    0.75,
+    1.51
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Home Monitoring Guided OAC",
+   "Physician-Directed OAC"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 10,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT00562965": {
+  "om_index": 2,
+  "endpoint": "OS",
+  "curve_title": "Overall Survival Probability at Months 6, 12 and 24",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 2,
+   "title": "Overall Survival Probability at Months 6, 12 and 24",
+   "time_frame": "Baseline up to Month 6, 12, 24",
+   "same_time_frame": true,
+   "hr": 0.3,
+   "ci": [
+    0.05,
+    1.81
+   ],
+   "analysis_text": "Hazard Ratio (HR) | Stratified Cox proportional hazard regression model was utilized. | In this regression model, treatment arm was the covariate and the strata (number of prior regimens, investigator's choice of therapy and geographical region) over which participants were stratified prior to randomization were the variables."
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Rituximab + Inotuzumab Ozogamicin",
+   "Control Regimens R-CVP + R-FND"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 6,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT00581555": {
+  "om_index": 3,
+  "endpoint": "DFS",
+  "curve_title": "Probability of Being Relapse Free During the 24 Weeks After Randomization",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00617305": {
+  "om_index": 10,
+  "endpoint": "OS",
+  "curve_title": "Overall Survival, Evaluated at Weeks 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, and After Week 48",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00623766": {
+  "om_index": 5,
+  "endpoint": "OS",
+  "curve_title": "Number of Participants Surviving at 6, 12, 18, 24, and 36 Months (Overall Survival [OS] Rate)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00636168": {
+  "om_index": 7,
+  "endpoint": "OS",
+  "curve_title": "Rate of Overall Survival (OS)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 6,
+   "title": "Overall Survival in the Intent to Treat (ITT) Population",
+   "time_frame": "From June 2008 to January 2016 (approximately 90 months)",
+   "same_time_frame": false,
+   "hr": 0.72,
+   "ci": [
+    0.58,
+    0.88
+   ],
+   "analysis_text": "Medians and associated 2-sided 95% confidence intervals are calculated using the method of Brookmeyer and Crowley. Analysis was stratified for stage (IIIa vs. IIIb vs. IIIc with 1-3 positive lymph-nodes vs. IIIc with \\>= 4 positive lymph-nodes) as recorded at randomization. P-value was based on stratified 2-sided log-rank test. Hazard of 10 mg/kg Ipilimumab over hazard of Placebo, with 2-sided 95.1% confidence interval are based on a stratified Cox proportional hazards model | Hazard Ratio (HR) | stratified 2-sided log-rank test"
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Ipilimumab 10mg/kg",
+   "Placebo"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 12,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT00682786": {
+  "om_index": 6,
+  "endpoint": "DFS",
+  "curve_title": "Relapse-free Survival",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00686725": {
+  "om_index": 5,
+  "endpoint": "OS",
+  "curve_title": "Relationship Between MGMT Status and Therapy Response: Overall Survival Rate for the MGMT Positive Group",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00686959": {
+  "om_index": 4,
+  "endpoint": "OS",
+  "curve_title": "Survival Rates at 1, 2, and 3 Years",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 0,
+   "title": "Overall Survival",
+   "time_frame": "Baseline to Date of Death from Any Cause (Up to 71.4 Months)",
+   "same_time_frame": true,
+   "hr": 0.98,
+   "ci": [
+    0.79,
+    1.2
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Arm A: Pemetrexed + Cisplatin and TRT",
+   "Arm B: Etoposide + Cisplatin and TRT"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 0,
+   "points_differ": 6,
+   "points_no_label": 0
+  }
+ },
+ "NCT00699816": {
+  "om_index": 3,
+  "endpoint": "DFS",
+  "curve_title": "Recurrence Free Survival(RFS) Rate",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 0,
+   "title": "Recurrence Free Survival(RFS)",
+   "time_frame": "Every 3months from the baseline for 24 months and then every 3-6 months until the data cut-off date, up to LSLV(Last Subject Last Visit)",
+   "same_time_frame": true,
+   "hr": 0.63,
+   "ci": [
+    0.43,
+    0.94
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Immunotherapy Group",
+   "Control Group"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 8,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT00736255": {
+  "om_index": 5,
+  "endpoint": "core:n back test correct across 4 load factors",
+  "curve_title": "N-back Test Proportion Correct Across 4 Load Factors",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00790036": {
+  "om_index": 1,
+  "endpoint": "OS",
+  "curve_title": "Overall Survival (OS)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 1,
+   "title": "Overall Survival (OS)",
+   "time_frame": "From date of randomization to date of death due to any cause up to around 7 years",
+   "same_time_frame": true,
+   "hr": 0.75,
+   "ci": [
+    0.52,
+    1.09
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "RAD001 (Everolimus)1",
+   "Placebo"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 10,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT00819052": {
+  "om_index": 6,
+  "endpoint": "core:without loss virologic response using lower limit quantification 50 copies ml full analysis set population",
+  "curve_title": "Kaplan-Meier Estimates of the Proportions of Patients Without Loss of Virologic Response Using Lower Limit of Quantification (LLOQ) = 50 Copies/mL, Full Analysis Set Population",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00840658": {
+  "om_index": 2,
+  "endpoint": "core:change in proportional odds higher receptive needle sharing",
+  "curve_title": "Change (Baseline to 4-, 8-, and 12-months) in the Proportional Odds of Higher Receptive Needle Sharing",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00861614": {
+  "om_index": 1,
+  "endpoint": "OS",
+  "curve_title": "Overall Survival Rate",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 0,
+   "title": "Overall Survival (OS)",
+   "time_frame": "Date of randomization to date of death",
+   "same_time_frame": true,
+   "hr": 0.83,
+   "ci": [
+    0.71,
+    0.96
+   ],
+   "analysis_text": "Hazard Ratio (HR) | Ipilimumab over placebo"
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Ipilimumab + Radiotherapy",
+   "Placebo + Radiotherapy"
+  ],
+  "reference_arm_id": null,
+  "rule": "unresolved"
+ },
+ "NCT00863655": {
+  "om_index": 5,
+  "endpoint": "core:no deterioration eastern cooperative oncology group performance status using",
+  "curve_title": "Proportion of Patients With no Deterioration of Eastern Cooperative Oncology Group Performance Status (ECOG PS) Using Kaplan-Meier",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00878709": {
+  "om_index": 2,
+  "endpoint": "OS",
+  "curve_title": "Overall Survival (OS)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 2,
+   "title": "Overall Survival (OS)",
+   "time_frame": "Randomization until death due to any cause (up to 119 Months)",
+   "same_time_frame": true,
+   "hr": 0.952,
+   "ci": [
+    0.747,
+    1.212
+   ],
+   "analysis_text": "The 2-sided P-value was based on stratified log-rank test (stratification factors: prior Trastuzumab (concurrent or sequential), nodal status (\\<=3 or \\>=4) and ER/PgR status (positive or negative). The hazard ratio and corresponding 95% CI from the stratified cox proportional hazard model were also presented. | Hazard Ratio (HR)"
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Neratinib",
+   "Placebo"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 10,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT00905840": {
+  "om_index": 1,
+  "endpoint": "OS",
+  "curve_title": "Success and Survival Rate of Both Study Implants Titanium Grade IV and Titanium Zirconium) According to Definition by Buser et al. 1990",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00909532": {
+  "om_index": 4,
+  "endpoint": "core:first pulmonary exacerbation through week 24 and week 48",
+  "curve_title": "Time-to-first Pulmonary Exacerbation Through Week 24 and Week 48",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00950859": {
+  "om_index": 3,
+  "endpoint": "core:achieved plasma hiv 1 rna 400 c ml and 50 c ml from week 48 every 12 weeks up study completion",
+  "curve_title": "Proportion of Participants Who Achieved Plasma HIV-1 RNA <400 c/mL and <50 c/mL From Week 48 Every 12 Weeks up to Study Completion",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00986440": {
+  "om_index": 2,
+  "endpoint": "OS",
+  "curve_title": "Percentage Rate of Overall Survival Following Use of CS-7017 in Colorectal Cancer Participants Who Have Achieved Disease Control Following First-Line Chemotherapy",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT00989235": {
+  "om_index": 6,
+  "endpoint": "core:disease relapse through month 12",
+  "curve_title": "Time to Disease Relapse Through Month 12 (Kaplan-Meier Cumulative Percentage of Events of Disease Relapse)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 6,
+   "title": "Time to Disease Relapse Through Month 12 (Kaplan-Meier Cumulative Percentage of Events of Disease Relapse)",
+   "time_frame": "Months 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",
+   "same_time_frame": true,
+   "hr": 0.87,
+   "ci": [
+    0.45,
+    1.69
+   ],
+   "analysis_text": "Through Month 12 | Hazard Ratio (HR) | Hazard ratio determined by a Cox proportional hazards model with treatment as the only covariate."
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Abatacept (10 mg/kg)",
+   "Abatacept (5 mg/kg)"
+  ],
+  "reference_arm_id": null,
+  "rule": "unresolved"
+ },
+ "NCT01006122": {
+  "om_index": 10,
+  "endpoint": "core:response sheehan suicidality tracking scale",
+  "curve_title": "Number of Participants With Response to Sheehan Suicidality Tracking Scale (STS)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01055496": {
+  "om_index": 5,
+  "endpoint": "core:being alive and free from pd or new anticancer therapy",
+  "curve_title": "Kaplan-Meier Estimates of the Probability of Being Alive and Free From PD or New Anticancer Therapy at 6, 12, and 24 Months in the DE Cohorts",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01059773": {
+  "om_index": 6,
+  "endpoint": "core:achieving pasi 50 response",
+  "curve_title": "Proportion of Patients Achieving PASI 50 Response",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01071356": {
+  "om_index": 0,
+  "endpoint": "core:methamphetamine days abstinence days abstinent",
+  "curve_title": "Methamphetamine Days of Abstinence : Proportion of Days Abstinent",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01108445": {
+  "om_index": 6,
+  "endpoint": "OS",
+  "curve_title": "Overall Survival Rates",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01111305": {
+  "om_index": 3,
+  "endpoint": "core:clear blood microfilariae",
+  "curve_title": "Proportion of Subjects Who Clear Blood Microfilariae",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01144364": {
+  "om_index": 2,
+  "endpoint": "DFS",
+  "curve_title": "Disease-Free Survival (DFS) From Randomization - Percentage of Participants Disease Free at 12, 24, and 36 Months",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 2,
+   "title": "Disease-Free Survival (DFS) From Randomization - Percentage of Participants Disease Free at 12, 24, and 36 Months",
+   "time_frame": "12, 24, and 36 months",
+   "same_time_frame": true,
+   "hr": 0.58,
+   "ci": [
+    0.31,
+    1.12
+   ],
+   "analysis_text": "Hazard Ratio (HR) | Adjusted for randomization stratum and the known prognostic factors."
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Rituximab Induction, Rituximab Maintenance",
+   "Rituximab Induction, Observation Maintenance"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 6,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT01151137": {
+  "om_index": 1,
+  "endpoint": "core:first co primary outcome",
+  "curve_title": "Time to First Co-primary Outcome (Cumulative Incidence Function)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 1,
+   "title": "Time to First Co-primary Outcome (Cumulative Incidence Function)",
+   "time_frame": "From randomization up to the CSED which occurred at study termination (maximum follow-up of 1 year)",
+   "same_time_frame": true,
+   "hr": 2.294,
+   "ci": [
+    1.337,
+    3.936
+   ],
+   "analysis_text": "As a consequence of the early termination of the study, the analysis was performed for information only without any adjustment. | Hazard Ratio (HR) | 2-sided Log-rank's asymptotic test | Hazard ratio (HR) of Dronedarone versus placebo for stroke, systemic arterial embolism, myocardial infarction or cardiovascular death\n\nHR and confidence interval were estimated using Cox regression model with treatment group as the only factor."
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Placebo",
+   "Dronedarone"
+  ],
+  "reference_arm_id": "OG000",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 12,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT01201798": {
+  "om_index": 4,
+  "endpoint": "core:anterior chamber cell count 0",
+  "curve_title": "Proportion of Subjects With Anterior Chamber Cell Count of 0",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01235962": {
+  "om_index": 5,
+  "endpoint": "DFS",
+  "curve_title": "DFS Rates at Yearly Time Points With Pazopanib vs. Placebo",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 3,
+   "title": "DFS With Pazopanib vs. Placebo",
+   "time_frame": "approximately 5 years",
+   "same_time_frame": false,
+   "hr": 0.802,
+   "ci": [
+    0.675,
+    0.954
+   ],
+   "analysis_text": "Adjusted Hazard Ratio"
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "ITT All - Pazopanib",
+   "ITT All - Placebo"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 8,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT01249274": {
+  "om_index": 2,
+  "endpoint": "core:positive urine samples per week",
+  "curve_title": "Proportion of Positive Urine Samples Per Week",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01286272": {
+  "om_index": 1,
+  "endpoint": "PFS",
+  "curve_title": "Progression-free Survival (PFS)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 1,
+   "title": "Progression-free Survival (PFS)",
+   "time_frame": "Up to 4 years",
+   "same_time_frame": true,
+   "hr": 0.94,
+   "ci": [
+    0.51,
+    1.74
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Arm A (Ofatumumab, Bendamustine Hydrochloride)",
+   "Arm B (Ofatumumab, Bendamustine Hydrochloride, Bortezomib)"
+  ],
+  "reference_arm_id": null,
+  "rule": "unresolved"
+ },
+ "NCT01312961": {
+  "om_index": 1,
+  "endpoint": "core:first asthma exacerbation",
+  "curve_title": "Time to First Asthma Exacerbation: Kaplan-Meier Estimates at Week 4, Week 8 and Week 12",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01332019": {
+  "om_index": 16,
+  "endpoint": "core:sustained disability progression",
+  "curve_title": "Time to Sustained Disability Progression",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01335399": {
+  "om_index": 4,
+  "endpoint": "PFS",
+  "curve_title": "Progression Free Survival (PFS) Rate at Specific Time-points",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 4,
+   "title": "Progression Free Survival (PFS) Rate at Specific Time-points",
+   "time_frame": "From randomization to the specified time-point (up to 5 years)",
+   "same_time_frame": true,
+   "hr": 0.93,
+   "ci": [
+    0.78,
+    1.12
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "n_hr_candidates": 2,
+  "group_titles": [
+   "E-Ld Cohort",
+   "Ld Cohort"
+  ],
+  "reference_arm_id": null,
+  "rule": "unresolved"
+ },
+ "NCT01345019": {
+  "om_index": 2,
+  "endpoint": "core:on study skeletal related event",
+  "curve_title": "Kaplan-Meier Estimate of Percentage of Participants With an On-study Skeletal Related Event",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01358877": {
+  "om_index": 0,
+  "endpoint": "IDFS",
+  "curve_title": "Kaplan-Meier Estimate of the Percentage of Participants Who Were IDFS Event-Free (Excluding SPNBC) at 6, 8, and 10 Years, as Assessed Using Radiologic, Histologic Examinations or Laboratory Findings",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 38,
+   "title": "Percentage of Participants With Invasive Disease-Free Survival (IDFS) Event (Excluding Second Primary Non-Breast Cancer [SPNBC]), as Assessed Using Radiologic, Histologic Examinations or Laboratory Findings",
+   "time_frame": "Randomization to the first occurrence of IDFS event (excluding SPNBC) (until data cut-off date 19 December 2016; median [range] follow-up: 3.8 [0-4.9] years)",
+   "same_time_frame": false,
+   "hr": 0.81,
+   "ci": [
+    0.66,
+    1.0
+   ],
+   "analysis_text": "Analysis was performed using stratified log-rank test, which included nodal status, protocol version, central hormone receptor status, and adjuvant chemotherapy regimen as stratification factors in the randomization. | Hazard Ratio (HR) | Hazard ratio was estimated by Cox regression."
+  },
+  "n_hr_candidates": 2,
+  "group_titles": [
+   "Pertuzumab + Trastuzumab + Chemotherapy",
+   "Placebo + Trastuzumab + Chemotherapy"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 6,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT01371851": {
+  "om_index": 0,
+  "endpoint": "core:change in psychostimulant positive urines over",
+  "curve_title": "Change in Psychostimulant-positive Urines Over Time",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01374451": {
+  "om_index": 4,
+  "endpoint": "OS",
+  "curve_title": "Overall Survival (OS) Using Kaplan Meier Method",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01380080": {
+  "om_index": 4,
+  "endpoint": "core:hiv 1 rna level 400 copies ml",
+  "curve_title": "Proportion of Participants With HIV-1 RNA Level <400 Copies/mL",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01471444": {
+  "om_index": 1,
+  "endpoint": "core:overall survival post transplant",
+  "curve_title": "Overall Survival (OS) Post Transplant at 1, 3 and 5 Years",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01500278": {
+  "om_index": 8,
+  "endpoint": "core:discontinued after response",
+  "curve_title": "Kaplan-Meier Estimates of Proportion of Subjects Who Discontinued After Response at Week 12",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01515072": {
+  "om_index": 15,
+  "endpoint": "core:recipient survival",
+  "curve_title": "Recipient Survival",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01515189": {
+  "om_index": 6,
+  "endpoint": "OS",
+  "curve_title": "Rate of Overall Survival",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 0,
+   "title": "Overall Survival (OS)",
+   "time_frame": "Approximately 48 months (assessed up to February 2016)",
+   "same_time_frame": false,
+   "hr": 0.84,
+   "ci": [
+    0.7,
+    0.99
+   ],
+   "analysis_text": "Hazard Ratio (HR) | Hazard of 10 mg/kg ipilimumab over hazard of 3 mg/kg, with 2-sided 95% confidence intervals are based on a Cox proportional hazards model"
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Ipilimumab (10 mg/kg)",
+   "Ipilimumab (3 mg/kg)"
+  ],
+  "reference_arm_id": null,
+  "rule": "unresolved"
+ },
+ "NCT01524783": {
+  "om_index": 0,
+  "endpoint": "PFS",
+  "curve_title": "Probability of Participants Remaining Event-Free in Progression-Free Survival (PFS) Based on Central Radiology Assessment",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 0,
+   "title": "Probability of Participants Remaining Event-Free in Progression-Free Survival (PFS) Based on Central Radiology Assessment",
+   "time_frame": "From date of randomization to progression or death, whichever comes first, assessed up to 27 months",
+   "same_time_frame": true,
+   "hr": 0.48,
+   "ci": [
+    0.35,
+    0.67
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Everolimus + BSC",
+   "Placebo + BSC"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 21,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT01551173": {
+  "om_index": 2,
+  "endpoint": "core:achieving their ldl c treatment goals",
+  "curve_title": "Proportion of Patients Achieving Their LDL-C Treatment Goals at Week 4, Week 8, Week 12, and Endpoint",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01566721": {
+  "om_index": 10,
+  "endpoint": "OS",
+  "curve_title": "Overall Survival Rate",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01574716": {
+  "om_index": 4,
+  "endpoint": "PFS",
+  "curve_title": "Part 2: Radiologic Progression-free Survival Rate (PFR)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 0,
+   "title": "Part 2: Radiologic Progression-free Survival (PFS)",
+   "time_frame": "From date of first dose until date of first observation of disease progression, or death due to any cause (up to approximately 3 years)",
+   "same_time_frame": false,
+   "hr": 1.08,
+   "ci": [
+    0.77,
+    1.5
+   ],
+   "analysis_text": "Hazard Ratio (HR) | Two-sided log-rank test | Based on Cox PH model"
+  },
+  "n_hr_candidates": 2,
+  "group_titles": [
+   "Part 2: MORAb-004 8.0 mg/kg + Gemcitabine/Docetaxel",
+   "Part 2: Placebo + Gemcitabine/Docetaxel"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 8,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT01578239": {
+  "om_index": 3,
+  "endpoint": "OS",
+  "curve_title": "Rate of Overall Survival (OS)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 2,
+   "title": "Overall Survival (OS)",
+   "time_frame": "From date of randomization until date of death from any cause up to final safety cut-off date reached on 18Jan2021, assessed up to approximately 100 months",
+   "same_time_frame": false,
+   "hr": 0.84,
+   "ci": [
+    0.6,
+    1.17
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "177Lu-DOTA0-Tyr3-Octreotate",
+   "Octreotide LAR"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 10,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT01626664": {
+  "om_index": 1,
+  "endpoint": "PFS",
+  "curve_title": "Progression Free Survival",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01642004": {
+  "om_index": 6,
+  "endpoint": "PFS",
+  "curve_title": "Progression Free Survival Rate (PFSR)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01721772": {
+  "om_index": 2,
+  "endpoint": "PFS",
+  "curve_title": "Progression-free Survival (PFS) Rate",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 1,
+   "title": "Progression-free Survival (PFS)",
+   "time_frame": "From date of randomization up to date of disease progression or death, up to approximately 84 months",
+   "same_time_frame": false,
+   "hr": 0.44,
+   "ci": [
+    0.34,
+    0.56
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Nivolumab, 3 mg/kg + Placebo-matching Dacarbazine",
+   "Dacarbazine, 1000 mg/m^2 + Placebo-matching Nivolumab"
+  ],
+  "reference_arm_id": null,
+  "rule": "unresolved"
+ },
+ "NCT01740427": {
+  "om_index": 14,
+  "endpoint": "OS",
+  "curve_title": "Survival Probability at 1 Year, 2 Year and 3 Year",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 12,
+   "title": "Overall Survival (OS): Primary Analysis",
+   "time_frame": "From date of randomization until death due to any cause or censored, (assessed up to data cut-off date of 15-Nov-2021, approximately 8.7 years)",
+   "same_time_frame": false,
+   "hr": 0.956,
+   "ci": [
+    0.777,
+    1.177
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "n_hr_candidates": 2,
+  "group_titles": [
+   "Palbociclib Plus Letrozole",
+   "Placebo Plus Letrozole"
+  ],
+  "reference_arm_id": null,
+  "rule": "unresolved"
+ },
+ "NCT01755767": {
+  "om_index": 1,
+  "endpoint": "OS",
+  "curve_title": "Overall Survival (OS) Rate At Different Time Points Following Treatment With Tivantinib 120 mg BID Compared to Placebo Group in Participants With MET Diagnostic-High Inoperable Hepatocellular Carcinoma (HCC) Treated With One Prior Systemic Therapy",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 0,
+   "title": "Median Overall Survival (OS) Following Treatment With Tivantinib 120 mg BID Compared to Placebo Group in Participants With MET Diagnostic-High Inoperable Hepatocellular Carcinoma (HCC) Treated With One Prior Systemic Therapy",
+   "time_frame": "within 36 months",
+   "same_time_frame": true,
+   "hr": 0.9682,
+   "ci": [
+    0.7483,
+    1.2529
+   ],
+   "analysis_text": "Hazard Ratio (HR) | Stratified Cox Regression between treatment arms adjusted for factors: vascular invasion, extra-hepatic spread, and alpha fetoprotein level."
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Tivantinib 120 mg BID Cohort",
+   "Placebo Matching 120 mg BID Cohort"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 12,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT01782131": {
+  "om_index": 6,
+  "endpoint": "core:experiencing mortality",
+  "curve_title": "Number of Participants Experiencing Mortality at Day 42, Day 84, and Day 114 in the FAS Population (Kaplan-Meier Time To Death Estimate)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01850446": {
+  "om_index": 9,
+  "endpoint": "core:negative results virological analysis",
+  "curve_title": "Proportion of Patients With Negative Results of Virological Analysis.",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01853384": {
+  "om_index": 3,
+  "endpoint": "core:compare treatment groups for wound closure at each 12 week treatment period from baseline",
+  "curve_title": "Compare the Treatment Groups for the Proportion of Subjects With Wound Closure at Each of the 12-Week Treatment Period From Baseline",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01875237": {
+  "om_index": 1,
+  "endpoint": "DFS",
+  "curve_title": "Number of Participants Assessed Post Donor Lymphocyte Infusion (DLI): Disease-free Survival & Non-relapse Mortality, Chimerism and GVHD.",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01883362": {
+  "om_index": 3,
+  "endpoint": "DFS",
+  "curve_title": "Proportion of Participants With Relapse Free Survival (RFS) - Time From Transplant (Full Analysis Set) by Kaplan-Meier Analysis",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 3,
+   "title": "Proportion of Participants With Relapse Free Survival (RFS) - Time From Transplant (Full Analysis Set) by Kaplan-Meier Analysis",
+   "time_frame": "date of transplant up to 24 months",
+   "same_time_frame": true,
+   "hr": 0.6,
+   "ci": [
+    0.17,
+    2.14
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "n_hr_candidates": 4,
+  "group_titles": [
+   "Standard of Care With Midostaurin",
+   "Standard of Care"
+  ],
+  "reference_arm_id": null,
+  "rule": "unresolved"
+ },
+ "NCT01902290": {
+  "om_index": 12,
+  "endpoint": "core:asthma symptom free days in 4 weeks intervals over treatment period",
+  "curve_title": "Proportion of Asthma Symptom-free Days in 4-weeks Intervals Over the Treatment Period",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01910402": {
+  "om_index": 20,
+  "endpoint": "core:change from baseline in hematocrit count at indicated points",
+  "curve_title": "Change From Baseline in Hematocrit Count at Indicated Time Points",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01942135": {
+  "om_index": 3,
+  "endpoint": "OS",
+  "curve_title": "Survival Probabilities at Year 1, Year 2, and Year 3",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "count": {
+   "om_index": 1,
+   "title": "Overall Survival (OS)-Number of Participants Who Died",
+   "time_frame": "From randomization until death (up to 4.5 years)",
+   "same_time_frame": false,
+   "counts": {
+    "OG000": 201,
+    "OG001": 109
+   }
+  },
+  "count_v2": {
+   "om_index": 1,
+   "title": "Overall Survival (OS)-Number of Participants Who Died",
+   "time_frame": "From randomization until death (up to 4.5 years)",
+   "same_time_frame": false,
+   "counts": {
+    "OG000": 201,
+    "OG001": 109
+   },
+   "layout": "single_total"
+  },
+  "hr": {
+   "om_index": 2,
+   "title": "Overall Survival (OS)",
+   "time_frame": "From randomization until death (up to 4.5 years)",
+   "same_time_frame": false,
+   "hr": 0.814,
+   "ci": [
+    0.644,
+    1.029
+   ],
+   "analysis_text": "The primary hypothesis to be tested was H0: \u03bb\u22651 versus. HA: \u03bb\\<1, where \u03bb was the palbociclib plus fulvestrant: placebo plus fulvestrant hazard ratio (HR). A HR less than 1 indicates a reduction in hazard rate in favor of Palbociclib + Fulvestrant. The study was planned to have 90% power and control the type-I error rate at 0.025. | Hazard Ratio (HR) | The log rank test stratified by sensitivity to prior hormonal therapy and the presence of visceral metastases based on the randomization information. | Assuming proportional hazards, a hazard ratio less than 1 indicates a reduction in hazard rate in favor of palbociclib plus fulvestrant."
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Palbociclib + Fulvestrant",
+   "Placebo + Fulvestrant"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 6,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT01974206": {
+  "om_index": 5,
+  "endpoint": "core:graft survival",
+  "curve_title": "Percentage of Participants With Graft Survival (Long-term Follow up)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT01987895": {
+  "om_index": 3,
+  "endpoint": "core:for resolution diarrhea",
+  "curve_title": "Kaplan-Meier Estimates for Resolution of Diarrhea",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 3,
+   "title": "Kaplan-Meier Estimates for Resolution of Diarrhea",
+   "time_frame": "Up to Day 10",
+   "same_time_frame": true,
+   "hr": 0.96,
+   "ci": [
+    0.8,
+    1.14
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Cadazolid",
+   "Vancomycin"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 20,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT02022111": {
+  "om_index": 2,
+  "endpoint": "core:achieving all 3 cvd risk factor targets in two groups",
+  "curve_title": "Proportion of Participants Achieving All 3 CVD Risk Factor Targets in the Two Groups",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02038049": {
+  "om_index": 2,
+  "endpoint": "core:new t1 weighted gadolinium enhancing lesions",
+  "curve_title": "Number of New T1-weighted Gadolinium (Gd)-Enhancing Lesions at Weeks 4, 8, 12 and 16",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02106884": {
+  "om_index": 0,
+  "endpoint": "core:deterioration free survival qol global health status",
+  "curve_title": "Deterioration-free Survival Rate of the QOL Global Health Status at 3, 6 and 12 Months (Mos)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02117479": {
+  "om_index": 2,
+  "endpoint": "PFS",
+  "curve_title": "Percentage of Participants Achieving Progression Free Survival (PFS)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 1,
+   "title": "Progression-free Survival (PFS)",
+   "time_frame": "Randomization to disease progression, or death due to any cause if sooner; up to 6-months or to the data cutoff 11FEB2016.",
+   "same_time_frame": true,
+   "hr": 1.056,
+   "ci": [
+    0.827,
+    1.348
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Ruxolitinib Plus Capecitabine",
+   "Placebo Plus Capecitabine"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 7,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT02120417": {
+  "om_index": 6,
+  "endpoint": "OS",
+  "curve_title": "Percentage of Participants Achieving Overall Survival",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "count_v2": {
+   "om_index": 0,
+   "title": "Overall Survival (OS)",
+   "time_frame": "Randomization until death due to any cause up to 19 months or the data cutoff 08FEB2016.",
+   "same_time_frame": false,
+   "counts": {
+    "OG000": 39,
+    "OG001": 38
+   },
+   "layout": "events_and_censored"
+  },
+  "hr": {
+   "om_index": 0,
+   "title": "Overall Survival (OS)",
+   "time_frame": "Randomization until death due to any cause up to 19 months or the data cutoff 08FEB2016.",
+   "same_time_frame": false,
+   "hr": 0.932,
+   "ci": null,
+   "analysis_text": "Hazard Ratio (HR) | The P-value was analyzed by Log-Rank Test stratified by Hormone Receptor Status."
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Treatment A - Capecitabine and Ruxolitinib",
+   "Treatment B - Capecitabine and Placebo"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 10,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT02132949": {
+  "om_index": 12,
+  "endpoint": "EFS",
+  "curve_title": "Kaplan-Meier Estimate of the Percentage of Participants Event-Free for Event-Free Survival (EFS) at 1 to 5 Years, Determined by the Investigator According to RECIST v1.1",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02134210": {
+  "om_index": 6,
+  "endpoint": "core:change in psga score 0 1",
+  "curve_title": "The Proportion of Subjects With a Change in a PSGA (Physician's Static Global Assessment) Score = 0 to 1",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02162667": {
+  "om_index": 4,
+  "endpoint": "DFS",
+  "curve_title": "Disease-free Survival",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02193074": {
+  "om_index": 6,
+  "endpoint": "core:death or permanent ventilation in subgroup below study median disease duration",
+  "curve_title": "Time to Death or Permanent Ventilation in the Subgroup of Participants Below the Study Median Disease Duration",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 6,
+   "title": "Time to Death or Permanent Ventilation in the Subgroup of Participants Below the Study Median Disease Duration",
+   "time_frame": "Day 91, Day 182, Day 273, Day 364, Day 394",
+   "same_time_frame": true,
+   "hr": 0.24,
+   "ci": [
+    0.1002,
+    0.5753
+   ],
+   "analysis_text": "Hazard Ratio (HR) | Based on Cox proportional hazards model adjusted for each subject's disease duration at screening."
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Control",
+   "Nusinersen"
+  ],
+  "reference_arm_id": "OG000",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 10,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT02201108": {
+  "om_index": 1,
+  "endpoint": "DFS",
+  "curve_title": "Probability of Participants Who Were Clinical Relapse Free at Weeks 24, 48, 72, 96, 120, 144, 168 and 192",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02211131": {
+  "om_index": 2,
+  "endpoint": "DFS",
+  "curve_title": "Kaplan-Meier (K-M) Estimate of RFS Rate at 1 Year, 2 Years, 3 Years, and 5 Years",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 0,
+   "title": "Recurrence-Free Survival (RFS)",
+   "time_frame": "24 months after last participant was randomized (data cutoff date of 30 April 2019)",
+   "same_time_frame": false,
+   "hr": 0.75,
+   "ci": null,
+   "analysis_text": "Hazard Ratio (HR) | Unstratified Hazard Ratio (T-VEC + Surgery / Surgery)"
+  },
+  "n_hr_candidates": 2,
+  "group_titles": [
+   "Surgery",
+   "Talimogene Laherparepvec Plus Surgery"
+  ],
+  "reference_arm_id": null,
+  "rule": "unresolved"
+ },
+ "NCT02227238": {
+  "om_index": 9,
+  "endpoint": "core:fold change in treatment emergent phenotypic resistance from baseline randomized phase",
+  "curve_title": "Number of Participants With Fold Change in Treatment-emergent Phenotypic Resistance From Baseline-Randomized Phase",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02260804": {
+  "om_index": 6,
+  "endpoint": "OS",
+  "curve_title": "Secondary Efficacy Endpoint - Overall Survival (OS)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02272803": {
+  "om_index": 3,
+  "endpoint": "PFS",
+  "curve_title": "Progression Free Survival (PFS) Rate",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 2,
+   "title": "Progression Free Survival (PFS)",
+   "time_frame": "From randomization to the date of first documented tumor progression or death due to any cause, up to approximately 72 months",
+   "same_time_frame": false,
+   "hr": 0.83,
+   "ci": [
+    0.41,
+    1.67
+   ],
+   "analysis_text": "Hazard Ratio (HR) | Hazard Ratio of E-Ld to Ld. Stratified by stage of disease (International Staging System 1 - 2 vs 3)"
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Arm A: Lenalidomide + Dexamethasone + Elotuzumab (BMS-901608)",
+   "Arm B: Lenalidomide + Dexamethasone"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 6,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT02283853": {
+  "om_index": 7,
+  "endpoint": "DFS",
+  "curve_title": "Part 1: Proportion of Relapse-Free Participants",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02300987": {
+  "om_index": 5,
+  "endpoint": "OS",
+  "curve_title": "Overall Survival Rate",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02485899": {
+  "om_index": 0,
+  "endpoint": "core:unreversed 2 point decline in motor language score or score 0",
+  "curve_title": "Probability of Unreversed 2-point Decline in Motor-language (ML) Score or Score of 0",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 0,
+   "title": "Probability of Unreversed 2-point Decline in Motor-language (ML) Score or Score of 0",
+   "time_frame": "Up to Week 289",
+   "same_time_frame": true,
+   "hr": 0.14,
+   "ci": [
+    0.06,
+    0.33
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "BMN 190-202 (300 mg)",
+   "Natural History Comparator"
+  ],
+  "reference_arm_id": null,
+  "rule": "unresolved"
+ },
+ "NCT02486367": {
+  "om_index": 1,
+  "endpoint": "core:inflammatory monocyte",
+  "curve_title": "Inflammatory Monocyte Proportion",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02511106": {
+  "om_index": 7,
+  "endpoint": "OS",
+  "curve_title": "Overall Survival Rate at 2, 3 and 5 Years",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 5,
+   "title": "Overall Survival (OS)",
+   "time_frame": "Up to approximately 7 years after the first patient is randomized (maximum follow up of 86 months)",
+   "same_time_frame": false,
+   "hr": 0.4912,
+   "ci": [
+    0.3439,
+    0.7017
+   ],
+   "analysis_text": "Hazard Ratio (HR) | Determined using a log rank test stratified by stage, race and mutation type. | A hazard ratio \\<1 favours AZD9291."
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "AZD9291 80mg Tablet",
+   "Placebo Tablet"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 6,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT02522767": {
+  "om_index": 4,
+  "endpoint": "core:in clinical remission",
+  "curve_title": "The Proportion of Subjects in Clinical Remission at Weeks 2, 4, and 8",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02562625": {
+  "om_index": 4,
+  "endpoint": "PFS",
+  "curve_title": "Assessing the Efficacy of Pembrolizumab Based on Progression Free Survival (PFS).",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02573259": {
+  "om_index": 23,
+  "endpoint": "core:survival",
+  "curve_title": "Probability of Survival at 6 Months, 1 Year, and 2 Years - Part 2",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02586025": {
+  "om_index": 7,
+  "endpoint": "DFS",
+  "curve_title": "Kaplan-Meier Estimate of the Percentage of Participants Event-Free for Disease-Free Survival (DFS) at 1, 3, and 5 Years",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 7,
+   "title": "Kaplan-Meier Estimate of the Percentage of Participants Event-Free for Disease-Free Survival (DFS) at 1, 3, and 5 Years",
+   "time_frame": "From surgery (Cycle 4: Days 22-35) to DFS event or date last known to be alive and event-free at 1, 3, and 5 years",
+   "same_time_frame": true,
+   "hr": 0.52,
+   "ci": [
+    0.3,
+    0.88
+   ],
+   "analysis_text": "Hazard Ratio for DFS Event in the Pertuzumab arm vs. Placebo arm | Hazard Ratio (HR) | Two-sided log-rank test used, stratified by disease category (early-stage/locally advanced) \\& hormone-receptor status (ER+ \\&/or PgR+ or ER- \\& PgR-) | The hazard ratio was calculated by stratified Cox proportional hazards model."
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Pertuzumab, Trastuzumab, and Chemotherapy",
+   "Placebo, Trastuzumab, and Chemotherapy"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 6,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT02638259": {
+  "om_index": 19,
+  "endpoint": "core:treatment period 2 achieving eular reponse",
+  "curve_title": "Treatment Period 2: Proportion of Patients Achieving EULAR Reponse",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02649894": {
+  "om_index": 3,
+  "endpoint": "core:surviving without trapped lung diagnosis following ipc placement have confirmed pleurodesis without recurrence",
+  "curve_title": "Proportion of Surviving Subjects Without a Trapped Lung Diagnosis Following IPC Placement Who Have Confirmed Pleurodesis Without Recurrence at 14, 30, 60, 90 Days.",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02678689": {
+  "om_index": 1,
+  "endpoint": "core:unreversed 2 point decline in motor language score or score 0",
+  "curve_title": "Probability of Unreversed 2-Point Decline in Motor-language (ML) Score or Score of 0",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 1,
+   "title": "Probability of Unreversed 2-Point Decline in Motor-language (ML) Score or Score of 0",
+   "time_frame": "Baseline to Last assessment (Week 169)",
+   "same_time_frame": true,
+   "hr": 0.091,
+   "ci": [
+    0.021,
+    0.393
+   ],
+   "analysis_text": "Hazard Ratio (HR) | Hazard ratio is based on Cox proportional hazards model with a factor of study group"
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "BMN 190-203",
+   "Natural History Comparator: 190-901 Participants"
+  ],
+  "reference_arm_id": null,
+  "rule": "unresolved"
+ },
+ "NCT02684188": {
+  "om_index": 9,
+  "endpoint": "core:primary care provider visits analyzed by logistic regression",
+  "curve_title": "Primary Care Provider (PCP) Visits Analyzed by Logistic Regression",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02710422": {
+  "om_index": 1,
+  "endpoint": "core:men in each group mild erectile dysfunction or better post rarp",
+  "curve_title": "Proportion of Men in Each Group With Mild Erectile Dysfunction (ED) or Better Post-RARP",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02713867": {
+  "om_index": 6,
+  "endpoint": "OS",
+  "curve_title": "Overall Survival (OS) Rate up to 60 Months",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02715258": {
+  "om_index": 5,
+  "endpoint": "core:achieve hba1c 7",
+  "curve_title": "Proportion of Subjects Who Achieve an HbA1c < 7%",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02744755": {
+  "om_index": 2,
+  "endpoint": "core:study period 1 achieving eular criterion for remission",
+  "curve_title": "Study Period 1- Proportion of Patients Achieving EULAR Criterion for Remission",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02784106": {
+  "om_index": 2,
+  "endpoint": "core:achieving american college rheumatology 50 response",
+  "curve_title": "Proportion of Participants Achieving American College of Rheumatology-50 (ACR50) Response",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02793544": {
+  "om_index": 9,
+  "endpoint": "core:cumulative incidences viral reactivations and infections grade 2 3 cmv reactivation or infection",
+  "curve_title": "Cumulative Incidences of Viral Reactivations and Infections: Grade 2-3 CMV Reactivation or Infection",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02814838": {
+  "om_index": 8,
+  "endpoint": "core:maintaining residual cell function",
+  "curve_title": "Proportion of Patients Maintaining a Residual \u03b2-cell Function",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02883452": {
+  "om_index": 3,
+  "endpoint": "core:achieving clinical response according cdai 100 criteria",
+  "curve_title": "Proportion of Patients Achieving Clinical Response According to CDAI-100 Criteria (Part 2 - CD)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02896855": {
+  "om_index": 1,
+  "endpoint": "PFS",
+  "curve_title": "Kaplan-Meier Estimate of the Percentage of Participants Event-Free for Progression-Free Survival at 1 to 3 Years, as Determined by the Investigator Using RECIST v1.1",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 0,
+   "title": "Progression-Free Survival, as Determined by the Investigator Using Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST v1.1)",
+   "time_frame": "From date of randomization until date of PFS event (Median [range] time on study for Arm A vs. Arm B at Primary analysis: 57.14 [3.3-93.3] weeks vs. 59.64 [0.9-90.4] weeks; Final analysis: 145.29 [3.3-225.3] weeks vs. 174.79 [0.9-226.1] weeks)",
+   "same_time_frame": false,
+   "hr": 0.69,
+   "ci": [
+    0.49,
+    0.99
+   ],
+   "analysis_text": "This was for the primary analysis. Hypothesis testing is considered exploratory in this bridging study. | Stratified Hazard Ratio | A two-sided log-rank test was used, stratified by disease type and hormone-receptor status. | This stratified Hazard Ratio (HR) is calculated as Arm B: Pertuzumab versus Arm A: Placebo. Cox proportional hazards model, stratified by disease type and hormone-receptor status, was used to estimate HR and its 95% CI."
+  },
+  "n_hr_candidates": 4,
+  "group_titles": [
+   "Arm A: Placebo + Trastuzumab + Docetaxel",
+   "Arm B: Pertuzumab + Trastuzumab + Docetaxel"
+  ],
+  "reference_arm_id": "OG000",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 6,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT02913261": {
+  "om_index": 5,
+  "endpoint": "OS",
+  "curve_title": "Kaplan Meier Estimates of Probability of Overall Survival (OS) by Time Interval",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02913924": {
+  "om_index": 1,
+  "endpoint": "core:cannabis use days per week",
+  "curve_title": "Proportion of Cannabis Use Days Per Week",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02938520": {
+  "om_index": 15,
+  "endpoint": "core:absolute values for hematology parameters over including week 48 hematocrit",
+  "curve_title": "Absolute Values for Hematology Parameters Over Time Including Week 48: Hematocrit",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02947984": {
+  "om_index": 0,
+  "endpoint": "PFS",
+  "curve_title": "Progression Free Survival",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT02959944": {
+  "om_index": 2,
+  "endpoint": "core:primary analysis cumulative incidence withdrawal all corticosteroids for treatment cgvhd",
+  "curve_title": "Primary Analysis: Cumulative Incidence of Withdrawal of All Corticosteroids for Treatment of cGVHD",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03000439": {
+  "om_index": 1,
+  "endpoint": "core:occurrence sjia disease flare at db weeks 4 8 12 16 20 24 28 32 36 40 44 48 and 52 double blind phase",
+  "curve_title": "Probability of Occurrence of sJIA Disease Flare at DB Weeks 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48 and 52: Double-Blind Phase",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03016598": {
+  "om_index": 7,
+  "endpoint": "core:individual and group therapy attendance",
+  "curve_title": "Individual and Group Therapy Attendance Rates",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03029247": {
+  "om_index": 34,
+  "endpoint": "core:absolute values for hematology parameter hematocrit",
+  "curve_title": "Absolute Values for Hematology Parameter: Hematocrit",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03041467": {
+  "om_index": 13,
+  "endpoint": "core:target lesion revascularizations",
+  "curve_title": "Target Lesion Revascularizations (TLR)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03053440": {
+  "om_index": 6,
+  "endpoint": "core:dor as assessed by investigator event free",
+  "curve_title": "DOR as Assessed by the Investigator: Event-Free Rate",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03084237": {
+  "om_index": 5,
+  "endpoint": "OS",
+  "curve_title": "Overall Survival at 12, 24, and 36 Months",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03112603": {
+  "om_index": 9,
+  "endpoint": "core:cumulative incidence non relapse mortality",
+  "curve_title": "Cumulative Incidence of Non-relapse Mortality (NRM)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03120949": {
+  "om_index": 1,
+  "endpoint": "core:incidence treatment emergent serious adverse events by system organ class and preferred term",
+  "curve_title": "Incidence of Treatment-Emergent Serious Adverse Events (SAEs), by System Organ Class and Preferred Term (Safety Population)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03139604": {
+  "om_index": 15,
+  "endpoint": "core:discontinue corticosteroids",
+  "curve_title": "Proportion of Subjects Who Discontinue Corticosteroids",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03158727": {
+  "om_index": 23,
+  "endpoint": "OS",
+  "curve_title": "Survival at Baseline, Days 10, 20, 30, 40, 50, 60, 70, 80, and 90",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03186378": {
+  "om_index": 2,
+  "endpoint": "core:exhibiting 90 or greater reduction all treated molluscum lesions at eos visit",
+  "curve_title": "Proportion of Subjects Exhibiting a 90% or Greater Reduction of All Treated Molluscum Lesions (Baseline and New) at the EOS Visit.",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03213938": {
+  "om_index": 2,
+  "endpoint": "core:responders at other points",
+  "curve_title": "Proportion of Responders at Other Time Points",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03259789": {
+  "om_index": 5,
+  "endpoint": "core:achieving hba1c 7 over for double blind group",
+  "curve_title": "Proportion of Subjects Achieving HbA1c < 7% Over Time for Double-blind Group",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03298022": {
+  "om_index": 1,
+  "endpoint": "core:clinical response",
+  "curve_title": "The Proportion of Patients With Clinical Response (mITT)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03371706": {
+  "om_index": 4,
+  "endpoint": "core:change in script accuracy",
+  "curve_title": "Change in Script Accuracy (Trained Scripts)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03395314": {
+  "om_index": 9,
+  "endpoint": "core:change in behavior in economic trust game cooperation",
+  "curve_title": "Change in Behavior in the Economic Trust Game - Cooperation",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03439748": {
+  "om_index": 6,
+  "endpoint": "core:effort expenditure for rewards task",
+  "curve_title": "Effort Expenditure for Rewards Task (EEfRT)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03452137": {
+  "om_index": 3,
+  "endpoint": "EFS",
+  "curve_title": "Percentage of Participants Event-Free for IRF-assessed EFS at 1, 2, 3, and 4 Years",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 2,
+   "title": "Independent Review Facility (IRF) Assessed EFS",
+   "time_frame": "Randomization to the first documented disease recurrence, disease progression or death from any cause, whichever occurs first (up to 5 years)",
+   "same_time_frame": false,
+   "hr": 0.98,
+   "ci": [
+    0.73,
+    1.32
+   ],
+   "analysis_text": "Stratified Analysis: The stratification factors were response to definitive local therapy, HPV status and type of definitive local therapy as per interactive voice or web-based response system (IxRS). | Hazard Ratio (HR) | HR was estimated by Cox regression"
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Placebo",
+   "Atezolizumab"
+  ],
+  "reference_arm_id": null,
+  "rule": "unresolved"
+ },
+ "NCT03481114": {
+  "om_index": 2,
+  "endpoint": "PFS",
+  "curve_title": "Progression-free Survival (PFS)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03493854": {
+  "om_index": 3,
+  "endpoint": "IDFS",
+  "curve_title": "Kaplan-Meier Estimate of the Percentage of Participants Who Are Event-Free According to Invasive Disease-Free Survival (iDFS; Excluding Second Primary Non-Breast Cancer [SPNBC]) Criteria",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 3,
+   "title": "Kaplan-Meier Estimate of the Percentage of Participants Who Are Event-Free According to Invasive Disease-Free Survival (iDFS; Excluding Second Primary Non-Breast Cancer [SPNBC]) Criteria",
+   "time_frame": "At 1, 2, 3, and 4 years",
+   "same_time_frame": true,
+   "hr": 1.2,
+   "ci": [
+    0.68,
+    2.11
+   ],
+   "analysis_text": "Hazard Ratio (HR) | Descriptive analysis only"
+  },
+  "n_hr_candidates": 2,
+  "group_titles": [
+   "Arm A: Pertuzumab IV + Trastuzumab IV + Chemotherapy",
+   "Arm B: Pertuzumab and Trastuzumab FDC SC + Chemotherapy"
+  ],
+  "reference_arm_id": "OG000",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 8,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT03494725": {
+  "om_index": 24,
+  "endpoint": "core:change reported sleep disruptions over course treatment by week",
+  "curve_title": "Change of Reported Sleep Disruptions Over the Course of the Treatment by Week (Proportion Yes/Total)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03562195": {
+  "om_index": 1,
+  "endpoint": "core:percent first clinically significant exacerbations",
+  "curve_title": "Percent Probability of First Clinically Significant Exacerbations at Week 16, Week 32, and Week 52",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03575351": {
+  "om_index": 8,
+  "endpoint": "EFS",
+  "curve_title": "Event-free Survival (EFS) Rate",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03577990": {
+  "om_index": 1,
+  "endpoint": "core:medication adherence by days covered",
+  "curve_title": "Medication Adherence by Proportion of Days Covered",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03590366": {
+  "om_index": 6,
+  "endpoint": "core:change in psa",
+  "curve_title": "Proportion of Subjects With Change in PSA at Week 1, Week 4, Week 8 and Week 12 From Baseline.",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03596866": {
+  "om_index": 8,
+  "endpoint": "core:cumulative incidence intracranial disease progression as assessed by birc per modified recist v1 1",
+  "curve_title": "Cumulative Incidence of Intracranial Disease Progression (iPD) as Assessed by BIRC Per Modified RECIST v1.1",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03605862": {
+  "om_index": 4,
+  "endpoint": "core:positive for ev rv by rt pcr",
+  "curve_title": "Proportion Positive for EV/RV by RT-PCR at Days 2, 3 and 7",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03639311": {
+  "om_index": 2,
+  "endpoint": "core:protocol defined confirmed virologic failure up end maintenance phase",
+  "curve_title": "Number of Participants With Protocol-defined Confirmed Virologic Failure up to End of Maintenance Phase",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03646123": {
+  "om_index": 21,
+  "endpoint": "OS",
+  "curve_title": "Overall Survival (OS) Rate (Parts B and C)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03676192": {
+  "om_index": 2,
+  "endpoint": "core:progression from central review",
+  "curve_title": "Time to Progression From Central Review",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03696160": {
+  "om_index": 11,
+  "endpoint": "core:discontinuation or modification study medication due insufficient virological response or resistance mutation development",
+  "curve_title": "Discontinuation or Modification of Study Medication Due to Insufficient Virological Response or Resistance Mutation Development",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03802630": {
+  "om_index": 4,
+  "endpoint": "core:gain 5 10 and 15 letters in bcva by visit compared baseline",
+  "curve_title": "Proportion of Participants With a Gain \u2265 5, 10 and 15 Letters in BCVA by Visit Compared to Baseline",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03917472": {
+  "om_index": 5,
+  "endpoint": "core:first fluid free macula first absence subretinal fluid and intraretinal fluid in study eye analysis absence srf irf by visit",
+  "curve_title": "Time to First Fluid-free Macula - Time-to-first Absence of Subretinal Fluid (SRF) and Intraretinal Fluid (IRF) in the Study Eye - Kaplan-Meier Analysis - Probability of Absence of SRF/IRF by Visit",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT03968978": {
+  "om_index": 2,
+  "endpoint": "core:devices that have been reported as malfunctioning",
+  "curve_title": "Proportions of Devices That Have Been Reported as Malfunctioning (Product Complaints)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT04058067": {
+  "om_index": 9,
+  "endpoint": "core:achieve gain 5 letters in bcva from baseline or reach bcva 84 letters for study eye bcva gain",
+  "curve_title": "Time to Achieve Gain of >= 5 Letters in BCVA From Baseline or Reach BCVA >=84 Letters for the Study Eye - Probability of BCVA Gain",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT04305496": {
+  "om_index": 1,
+  "endpoint": "PFS",
+  "curve_title": "Progression Free Survival: Overall Population (Percentage) in the Global Cohort",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 0,
+   "title": "Progression Free Survival: Overall Population (Months) in the Global Cohort",
+   "time_frame": "Assessed every 8 weeks for the first 18 months and every 12 weeks thereafter, from randomization to radiological progression.",
+   "same_time_frame": true,
+   "hr": 0.6,
+   "ci": [
+    0.51,
+    0.71
+   ],
+   "analysis_text": "Hazard Ratio (HR)"
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Capivasertib + Fulvestrant (Global + China Cohort)",
+   "Placebo + Fulvestrant (Global + China Cohort)"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 6,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT04311502": {
+  "om_index": 18,
+  "endpoint": "core:cumulative have tb recurrence from end treatment until week 65",
+  "curve_title": "Cumulative Proportion of Participants Who Have a TB Recurrence, From End of Treatment Until Week 65",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT04313400": {
+  "om_index": 5,
+  "endpoint": "core:part 2 secondary efficacy endpoints easi 75 defined as achieving at least 75 reduction from baseline in easi",
+  "curve_title": "Part 2 (Phase II) Secondary Efficacy Endpoints: Proportion of Subjects With EASI-75, Defined as Achieving at Least a 75% Reduction From Baseline in EASI at Days 7, 14, 21, 28, and 42",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT04338581": {
+  "om_index": 2,
+  "endpoint": "core:achieving 25 improvement from baseline in facial vitiligo area scoring index",
+  "curve_title": "Proportion of Participants Achieving a \u2265 25% Improvement From Baseline in the Facial Vitiligo Area Scoring Index (F-VASI25) at Weeks 12, 24, 36, 48.",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT04352101": {
+  "om_index": 1,
+  "endpoint": "core:hard task choices during effort expenditure for rewards task",
+  "curve_title": "Proportion of Hard-Task Choices During the Effort-Expenditure for Rewards Task (EEfRT)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT04355143": {
+  "om_index": 6,
+  "endpoint": "EFS",
+  "curve_title": "Composite Event-Free Survival Over Time (Days)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT04388826": {
+  "om_index": 2,
+  "endpoint": "core:fever normalization and spo2 greater than 94 by visit",
+  "curve_title": "Proportion of Subjects With Fever Normalization and SPO2 Greater Than 94% by Visit",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT04402957": {
+  "om_index": 3,
+  "endpoint": "core:each mild moderate or severe ards",
+  "curve_title": "Time to Each of Mild, Moderate, or Severe ARDS",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT04533737": {
+  "om_index": 1,
+  "endpoint": "core:pasi 100 response",
+  "curve_title": "Time to PASI 100 Response (Summarized as the Cumulative Incidence for Achieving PASI 100 at Each Timepoint, Stratified by Weight)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT04540406": {
+  "om_index": 2,
+  "endpoint": "core:are alive and not admitted hospital",
+  "curve_title": "Proportion of Participants Who Are \"Alive and Not Admitted to the Hospital\"",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT04680052": {
+  "om_index": 3,
+  "endpoint": "PFS",
+  "curve_title": "Overall Population: Kaplan-Meier Estimates of PFS by Investigator Assessment, Using the Lugano 2014 Criteria, Defined as the Time From Randomization to the First Documented PD, or Death From Any Cause, Whichever Occurred First",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 3,
+   "title": "Overall Population: Kaplan-Meier Estimates of PFS by Investigator Assessment, Using the Lugano 2014 Criteria, Defined as the Time From Randomization to the First Documented PD, or Death From Any Cause, Whichever Occurred First",
+   "time_frame": "up to 2 years",
+   "same_time_frame": true,
+   "hr": 0.5,
+   "ci": [
+    0.383,
+    0.653
+   ],
+   "analysis_text": "Hazard Ratio (HR) | The hazard ratio was estimated using a stratified Cox proportional hazards model."
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "FL and MZL: Tafasitamab + Rituximab + Lenalidomide",
+   "FL and MZL: Placebo + Rituximab + Lenalidomide"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 8,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT04705597": {
+  "om_index": 2,
+  "endpoint": "OS",
+  "curve_title": "Survival",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT04737187": {
+  "om_index": 5,
+  "endpoint": "PFS",
+  "curve_title": "Probability of Participants With Progression Free Survival at 3, 6, 9 and 12 Months",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "hr": {
+   "om_index": 4,
+   "title": "Progression Free Survival (PFS)",
+   "time_frame": "From randomization to the date of radiological tumour progression or death due to any cause or data cut-off date whichever comes first (i.e., up to 20 months)",
+   "same_time_frame": false,
+   "hr": 0.44,
+   "ci": [
+    0.36,
+    0.54
+   ],
+   "analysis_text": "PFS Median analysis: A hierarchical testing method was used to control type I error and handle key secondary endpoint analysis. When the primary outcome measure significant testing was then performed sequentially on the key secondary outcome measure. statistically significant at 0.05 level. | Hazard Ratio (HR) | Hazard ratio and 95% confidence interval was estimated with stratified Cox proportional hazard model."
+  },
+  "n_hr_candidates": 1,
+  "group_titles": [
+   "Trifluridine/Tipiracil + Bevacizumab",
+   "Trifluridine/Tipiracil"
+  ],
+  "reference_arm_id": "OG001",
+  "rule": "arm_type_or_title",
+  "time_check": {
+   "points_match": 8,
+   "points_differ": 0,
+   "points_no_label": 0
+  }
+ },
+ "NCT04801758": {
+  "om_index": 6,
+  "endpoint": "core:cumulative incidence first viral load 200 copies ml",
+  "curve_title": "Cumulative Incidence of Participants With First Viral Load \u2265 200 Copies/mL at Week 8, 16, and 24 of Schedule 1: Monitoring ATI",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT04817189": {
+  "om_index": 1,
+  "endpoint": "core:evaluation acute delayed and overall cinv indicators in each cycle chemotherapy",
+  "curve_title": "Evaluation of the Probability of Acute (0 to 24 Hours), Delayed (>24 to 120 Hours), and Overall (0-120 Hours) CINV Indicators in Each Cycle of Chemotherapy",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT04842747": {
+  "om_index": 1,
+  "endpoint": "core:that are alive without respiratory failure",
+  "curve_title": "The Proportion of Subjects That Are Alive Without Respiratory Failure at Day 15, Day 22 and Day 29.",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT04860323": {
+  "om_index": 6,
+  "endpoint": "core:cumulative incidence first viral load 200 copies ml",
+  "curve_title": "Cumulative Incidence of Participants With First Viral Load \u2265 200 Copies/mL at Week 8, 16, and 24 of Schedule 1: Monitoring ATI",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT04964089": {
+  "om_index": 2,
+  "endpoint": "core:gain 5 10 and 15 letters from baseline over",
+  "curve_title": "Proportion of Patients Who Gain \u2265 5, \u226510 and \u226515 Letters From Baseline Over Time",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT05085002": {
+  "om_index": 2,
+  "endpoint": "PFS",
+  "curve_title": "Probability of Progression-Free Survival (PFS)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ],
+  "count_v2": {
+   "om_index": 3,
+   "title": "Description of Kaplan-Meier Estimates Analysis for Progression-free Survival Event Analysis",
+   "time_frame": "Data were collected from study baseline until close-out visit per patient which was approximately 30 days after the last dose. This study data collection time frame varied per patient due to study termination with an average of 237.4 days on treatment.",
+   "same_time_frame": false,
+   "counts": {
+    "OG000": 4,
+    "OG001": 8
+   },
+   "layout": "events_and_censored"
+  }
+ },
+ "NCT05120856": {
+  "om_index": 6,
+  "endpoint": "core:past week complete abstinence at post intervention and follow up assessments",
+  "curve_title": "Proportion of Past-Week Complete Abstinence at Post-Intervention and Follow Up Assessments",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT05321810": {
+  "om_index": 28,
+  "endpoint": "core:course incidence gastrointestinal bleeding free secondary prevention cohorts",
+  "curve_title": "Time Course of Proportion of Incidence of Gastrointestinal Bleeding-Free Participants: Secondary Prevention (Balanced) Cohorts",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT05323656": {
+  "om_index": 8,
+  "endpoint": "OS",
+  "curve_title": "Overall Survival (OS)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT05856526": {
+  "om_index": 4,
+  "endpoint": "core:iasi e subscore response defined as decrease at least 50 absolute change in iasi e subscore",
+  "curve_title": "IASI-E Subscore Response, Defined as a Decrease of at Least 50% Absolute Change in IASI-E Subscore at Weeks 4, 8, 12, and 16 (Yes/No)",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ },
+ "NCT06597084": {
+  "om_index": 4,
+  "endpoint": "core:failure",
+  "curve_title": "Probability of Failure at 6, 12, and 18 Months After Randomization",
+  "arm_ids": [
+   "OG000",
+   "OG001"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "records_rising_count_or_unmatched": 296,
+ "records_rising_by_over_0.01": 189,
+ "records_with_rising_curve": 211,
+ "rising_among_matched": 113,
+ "unmatched": 136,
+ "matched_to_count_measure": 70,
+ "resolved_all_rows_in_order": 15,
+ "resolved_rising": 0,
+ "records": 595,
+ "matched_outcome": 459,
+ "records_with_count_all_arms": 129,
+ "counts_failing_screen": 46,
+ "counts_with_event_row_in_same_outcome": 0,
+ "matched_records_with_event_row": 1,
+ "two_arm": 260,
+ "two_arm_matched": 200,
+ "two_arm_same_outcome_hr": 23,
+ "resolved": 15,
+ "resolved_by_text": 0
+}
