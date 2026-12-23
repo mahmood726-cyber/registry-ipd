@@ -215,7 +215,7 @@ tiered engine, and the self-audit checks are net-new.
 
 This project has journal paper work in [journal-issue1/](journal-issue1/README.md). Read it before starting new analysis or writing. Nothing is peer reviewed or accepted. Status on 16 December 2026:
 
-- `23-registry-ipd`: REVISED 16 Dec; AI review: minor revision, two blocking sentences then fixed
+- `23-registry-ipd`: REVISED 16 Dec; AI review: minor revision, two blocking sentences then fixed; fresh independent AI review 22 Dec: minor revision (fixes applied, not re-reviewed; AI review is not peer review)
 
 Portfolio target: 40 papers at PMC flagship quality.
 <!-- journal-issue1:end -->

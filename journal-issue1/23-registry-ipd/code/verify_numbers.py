@@ -81,7 +81,7 @@ for label, v in (('K = 3', 'K3'), ('K = 4', 'K4'), ('K = 6', 'K6'), ('K = 8', 'b
     row(f"| {label} | " + ' | '.join(cells) + ' |')
 wrong = lambda s_, v, k='curve_only': gs['summary'][s_][v][k]['n_dir'] - gs['summary'][s_][v][k]['direction_ok']
 G = gs['summary']['ge100_per_arm']
-has(f"the direction of effect was reversed (HR on the other side of 1) in {wrong('ge100_per_arm', 'K4')} and {wrong('ge100_per_arm', 'base')} datasets")
+has(f"with the HR on the other side of 1 in {wrong('ge100_per_arm', 'K4')} and {wrong('ge100_per_arm', 'base')} datasets")
 has(f"the 90th percentile fold error was {G['K4']['curve_only']['p90_fold']:.2f}")
 big = [r for r in gold['rows'] if 'error' not in r and r['ds'] not in gs['duplicate_removed'] and min(r['n_exp'], r['n_ctl']) >= 100]
 revs = {(r['ds'], r['true_HR']) for r in big for k in ('K3', 'K4', 'K6', 'base', 'K12') if r['variants'][k]['curve_only_dir_ok'] is False}
@@ -98,7 +98,7 @@ eq('grid of main runs', (gold.get('grid'), gb.get('grid')), ('common_min', 'comm
 gc, sg, sgc = J('harvest_grid_check.json'), J('gold_grid_sensitivity.json'), J('sim_grid_check.json')
 has(f"shared all posted times in {gc['two_arm_shared_grid']} of {gc['two_arm']} two-arm records ({gc['scored_shared_grid']} of the {gc['scored']} scored")
 eq('sim grids identical', (sgc['datasets'], sgc['arms_end_differently']), (1200, 0))
-for mode, lead in (('common_max', 'the reconstruction without the count gave '), ('per_arm', 'as in earlier drafts, the reconstruction gave ')):
+for mode, lead in (('common_max', 'the reconstruction without the count gave '), ('per_arm', 'a separate grid for each arm, the reconstruction gave ')):
     d_ = sg[mode]
     has(lead + f"{d_['K4']['curve_only']['median_fold']:.2f} and {d_['base']['curve_only']['median_fold']:.2f} at four and eight points, with {d_['K4']['curve_only']['reversed']} and {d_['base']['curve_only']['reversed']} reversals")
     has(f"{d_['K4']['two_line']['median_fold']:.2f} and {d_['base']['two_line']['median_fold']:.2f}, with {d_['K4']['two_line']['reversed']} and {d_['base']['two_line']['reversed']} reversals")
@@ -106,9 +106,10 @@ inf_ = [sg[g_][k]['informed'] for g_ in sg for k in sg[g_]]
 has(f"With the true count the median was {min(x['median_fold'] for x in inf_):.2f} to {max(x['median_fold'] for x in inf_):.2f} under all three constructions, with at most {max(x['reversed'] for x in inf_)} reversal")
 S4, S8 = gs['summary'], None
 med = lambda s_, v: gs['summary'][s_][v]['curve_only']['median_fold']
-has(f"the median was {med('ge100_randomized', 'base'):.2f} in the 4 randomised sets, {med('ge100_cbio', 'base'):.2f} in the 12 cBioPortal cohorts and {med('ge100_other', 'base'):.2f} in the 12 others (at four points {med('ge100_randomized', 'K4'):.2f}, {med('ge100_cbio', 'K4'):.2f} and {med('ge100_other', 'K4'):.2f})")
+has(f"the median was {med('ge100_randomized', 'base'):.2f} in the 4 randomised sets (so classed by an AI reading of dataset descriptions; not verified by a person), {med('ge100_cbio', 'base'):.2f} in the 12 cBioPortal cohorts and {med('ge100_other', 'base'):.2f} in the 12 others (at four points {med('ge100_randomized', 'K4'):.2f}, {med('ge100_cbio', 'K4'):.2f} and {med('ge100_other', 'K4'):.2f})")
 eq('group sizes', [gs['counts'][k] for k in ('ge100_randomized', 'ge100_cbio', 'ge100_other')], [4, 12, 12])
-has(f"{wrong('all_sets', 'K4')} and {wrong('all_sets', 'base')} of 50 were reversed (all with a true HR between 0.99 and 1.05), against {wrong('all_sets', 'K4', 'informed')} and {wrong('all_sets', 'base', 'informed')} with the true count")
+_ar = [wrong('all_sets', k) for k in ('K3', 'K4', 'K6', 'K12', 'base')]; _ai = [wrong('all_sets', k, 'informed') for k in ('K3', 'K4', 'K6', 'K12', 'base')]
+has(f"{min(_ar)} or {max(_ar)} of 50 were reversed at every K (all with a true HR between 0.99 and 1.05), against {min(_ai)} or {max(_ai)} with the true count")
 sim = J('simulation.json')
 def sw(key):
     x = [(r['trueHR'], r.get(key)) for c in sim['A'] for r in c['rows'] if r.get(key) is not None]
@@ -149,7 +150,7 @@ for mode in ('co', 'inf_default'):
     c = [r for r in si if r['mode'] == mode]; eq(mode + ' covered all', (sum(r['covered'] for r in c), sum(r['n'] for r in c)), (1200, 1200))
 d = [r['median_width'] for r in si if r['mode'] == 'inf_default']; has(f"{min(d):.1f} to {max(d):.1f} fold")
 p = [r for r in si if r['mode'] == 'inf_pinned']; has(f"covered {pct(min(r['coverage'] for r in p))} to 100%")
-heavy = [r['coverage'] for r in p if r['cell']['drop'] == 0.06]; has(f"fell to {pct(min(heavy))} to {pct(max(heavy))}")
+heavy = [r['coverage'] for r in p if r['cell']['drop'] == 0.06]; has(f"and {pct(min(heavy))} to {pct(max(heavy))} at the heaviest dropout, 0.06 per month")
 # other text
 with_n = [t for t in json.load(gzip.open(os.path.join(R, 'harvested_inputs_full.json.gz'), 'rt', encoding='utf-8')).values() if all(a.get('total_events') is not None for a in t['arms'])]
 screened = sum(all(a.get('km_points') for a in t['arms']) for t in with_n)
@@ -158,12 +159,79 @@ has(f"stored for {len(with_n)} records ({pct(len(with_n)/ev['records'])}); {scre
 eq('engine sha', hashlib.sha256(open(os.path.join(H, 'engine_snapshot_f91657d.js'), 'rb').read()).hexdigest()[:8], '5eb3349d')
 inp = json.load(gzip.open(os.path.join(R, 'harvested_inputs_full.json.gz'), 'rt', encoding='utf-8'))
 eq('median posted points', statistics.median(min(len([q for q in (a['km_points'] or []) if q['t'] > 0]) for a in t['arms']) for t in inp.values()), 4)
+# F items (22 Dec 2026 review)
+ax = J('arxiv_check.json')
+for aid, num in (('2511.01785', 7), ('2509.18141', 8)):
+    line = [l for l in M.split('\n') if re.match(rf'{num}\. ', l)][0].lower()
+    eq('arxiv title ' + aid, ax[aid]['title'].lower().split(': ', 1)[1] in line.replace('-', '-'), True)
+    eq('arxiv authors ' + aid, all(a_.split()[-1].lower() in line and a_.split()[0][0].lower() in line for a_ in ax[aid]['authors']), True)
+    eq('arxiv id ' + aid, ('arxiv:' + aid) in line, True)
+_si = {(r['cell']['id']): r['median_width'] for r in si if r['mode'] == 'inf_default'}
+has(f"is a mean of {_si[2]:.2f} (shape 1) and {_si[8]:.2f} (shape 1.5)")
+eq('widest cell id 8 is shape 1.5 PH drop 0.06', [r['cell'] for r in si if r['mode'] == 'inf_default' and r['cell']['id'] == 8][0], {'id': 8, 'shape': 1.5, 'scen': 'PH', 'drop': 0.06})
+eq('narrowest cell', min(_si, key=_si.get) in (1, 4), True)
+eq('pooled range', (f"{min(statistics.mean(r['median_width'] for r in si if r['mode']=='inf_default' and r['cell']['scen']==s_ and r['cell']['drop']==d_) for s_ in ('PH','nonPH') for d_ in (0,0.02,0.06)):.2f}", f"{max(statistics.mean(r['median_width'] for r in si if r['mode']=='inf_default' and r['cell']['scen']==s_ and r['cell']['drop']==d_) for s_ in ('PH','nonPH') for d_ in (0,0.02,0.06)):.2f}"), ('2.24', '4.95'))
+has('2.24 to 4.95 pooled over shapes')
+for lab, k in (('K = 3', 'K3'), ('K = 4', 'K4'), ('K = 6', 'K6'), ('K = 8', 'base'), ('K = 12', 'K12')):
+    c_, i_ = a['K3' if k == 'K3' else k]['curve_only'], a[k]['informed']
+    row(f"| All 50, {lab} | {c_['median_fold']:.2f} ({c_['median_fold_ci95'][0]:.2f} to {c_['median_fold_ci95'][1]:.2f}) | {c_['within20']}/50 | {wrong('all_sets', k)}/50 | {i_['median_fold']:.2f} ({i_['median_fold_ci95'][0]:.2f} to {i_['median_fold_ci95'][1]:.2f}) | {i_['within20']}/50 | {wrong('all_sets', k, 'informed')}/50 |")
+has('in-sample: the engine')
+has('Table S1')
+eq('14 unresolved', lk['with_hr'] - lk['hr_resolved'], 14)
+for cls in ('[X]', '[H]', '[F]'):
+    has('- ' + cls + ' ')
+# F items (23 Dec 2026 fresh review): results/post_review_summary.json from code/28_post_review_summary.py
+PR = J('post_review_summary.json'); sbl = PR['sim_baseline']
+eq('n150 reproduces simulation.json exactly', (PR['n150_reproduces_simulation_json']['compared'], PR['n150_reproduces_simulation_json']['max_abs_diff_log_error']), (2400, 0))
+eq('sim true HR below 1', (PR['sim_true_hr_below_1']['n'], PR['sim_true_hr_below_1']['below_1']), (1200, 1174)); has('below 1 in 1,174 of 1,200 runs')
+eq('n150 reversals match text', (sbl['150']['K4']['reconstruction']['reversed'], sbl['150']['K8']['reconstruction']['reversed']), (sw('K4_co')[0], sw('K8_co')[0]))
+for k_, v_ in PR['sim_signed_bias_by_row'].items():
+    eq('signed bias = simulation_summary ' + k_, v_, {m: ss['A'][k_][m]['median_log_bias'] for m in v_})
+for scen in ('PH', 'nonPH'):
+    for drop in ('0', '0.02', '0.06'):
+        k = f'{scen}_drop{drop}'; v_ = PR['sim_signed_bias_by_row'][k]
+        has(f"| {names[scen]}, {ss['cens_realised'][k]:.2f} | " + ' | '.join(f"{v_[m]:+.3f}" for m in ('K4_co', 'K4_inf', 'K8_co', 'K8_inf')) + ' |')
+b4 = PR['sim_signed_bias_by_row']; k4 = [b4[k]['K4_co'] for k in b4]; k8 = [b4[k]['K8_co'] for k in b4]
+eq('five of six positive at K4', sum(x > 0 for x in k4), 5); eq('four of six positive at K8', sum(x > 0 for x in k8), 4)
+has(f"(+{min(x for x in k4 if x > 0):.3f} to +{max(k4):.3f})")
+for nn in ('50', '150', '400'):
+    for m_, lab in (('reconstruction', 'Reconstruction, no count'), ('two_line', 'Two-line calculation')):
+        c_ = lambda K: f"{sbl[nn]['K'+str(K)][m_]['median_fold']:.2f} ({sbl[nn]['K'+str(K)][m_]['median_log_bias']:+.3f}; {round(100*sbl[nn]['K'+str(K)][m_]['within20'])}%; {sbl[nn]['K'+str(K)][m_]['reversed']})"
+        has(f"| {nn} | {lab} | {c_(4)} | {c_(8)} |")
+    eq('1200 runs per size', (sbl[nn]['K4']['n_pairs'], sbl[nn]['K8']['n_pairs']), (1200, 1200))
+has(f"{sbl['150']['K4']['recon_closer']} : {sbl['150']['K4']['two_line_closer']} and {sbl['150']['K8']['recon_closer']} : {sbl['150']['K8']['two_line_closer']} runs")
+has(f"closer in {sbl['400']['K4']['recon_closer']} : {sbl['400']['K4']['two_line_closer']} runs")
+# true data: signed bias and cohort bootstrap
+gcb, tn = PR['gold_cluster_bootstrap'], PR['gold_toward_null']
+eq('clusters', (PR['clusters']['n_sets'], PR['clusters']['n_clusters'], sorted(PR['clusters']['multi_set_clusters'])), (28, 25, ['EBMT', 'METABRIC'])); has('25 clusters, assigned by us')
+eq('22 of 28 true HR above 1', PR['gold_true_hr_above_1'], 22)
+for lab, v_ in (('K = 3', 'K3'), ('K = 4', 'K4'), ('K = 6', 'K6'), ('K = 8', 'base'), ('K = 12', 'K12')):
+    x = gcb[v_]['curve_only']
+    eq('cluster median equals Table 2 ' + v_, x['median_fold'], gs['summary']['ge100_per_arm'][v_]['curve_only']['median_fold'])
+    has(f"| {lab} | {x['median_fold']:.2f} ({x['ci_cluster'][0]:.2f} to {x['ci_cluster'][1]:.2f}) | {x['median_signed_log_bias']:+.3f} | {tn[v_]['curve_only']['n_toward_null']}/28 | {gcb[v_]['informed']['median_signed_log_bias']:+.3f} |")
+eq('24 nearer 1 at K3 to base, 21 at K12', [tn[v_]['curve_only']['n_toward_null'] for v_ in ('K3', 'K4', 'K6', 'base', 'K12')], [24, 24, 24, 24, 21])
+has('24 of 28 datasets at three to eight points and 21 at twelve'); has('Without the count the reconstructed HR was closer to 1 than the true HR in 24 of 28 datasets')
+has(f"a median shift of {tn['K4']['curve_only']['median_toward_null_log']:.2f} on the log scale at four points"); has(f"(median shift {tn['K4']['curve_only']['median_toward_null_log']:.2f} on the log scale at four points)")
+# registry records: signed difference
+lsr = PR['live_signed']; c_, d_ = lsr['recon'], lsr['cumhaz']
+sgn = [math.log(r['recon_HR'] / r['registry_HR']) for r in rows]
+eq('median signed (recompute)', round(statistics.median(sgn), 4), c_['median_signed_log_diff']); eq('above/below', (sum(x > 0 for x in sgn), sum(x < 0 for x in sgn)), (c_['n_above_posted'], c_['n_below_posted']))
+eq('posted HR below 1', (PR['live_posted_hr_below_1'], len(rows)), (28, 33))
+has(f"was {c_['median_signed_log_diff']:+.3f} (bootstrap 95% CI {c_['ci95'][0]:.3f} to {c_['ci95'][1]:.3f}; ratio {c_['median_ratio']:.2f}), with the reconstruction above the posted HR in {c_['n_above_posted']} and below it in {c_['n_below_posted']} of {c_['n']}")
+has(f"the two-line calculation gave {d_['median_signed_log_diff']:+.3f} ({d_['ci95'][0]:.3f} to {d_['ci95'][1]:.3f})")
+ltn = PR['live_toward_null']['recon']; has(f"nearer 1 than the posted HR in {ltn['n_toward_null']} of 33 (median shift {ltn['median_toward_null_log']:.3f} on the log scale)")
+# F5: pinned coverage
+pc_ = {x['id']: x['covered'] for x in PR['pinned_cells']}
+eq('pinned cells = sim_intervals', pc_, {r['cell']['id']: r['covered'] for r in si if r['mode'] == 'inf_pinned'})
+has(f"{min(pc_[i] for i in (1,4,7,10))}% to {max(pc_[i] for i in (1,4,7,10))}% of runs at dropout 0.02"); eq('lowest pinned cell is shape 1.5 delayed 0.06', min(pc_, key=pc_.get), 11)
+has('the lowest cell, 54%, was shape 1.5 with the delayed effect'); has(f"pools the cells of {pc_[2]}% and {pc_[8]}% (proportional) and {pc_[5]}% and {pc_[11]}% (delayed)")
+eq('pooled pinned 56 and 59', ((pc_[2] + pc_[8]) // 2, (pc_[5] + pc_[11]) // 2), (56, 59))
 ab = M[M.index('## Abstract'):M.index('## Introduction')].replace('## Abstract', '').replace('**', '')
 n += 1
 if len(ab.split()) > 350: fails.append(f'abstract {len(ab.split())} words')
 n += 1
 if re.search(r'[A-Za-z]:[\\/]|/Users/', M): fails.append('local path in manuscript')
-for bad in ('could not supply', ' ### ', '29 datasets', '51 datasets', '43 other repositories', 'headline checks', 'conservative by construction', 'safe but not sharp', '3,600', 'in 8 and 5 datasets', 'figure2_true_ipd', 'figure3_registry_hr'):
+for bad in ('earlier draft', 'AI panel', 'Supplementary note', 'account of the AI system', 'as in earlier drafts', 'correction above', 'could not supply', ' ### ', '29 datasets', '51 datasets', '43 other repositories', 'headline checks', 'conservative by construction', 'safe but not sharp', '3,600', 'in 8 and 5 datasets', 'figure2_true_ipd', 'figure3_registry_hr'):
     n += 1
     if bad in M: fails.append('removed text present: ' + bad)
 for f in re.findall(r'\]\((figures/[^)]+)\)', M):

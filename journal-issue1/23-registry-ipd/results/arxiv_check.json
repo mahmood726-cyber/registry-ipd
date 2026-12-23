@@ -1,0 +1,24 @@
+{
+ "2511.01785": {
+  "id": "http://arxiv.org/abs/2511.01785v2",
+  "title": "RESOLVE-IPD: High-Fidelity Individual Patient Data Reconstruction and Uncertainty-Aware Subgroup Meta-Analysis",
+  "authors": [
+   "Lang Lang",
+   "Yao Zhao",
+   "Qiuxin Gao",
+   "Yanxun Xu"
+  ],
+  "published": "2025-11-03T17:38:54Z"
+ },
+ "2509.18141": {
+  "id": "http://arxiv.org/abs/2509.18141v1",
+  "title": "KM-GPT: An Automated Pipeline for Reconstructing Individual Patient Data from Kaplan-Meier Plots",
+  "authors": [
+   "Yao Zhao",
+   "Haoyue Sun",
+   "Yantian Ding",
+   "Yanxun Xu"
+  ],
+  "published": "2025-09-15T00:38:38Z"
+ }
+}
